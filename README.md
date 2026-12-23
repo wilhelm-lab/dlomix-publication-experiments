@@ -36,8 +36,9 @@ that the scripts rely on.
 
 `python tools/plot_paper_figures.py --only FINAL` draws the paper's Figures 2 to 5 and S1 to S7 into
 `reports/figures/final/` (included, with `figures.md`: per panel the files and columns read and every number
-printed). It reads the tables under `reports/figures/`, `reports/forgetting/`, `reports/replay/` and
-`reports/prosit_grid/` that are included here, and from `runs/`:
+printed). It reads the tables under `reports/figures/` (among them experiment 4r's 20-pool tables in
+`reports/figures/04r_rescoring/20pools/`), `reports/forgetting/`, `reports/replay/` and `reports/prosit_grid/` that
+are included here, and from `runs/`:
 
 - Figures 2, 5 A and S6 read test-set predictions of experiments 1 and 1D (`runs/*/predictions.parquet`, not
   included), Figure 5 A also each 1D run's `config.json` and, for HCD, `metrics.json`: rerun the experiments. Figure 2 C also needs
@@ -51,13 +52,25 @@ The tools behind the other tables: `tools/peptide_axis_cells.py`, `tools/replay_
 `meta_analysis.py`, `peptides_min_psms.py`, `figure4_main.py`, `merge_pools.py`, `sa_limit.py` and
 `results_tables.py` in `experiments/04r_rescoring/scripts/`.
 
+- `peptide_axis_cells.py` and `replay_results.py` rebuild `reports/results/peptide_axis/cells.csv` and
+  `reports/results/replay/results.csv` from the runs of experiment 2, the forgetting scores that
+  `score_forgetting.py` wrote for them (`reports/forgetting/`, `reports/forgetting_f3/`) and the data cards
+  `reports/finetune_data_cards.csv`, all included. The cited `cells.csv` is
+  `python tools/peptide_axis_cells.py --out reports/figures/peptide_axis/replicates --forgetting reports/forgetting_f3 reports/forgetting`.
+- `results_tables.py` writes the numbers of the rescoring results from experiment 4r's 21-pool tables: `meta.tsv`
+  with all rows, `meta_min2psm.tsv`, `spectral_angle.tsv`, `figure4_data/cd_boxes.csv` and
+  `figure4_data/d_boxes.csv`. They are not in this repository; the Zenodo record holds them (`results_tables.tar.gz`:
+  `rescoring/meta/`, and the full `meta.tsv` as `reports/results/04r_rescoring/meta.tsv`).
+
 ## Result tables: `reports/results/`
 
 The per-run and per-group tables the Supporting Information cites (Notes S3.6 and S4.11), with their column
 definitions in [`reports/results/README.md`](reports/results/README.md). Each is a byte copy of the table the
 analysis wrote, except `04r_rescoring/meta.tsv` and `meta_20pools.tsv`. They keep only the comparison the paper
 reports, rescoring with Oktoberfest against Oktoberfest's original run (4,032 of 16,128 and 3,840 of 15,360 rows).
-The rows left out compare with MSFragger's own Percolator results, which the paper does not report; the full tables
+The 20-pool tables the figure build reads (`reports/figures/04r_rescoring/20pools/meta.tsv` and `meta_min2psm.tsv`)
+are reduced the same way; `SOURCE.md` lists every file that differs from its source. The rows left out compare with
+MSFragger's own Percolator results, which the paper does not report; the full tables
 are in the Zenodo record (below), and `meta_analysis.py` writes all rows when rerun with that baseline present.
 
 ## Data and models
@@ -143,6 +156,10 @@ Experiments 2 and 3 start from `runs/01_base_models/combined/pipeline`, or from 
 - The authors' internal planning documents. Comments in the scripts that cite decision numbers, `docs/` files or
   hand-offs refer to that internal log.
 - The runs themselves (`runs/`, `rescoring/`): the models are on the Hub, the rescoring outputs on Zenodo.
+
+The Hub repositories were first under a personal namespace and now belong to the Wilhelmlab organization, under the
+same names and commits. Four lines keep the former namespace, because they act on or quote the text of the public
+cards: `tools/dataset_cards.py:191,195`, `tools/publish_artifacts.py:55,688` (`SOURCE.md`).
 
 The scripts were written with the assistance of an AI coding agent (Claude, Anthropic).
 

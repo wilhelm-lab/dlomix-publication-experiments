@@ -1,0 +1,17 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,25,783.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/best-fit/p25/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+best-fit,50,1717.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/best-fit/p50/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,50.0
+best-fit,100,3538.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/best-fit/p100/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,100.0
+best-fit,200,7444.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/best-fit/p200/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,200.0
+best-fit,400,15066.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/best-fit/p400/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,400.0
+mean,25,783.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/mean/p25/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+mean,50,1717.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/mean/p50/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,50.0
+mean,100,3538.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/mean/p100/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,100.0
+mean,200,7444.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/mean/p200/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,200.0
+mean,400,15066.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/mean/p400/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,400.0
+random,25,783.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/random/p25/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+random,50,1717.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/random/p50/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,50.0
+random,100,3538.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/random/p100/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,100.0
+random,200,7444.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/random/p200/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,200.0
+random,400,15066.0,lr1e-02,runs/02_finetune_phospho_train_new_tokens_only-peptides/random/p400/lr1e-02/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,400.0

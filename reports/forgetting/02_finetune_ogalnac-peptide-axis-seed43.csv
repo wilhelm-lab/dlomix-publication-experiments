@@ -1,0 +1,13 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,25,846.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/best-fit/p25/lr1e-04/pipeline/model.keras,0.8499535782972388,0.8502799700968864,0.8498431351479062,0.06354728305119528,25.0
+best-fit,50,1784.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/best-fit/p50/lr1e-04/pipeline/model.keras,0.7971880884214626,0.8231072079183785,0.7899293431955547,0.11631277292697151,50.0
+mean,0,0.0,initial,runs/02_finetune_ogalnac-peptide-axis-seed43/mean/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+mean,25,846.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/mean/p25/lr1e-04/pipeline/model.keras,0.8679666894005749,0.8647030132692299,0.8689320148403918,0.04553417194785925,25.0
+mean,50,1784.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/mean/p50/lr1e-04/pipeline/model.keras,0.8579720726948292,0.8552543133715124,0.8585874207440307,0.05552878865360489,50.0
+random,0,0.0,initial,runs/02_finetune_ogalnac-peptide-axis-seed43/random/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+random,25,846.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/random/p25/lr1e-04/pipeline/model.keras,0.8815155251153046,0.8725577719187668,0.8836961740121662,0.03198533623312949,25.0
+random,50,1784.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/random/p50/lr1e-04/pipeline/model.keras,0.8186897930215364,0.8313789202356388,0.8154108387011341,0.09481106832689767,50.0
+unmodified,0,0.0,initial,runs/02_finetune_ogalnac-peptide-axis-seed43/unmodified/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+unmodified,25,846.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/unmodified/p25/lr1e-04/pipeline/model.keras,0.8464836003915229,0.8416795878934906,0.8476314789428847,0.06701726095691118,25.0
+unmodified,50,1784.0,lr1e-04,runs/02_finetune_ogalnac-peptide-axis-seed43/unmodified/p50/lr1e-04/pipeline/model.keras,0.854025054022107,0.854303720396947,0.8539513665631824,0.05947580732632707,50.0

@@ -1,0 +1,13 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,25,603.0,lr1e-04,runs/02_finetune_phospho-peptide-axis-seed43/best-fit/p25/lr1e-04/pipeline/model.keras,0.8668018723117821,0.8480377369401857,0.8709576754311865,0.04669898903665204,25.0
+best-fit,50,1237.0,lr1e-04,runs/02_finetune_phospho-peptide-axis-seed43/best-fit/p50/lr1e-04/pipeline/model.keras,0.8637538245226619,0.8400888323269554,0.868538555829919,0.049747036825772195,50.0
+mean,0,0.0,initial,runs/02_finetune_phospho-peptide-axis-seed43/mean/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+mean,25,603.0,initial,runs/02_finetune_phospho-peptide-axis-seed43/mean/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+mean,50,1237.0,lr1e-04,runs/02_finetune_phospho-peptide-axis-seed43/mean/p50/lr1e-04/pipeline/model.keras,0.8266204998572404,0.8113347782422011,0.830122325716997,0.08688036149119371,50.0
+random,0,0.0,initial,runs/02_finetune_phospho-peptide-axis-seed43/random/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+random,25,603.0,initial,runs/02_finetune_phospho-peptide-axis-seed43/random/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+random,50,1237.0,lr1e-04,runs/02_finetune_phospho-peptide-axis-seed43/random/p50/lr1e-04/pipeline/model.keras,0.8396405762596526,0.8226342503640957,0.8434339549510605,0.07386028508878151,50.0
+unmodified,0,0.0,initial,runs/02_finetune_phospho-peptide-axis-seed43/unmodified/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+unmodified,25,603.0,lr1e-04,runs/02_finetune_phospho-peptide-axis-seed43/unmodified/p25/lr1e-04/pipeline/model.keras,0.8519849150828103,0.8372422785487181,0.8552128835120226,0.061515946265623844,25.0
+unmodified,50,1237.0,lr1e-04,runs/02_finetune_phospho-peptide-axis-seed43/unmodified/p50/lr1e-04/pipeline/model.keras,0.8330916755826179,0.8175792290939589,0.8368380447533627,0.08040918576581624,50.0

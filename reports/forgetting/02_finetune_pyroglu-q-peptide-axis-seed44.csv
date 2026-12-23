@@ -1,0 +1,13 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,25,1293.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/best-fit/p25/lr1e-04/pipeline/model.keras,0.8320456840461883,0.7872079187636947,0.8414549950148558,0.08145517730224583,25.0
+best-fit,50,2512.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/best-fit/p50/lr1e-04/pipeline/model.keras,0.8208965394348146,0.7868540553809381,0.8284917610826064,0.09260432191361956,50.0
+mean,0,0.0,initial,runs/02_finetune_pyroglu-q-peptide-axis-seed44/mean/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+mean,25,1293.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/mean/p25/lr1e-04/pipeline/model.keras,0.7733251529848939,0.7276138439358257,0.7836691780741094,0.1401757083635402,25.0
+mean,50,2512.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/mean/p50/lr1e-04/pipeline/model.keras,0.7541015930739545,0.7185050889639399,0.7630427261756753,0.1593992682744796,50.0
+random,0,0.0,initial,runs/02_finetune_pyroglu-q-peptide-axis-seed44/random/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+random,25,1293.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/random/p25/lr1e-04/pipeline/model.keras,0.7910119789042824,0.7409992811059956,0.801105032679572,0.12248888244415168,25.0
+random,50,2512.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/random/p50/lr1e-04/pipeline/model.keras,0.774046169837579,0.7312419350612531,0.7836476291322885,0.1394546915108551,50.0
+unmodified,0,0.0,initial,runs/02_finetune_pyroglu-q-peptide-axis-seed44/unmodified/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+unmodified,25,1293.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/unmodified/p25/lr1e-04/pipeline/model.keras,0.7817561047189985,0.7341776208107542,0.7921503508289583,0.13174475662943563,25.0
+unmodified,50,2512.0,lr1e-04,runs/02_finetune_pyroglu-q-peptide-axis-seed44/unmodified/p50/lr1e-04/pipeline/model.keras,0.7729768493418834,0.7441937127762659,0.7801439703888742,0.14052401200655074,50.0

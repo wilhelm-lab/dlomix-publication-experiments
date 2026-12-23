@@ -1,0 +1,17 @@
+{
+  "folder": "runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44",
+  "strategies": [
+    "best-fit",
+    "mean",
+    "random",
+    "unmodified"
+  ],
+  "prosit": "runs/01_base_models/combined",
+  "processed": "/cmnfs/proj/DLOmix/dlomix-publication/processed/01-combined-ead0c2f08525",
+  "rows": 50000,
+  "seed": 42,
+  "base_model": "runs/01_base_models/combined/pipeline/model.keras",
+  "base_sha256": "61ceb6cc78b8011bd8bda882bd7ed49f2f738515c634d2da268f96ac8bde3336",
+  "dlomix": "0.4.0",
+  "tensorflow": "2.21.0"
+}

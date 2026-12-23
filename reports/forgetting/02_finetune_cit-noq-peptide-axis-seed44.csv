@@ -1,0 +1,13 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,25,786.0,initial,runs/02_finetune_cit-noq-peptide-axis-seed44/best-fit/p25/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+best-fit,50,1283.0,lr1e-04,runs/02_finetune_cit-noq-peptide-axis-seed44/best-fit/p50/lr1e-04/pipeline/model.keras,0.855702534979343,0.8346962437215237,0.8604899527851523,0.0577983263690911,50.0
+mean,0,0.0,initial,runs/02_finetune_cit-noq-peptide-axis-seed44/mean/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+mean,25,786.0,lr1e-04,runs/02_finetune_cit-noq-peptide-axis-seed44/mean/p25/lr1e-04/pipeline/model.keras,0.8988529715198283,0.8802208220620663,0.9021480378367799,0.014647889828605765,25.0
+mean,50,1283.0,lr1e-04,runs/02_finetune_cit-noq-peptide-axis-seed44/mean/p50/lr1e-04/pipeline/model.keras,0.8383422505608796,0.8078959208668874,0.8443183295100885,0.07515861078755448,50.0
+random,0,0.0,initial,runs/02_finetune_cit-noq-peptide-axis-seed44/random/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+random,25,786.0,lr1e-04,runs/02_finetune_cit-noq-peptide-axis-seed44/random/p25/lr1e-04/pipeline/model.keras,0.8517790387824353,0.8425361282631902,0.8538862474222255,0.061721822565998785,25.0
+random,50,1283.0,lr1e-04,runs/02_finetune_cit-noq-peptide-axis-seed44/random/p50/lr1e-04/pipeline/model.keras,0.8442109349498294,0.8310276922622428,0.847079018943429,0.06928992639860476,50.0
+unmodified,0,0.0,initial,runs/02_finetune_cit-noq-peptide-axis-seed44/unmodified/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+unmodified,25,786.0,lr1e-04,runs/02_finetune_cit-noq-peptide-axis-seed44/unmodified/p25/lr1e-04/pipeline/model.keras,0.8056609958400864,0.812280397300479,0.8038468684558375,0.10783986550834768,25.0
+unmodified,50,1283.0,lr1e-04,runs/02_finetune_cit-noq-peptide-axis-seed44/unmodified/p50/lr1e-04/pipeline/model.keras,0.8083926120474185,0.8172212597484253,0.8062254858851375,0.10510824930101559,50.0

@@ -35,6 +35,19 @@ already holds the corrected Percolator version (3.06.1 for Oktoberfest's runs).
 | `tools/create_ptm_groups.py` | the Hub organization (H): 2 identifiers on 2 lines; no other byte changed | `7500ce9e2eed` | `90a31bd6d262` |
 | `tools/reload_check.py` | the Hub organization (H): 4 identifiers on 3 lines; no other byte changed | `9c4997051663` | `09d7782c9922` |
 
+Added in a later commit (the one that names them), from the same sources:
+
+| file | source | change | SHA-256 of the source | SHA-256 here |
+|---|---|---|---|---|
+| `reports/figures/04r_rescoring/20pools/meta_min2psm.tsv` | working copy (untracked) | rows against "Oktoberfest original (no predictions)" only: 320 of 1,280; header and kept rows byte-identical, in their order | `a303afa5427c` | `1f0db21c9238` |
+| `reports/finetune_data_cards.csv` | commit `63a59e4` (equal on the GPU server) | the Hub organization (H) in the `source` column: 709 lines; no other byte changed | `a7eef81d3b62` | `850de039d50e` |
+| `reports/forgetting/02_*.csv` (156 files) | the GPU server's working copy (untracked) | none | | |
+| `reports/forgetting_f3/` (48 files) | the GPU server's working copy (untracked) | none | | |
+
+The forgetting tables are outputs of `tools/score_forgetting.py` and inputs of `tools/peptide_axis_cells.py` and
+`tools/replay_results.py`. Like `reports/forgetting/03_finetune_ptms.json` and `reports/results/replay/pool.json`,
+their JSON records keep the server path of the processed dataset they read, as written.
+
 **(H) Hub organization in identifiers:** the Hub repositories were first under a personal namespace and were
 transferred to the Wilhelmlab organization under the same names; the pinned commits are unchanged. The identifiers
 name `Wilhelmlab/`. Four lines keep the former namespace: `tools/dataset_cards.py:191,195` and

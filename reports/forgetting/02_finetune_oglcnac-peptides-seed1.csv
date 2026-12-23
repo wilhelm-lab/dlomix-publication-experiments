@@ -1,0 +1,5 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,200,9756.0,lr1e-04,runs/02_finetune_oglcnac-peptides-seed1/best-fit/p200/lr1e-04/pipeline/model.keras,0.7699239371270874,0.7883716690626013,0.7649592549493882,0.1435769242213467,200.0
+mean,200,9756.0,lr1e-04,runs/02_finetune_oglcnac-peptides-seed1/mean/p200/lr1e-04/pipeline/model.keras,0.7536436898002743,0.7734619502273878,0.7471626120002735,0.15985717154815982,200.0
+random,200,9756.0,lr1e-04,runs/02_finetune_oglcnac-peptides-seed1/random/p200/lr1e-04/pipeline/model.keras,0.7609339218822088,0.7825102340677611,0.7541164649617393,0.15256693946622535,200.0

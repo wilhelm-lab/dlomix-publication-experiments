@@ -1,0 +1,13 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,25,603.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/best-fit/p25/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+best-fit,50,1237.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/best-fit/p50/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,50.0
+mean,0,0.0,initial,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/mean/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+mean,25,603.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/mean/p25/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+mean,50,1237.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/mean/p50/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,50.0
+random,0,0.0,initial,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/random/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+random,25,603.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/random/p25/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+random,50,1237.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/random/p50/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,50.0
+unmodified,0,0.0,initial,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/unmodified/initial.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,0.0
+unmodified,25,603.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/unmodified/p25/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,25.0
+unmodified,50,1237.0,lr1e-03,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/unmodified/p50/lr1e-03/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,50.0

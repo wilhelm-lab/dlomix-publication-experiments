@@ -1,0 +1,5 @@
+strategy,size,n_train,selected,model,sa_median,sa_median_cid,sa_median_hcd,sa_median_drop,n_peptides
+,base,,,runs/01_base_models/combined/pipeline/model.keras,0.9135008613484341,0.8903909924574438,0.9179893290429124,0.0,
+best-fit,200,7365.0,lr1e-04,runs/02_finetune_phospho-peptides-seed1/best-fit/p200/lr1e-04/pipeline/model.keras,0.8445828058768808,0.8147454107645802,0.8512190686748518,0.06891805547155327,200.0
+mean,200,7365.0,lr1e-04,runs/02_finetune_phospho-peptides-seed1/mean/p200/lr1e-04/pipeline/model.keras,0.8341721777811262,0.797683937273577,0.8417915403491498,0.07932868356730793,200.0
+random,200,7365.0,lr1e-04,runs/02_finetune_phospho-peptides-seed1/random/p200/lr1e-04/pipeline/model.keras,0.8418970167172234,0.8112067645297392,0.8484839625579988,0.07160384463121072,200.0
