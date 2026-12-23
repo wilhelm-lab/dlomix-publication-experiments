@@ -1,8 +1,6 @@
 runs/
-archive/
 processed/
 backups/
-reports/figures/
 wandb/
 .venv*/
 __pycache__/
@@ -11,21 +9,22 @@ __pycache__/
 .vscode
 .DS_Store
 .ipynb_checkpoints
+# the bundles the guides save
 notebooks/prosit-*-guide/
-_data_raw/
-reports/backend_training/cid/comparison.md
-reports/backend_training/cid/init_weights.npz
-reports/backend_training/cid/pytorch-gpu-kerasembedding-s0.json
-reports/backend_training/cid/pytorch-gpu-nodropout-kerasembedding-s0.json
-reports/backend_training/cid/tensorflow-gpu-nodropout-s0.json
-reports/backend_training/cid/tensorflow-gpu-s0.json
-reports/forgetting
-reports/forgetting_f3
-reports/replay
-# per-spectrum inputs of tools/forgetting_all_spectra.py (score_forgetting.py --spectra), ~47 MB each, server only
-reports/forgetting_all_spectra/*.spectra.parquet
-# experiment 4r outputs (Oktoberfest runs, ~120 GB on the server; docs/plan_experiment4r.md)
+# experiment 4r's outputs (Oktoberfest runs)
 rescoring/
-
-# WP23 staging of Hub uploads (hard links to runs/)
-artifacts_stage/
+# outputs of the tools that are not part of this repository: the tracked tables under reports/ stay tracked
+reports/figures/*
+!reports/figures/final/
+!reports/figures/paper/
+!reports/figures/01_base_models/
+reports/figures/01_base_models/*
+!reports/figures/01_base_models/summary.csv
+!reports/figures/02_finetune_all/
+reports/figures/02_finetune_all/*
+!reports/figures/02_finetune_all/sa_by_size.csv
+!reports/figures/03_finetune_ptms/
+!reports/figures/03_finetune_ptms_train_new_tokens_only/
+!reports/figures/04r_rescoring/
+!reports/figures/finetune_options/
+!reports/figures/peptide_axis/

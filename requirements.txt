@@ -1,6 +1,5 @@
-# The TensorFlow environment: every script except experiments/01_base_models_torch.py, which has
-# its own (requirements-torch.txt). Linux GPU server: TensorFlow with CUDA (macOS: "dlomix[tf]==0.4.0").
-# Environment: .venv-0.4 (.venv keeps dlomix 0.3.1, for the code at the git tag v0.3.1)
+# The TensorFlow environment: every script and tool except experiment 4r's rescoring (requirements-rescoring.txt).
+# Linux with a GPU: TensorFlow with CUDA (macOS: "dlomix[tf]==0.4.0").
 dlomix[tf-cuda]==0.4.0
 # TensorFlow 2.20+ accepts any cuDNN 9.x and pip takes the newest (9.27 in 2026-10),
 # whose fused GRU kernel fails ("Failed to call DoRnnForward", cuDNN status 5003).
@@ -8,4 +7,4 @@ dlomix[tf-cuda]==0.4.0
 nvidia-cudnn-cu12==9.3.0.75; platform_system == "Linux"
 wandb>=0.20
 matplotlib>=3.8  # tools/plot_finetune.py
-huggingface_hub>=1.8,<2  # buckets (tools/sync_bucket.py, notebooks); datasets needs <2
+huggingface_hub>=1.8,<2  # datasets needs <2

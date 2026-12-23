@@ -1,5 +1,5 @@
-# Experiment 4r (rescoring): Oktoberfest with dlomix 0.4.0, CPU only, in .venv-okt-0.4 (docs/plan_experiment4r.md).
-# Never installed into .venv-0.4. Percolator is the system's (/usr/bin/percolator 3.06.1 on the lab's GPU server; corrected from 3.06.2, WP24-4, 2026-12-23).
+# Experiment 4r (rescoring): Oktoberfest with dlomix 0.4.0, CPU only, in an environment of its own (never the one of
+# requirements.txt). Percolator is the system's: /usr/bin/percolator 3.06.1 for the paper's rescoring runs.
 oktoberfest[dlomix]==1.0.0
 dlomix[tf]==0.4.0
-# Exact versions of the 2026-11-20/21 rerun: requirements-rescoring.lock (uv pip freeze of .venv-okt-0.4).
+# Exact versions of the paper's rescoring runs (2026-11-20/21): requirements-rescoring.lock (uv pip freeze).
