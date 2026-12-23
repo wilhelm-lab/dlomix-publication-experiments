@@ -24,9 +24,9 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_rescoring_config import PTMS, RESIDUE_MASS, UNIMOD  # noqa: E402
+from make_rescoring_config import PTMS, RESIDUE_MASS, ROOT, UNIMOD  # noqa: E402
 
-EXPECTED = "/cmnfs/proj/DLOmix/fragger_search_rescoring/fasta/expected sequences.csv"
+EXPECTED = f"{ROOT}/fasta/expected sequences.csv"  # ROOT: RESCORING_SOURCE
 # search PTM key -> pool identifier ('ident') in the expected sequences file
 POOL = {
     "Kmod_Biotinyl": "Kmod_Biotin", "Kmod_Ubiquitinyl": "Kmod_GlyGly", "Kmod_Hydroxyisobutyryl": "Kmod_Hydroxyisobut",
@@ -124,6 +124,8 @@ def main(msfragger_dir, okt_dir, ptm, fdr=0.01):
     mass, site = PTMS[ptm]
     unimod = UNIMOD[ptm]
     ptm_tag = f"{site}[{round(RESIDUE_MASS[site] + mass)}]"
+    if ROOT is None:
+        sys.exit("set RESCORING_SOURCE (the folder of the searches, mzML and FASTA files)")
     exp = pd.read_csv(EXPECTED)
     expected = set(exp.loc[exp["ident"] == POOL.get(ptm, ptm), "base_peptide_sequence"])
 

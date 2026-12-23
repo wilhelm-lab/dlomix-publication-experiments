@@ -1,7 +1,7 @@
 """Add the biotin spectra to the prospect-ptms-ms2 holdout and relabel glutaryl.
 
 Checked against the per-pool parquet files the holdout was built from
-(``/cmnfs/data/proteomics/Prosit_PTMs/21PTMs``):
+(the folder given with ``--source``):
 
 - ``Kmod_Biotin``: none of its 5,935 ``K[UNIMOD:3]`` spectra are in the holdout,
   only the pool's unmodified spectra. They are appended at the end.
@@ -16,8 +16,8 @@ are the parquet rows as-is, restricted to the holdout's columns.
 
 Usage (from the repository root):
 
-    python tools/fix_holdout_ptms.py            # dry run: snapshot, build, check locally
-    python tools/fix_holdout_ptms.py --push     # the same, then upload and verify the Hub
+    python tools/fix_holdout_ptms.py --source DIR           # dry run: snapshot, build, check locally
+    python tools/fix_holdout_ptms.py --source DIR --push    # the same, then upload and verify the Hub
     python tools/fix_holdout_ptms.py --verify   # verify the Hub against the latest dry run
 
 Every run stores under ``backups/<repo>/<commit>/``: the pre-state (``state.json``:
@@ -47,7 +47,7 @@ from huggingface_hub import HfApi, hf_hub_download
 
 REPO = "Wilhelmlab/prospect-ptms-ms2"
 CONFIG, SPLIT, COLUMN = "holdout", "test", "modified_sequence"
-SOURCE = Path("/cmnfs/data/proteomics/Prosit_PTMs/21PTMs")
+SOURCE = None  # the per-pool parquet files of the 21 PTM pools: --source DIR
 BIOTIN = {"file": "Kmod_Biotin.parquet", "token": "K[UNIMOD:3]", "rows": 5935}
 GLUTARYL = {"file": "Kmod_Glutaryl.parquet", "token": "K[UNIMOD:1848]", "wrong": "K[UNIMOD:121]",
             "rows": 7204}
@@ -324,7 +324,11 @@ def write_report(state, problems):
 
 
 if __name__ == "__main__":
+    if "--source" in sys.argv[:-1]:
+        SOURCE = Path(sys.argv[sys.argv.index("--source") + 1])
     if "--verify" in sys.argv:
         verify()
     else:
+        if SOURCE is None:
+            sys.exit("usage: python tools/fix_holdout_ptms.py --source DIR [--push]")
         run(push="--push" in sys.argv)

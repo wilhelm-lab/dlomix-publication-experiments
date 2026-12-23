@@ -25,10 +25,10 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_rescoring_config import PTMS, UNIMOD  # noqa: E402
+from make_rescoring_config import PTMS, ROOT, UNIMOD  # noqa: E402
 from meta_analysis import INK, MUTED, SURFACE, style  # noqa: E402
 
-RT_QC_FASTA = "/cmnfs/proj/DLOmix/fragger_search_rescoring/fasta/RT_QC.fasta"
+RT_QC_FASTA = f"{ROOT}/fasta/RT_QC.fasta"  # ROOT: RESCORING_SOURCE
 LINKERS = {"PEPTIDEK", "KPEPTIDE", "PEPTIDE"}
 FINETUNED = ("best-fit", "mean", "random")
 COLORS = {"best-fit": "#2a78d6", "mean": "#e8890c", "random": "#1baf7a"}
@@ -37,6 +37,8 @@ ALLOWED_MODS = {"4", "35"}
 
 def rt_qc_peptides():
     seqs, cur = [], []
+    if ROOT is None:
+        sys.exit("set RESCORING_SOURCE (the folder of the searches, mzML and FASTA files)")
     for line in open(RT_QC_FASTA):
         if line.startswith(">"):
             seqs.append("".join(cur))

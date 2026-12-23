@@ -1,14 +1,19 @@
 # Experiment 4r: provenance of the scripts
 
 The scripts in this folder start as a copy of a colleague's MSFragger + Oktoberfest/DLOmix rescoring (paper
-Figure 4), taken read-only on 2026-11-20 from `/cmnfs/proj/DLOmix/fragger_search_rescoring` on the lab's GPU server (not a git
-repository, so no original commit). The first commit that adds this folder holds them as copied; every later commit
+Figure 4), taken read-only on 2026-11-20 from `<RESCORING_SOURCE>` on the lab's GPU server (not a git
+repository, so no original commit). The first commit of the authors' working repository that adds this folder holds
+them as copied (this repository starts from that repository's state of 2026-12-23: `SOURCE.md`); every later commit
 is an adaptation for the rerun on the dlomix 0.4.0 models (`docs/plan_experiment4r.md`).
 
-**The one change in the provenance commit:** the colleague's home directory `/cmnfs/home/<user>` is replaced by the
+**The one change in the provenance commit:** the colleague's home directory is replaced by the
 placeholder `<COLLEAGUE_HOME>` (their Python interpreters, `miniconda3/...`) in `fragpipe/make_fragpipe_config.py`,
 `launch/launch_base.sh`, `launch/launch_initial.sh`, `scripts/pipeline.py`, `scripts/postprocess.sh`,
 `scripts/postprocess_figures.sh`. Nothing else differs; the checksums below are of the originals.
+
+**Paths.** `<RESCORING_SOURCE>` stands for the colleague's folder of the searches, the mzML files and the FASTA files
+(`fasta/`); the scripts read it from the environment variable `RESCORING_SOURCE` (or `--source`). The FragPipe
+installation that ran the searches (FragPipe 24.0) is read from `FRAGPIPE_DIR`. Neither has a default.
 
 Not copied: the semi-tryptic search scripts (discarded), `meta_test/` (figure variants, the RT/QC cost panel: not
 rerun), `split_mzml.ipynb` and the search queue (no search is rerun), `HANDOFF.md` (read in 4R-I; its content is in

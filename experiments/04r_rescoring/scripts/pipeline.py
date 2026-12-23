@@ -121,7 +121,7 @@ def run_info(py, args):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", required=True, help="output root (rescoring/, git-ignored)")
-    ap.add_argument("--source", default=ROOT, help="the colleague's folder: searches, mzML, baseline (read only)")
+    ap.add_argument("--source", default=ROOT, required=ROOT is None, help="the colleague's folder: searches, mzML, baseline (read only)")
     ap.add_argument("--python", default=sys.executable, help="the Oktoberfest environment's python (.venv-okt-0.4)")
     ap.add_argument("--arms", default=",".join(ARMS), help=f"model arms, from {', '.join(STRATEGIES)}")
     ap.add_argument("--ptms", default=None, help="comma-separated pools (default: every searched pool)")

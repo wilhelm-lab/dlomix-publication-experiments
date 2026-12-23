@@ -22,7 +22,7 @@ sys.path.insert(0, str(HERE.parent / 'fragpipe'))
 from make_fragpipe_config import PTMS  # noqa: E402  (PTM -> (mass delta, residue))
 
 # the colleague's searches and mzML, read in place (docs/plan_experiment4r.md)
-ROOT = '/cmnfs/proj/DLOmix/fragger_search_rescoring'
+ROOT = os.environ.get('RESCORING_SOURCE')  # that folder: set RESCORING_SOURCE, or pass --source
 # arm -> pipeline folder of a PTM group <site>_UNIMOD_<id>; {out} is --out-root (the models before fine-tuning are
 # built there by make_initial_models.py and make_base_models.py)
 ARMS = {
@@ -120,7 +120,7 @@ if __name__ == '__main__':
     ap.add_argument('ptm')
     ap.add_argument('--out-root', required=True, help='the rerun\'s output root, e.g. rescoring/')
     ap.add_argument('--strategy', default='best-fit', choices=STRATEGIES, help='the model arm')
-    ap.add_argument('--source', default=ROOT, help='the colleague\'s folder: searches and mzML, read only')
+    ap.add_argument('--source', default=ROOT, required=ROOT is None, help='the colleague\'s folder: searches and mzML, read only')
     ap.add_argument('--search-root', default=None, help='default: <source>/fragger_results_nonspecific')
     ap.add_argument('--threads', type=int, default=1, help='Oktoberfest numThreads')
     a = ap.parse_args()

@@ -3,8 +3,8 @@ usage: python make_fragpipe_config.py <PTM key, e.g. Ymod_Phospho> <OT|IT> [semi
 nonspecific writes to fragger_results_nonspecific/ (both termini free, otherwise identical settings)"""
 import sys, os, glob
 
-FP = '/cmnfs/data/cluster/software/FragPipe-24.0'
-RES = '/cmnfs/proj/DLOmix/fragger_search_rescoring/fragger_results'
+FP = os.environ.get('FRAGPIPE_DIR')  # the FragPipe 24.0 installation
+RES = f"{os.environ.get('RESCORING_SOURCE')}/fragger_results"  # the folder of the searches and mzML
 TEMPLATE = f'{FP}/workflows/Nonspecific-HLA.workflow'
 DB = f'{RES}/database/merged_target_decoys.fasta.fas'
 
@@ -121,4 +121,6 @@ def main(ptm, analyzer, mode='semi'):
     print(f'{outdir}: {len(mzmls)} mzML files')
 
 if __name__ == '__main__':
+    if not (FP and os.environ.get('RESCORING_SOURCE')):
+        sys.exit('set FRAGPIPE_DIR and RESCORING_SOURCE')
     main(*sys.argv[1:4])  # <PTM> <OT|IT> [semi|nonspecific]
