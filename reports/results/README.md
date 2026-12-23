@@ -1,23 +1,20 @@
 # Result tables
 
-The per-run and per-group tables of the experiments, cited by the Supporting Information (Notes S3.6 and S4.11). Each
-file is a byte-identical copy of the table the analysis wrote (source below, with its SHA-256 prefix), except the two
-rescoring tables, which keep only the comparison the paper reports (below). The sources that the final figures read
-are in this repository too, at the paths given.
+The per-run and per-group tables of the experiments, cited by the Supporting Information (Notes S3.6 and S4.11).
 
 SA: spectral angle, 0 to 1 (1: identical spectra). "Median SA" is over the test spectra of the dataset, group or
 split named. dlomix 0.4.0 throughout.
 
-| file | what | source | SHA-256 |
-|---|---|---|---|
-| `peptide_axis/cells.csv` | the data-size experiment (Figure 3) | `reports/figures/peptide_axis/replicates/cells.csv` (`tools/peptide_axis_cells.py --out`) | `2859f63e6d27` |
-| `replay/results.csv` | replay (Figure 3 C, Note S3.6) | `reports/replay/results.csv` (`tools/replay_results.py`) | `afa26bc398c8` |
-| `replay/pool.json` | how the replay pool was drawn | `reports/replay/pool.json` (`tools/replay_pool.py`) | `4cb8e035b5a6` |
-| `ptm_groups/summary.csv` | per PTM group (Figure 4 A, Figures S2, S3) | `reports/figures/03_finetune_ptms/summary.csv` (`tools/plot_finetune_ptms.py`) | `32a71724d370` |
-| `ptm_groups/comparison.csv` | both approaches per group | `reports/figures/finetune_options/comparison.csv` (`tools/plot_finetune_options.py`) | `2bf0ed34cc98` |
-| `ptm_groups/forgetting.csv` | forgetting per group (Figure S3) | `reports/forgetting/03_finetune_ptms.csv` (`tools/score_forgetting.py`) | `5d8651c97e52` |
-| `04r_rescoring/meta.tsv` | rescoring per PTM and analyzer (Note S4.11) | `rescoring/meta/meta.tsv` (`experiments/04r_rescoring/scripts/meta_analysis.py`), the rows below | `e2285fa5b66e` (full table `ddf64c029783`) |
-| `04r_rescoring/meta_20pools.tsv` | the same on the 20 pools the paper reports (Figure 4 C, Figures S4, S5) | `reports/figures/04r_rescoring/20pools/meta.tsv` (`experiments/04r_rescoring/scripts/merge_pools.py tables`, from the file above), the rows below | `f7f50e829123` (full table `0ff6390c3fea`) |
+| file | what | written by |
+|---|---|---|
+| `peptide_axis/cells.csv` | the data-size experiment (Figure 3) | `tools/peptide_axis_cells.py` |
+| `replay/results.csv` | replay (Figure 3 C, Note S3.6) | `tools/replay_results.py` |
+| `replay/pool.json` | how the replay pool was drawn | `tools/replay_pool.py` |
+| `ptm_groups/summary.csv` | per PTM group (Figure 4 A, Figures S2, S3) | `tools/plot_finetune_ptms.py` |
+| `ptm_groups/comparison.csv` | both approaches per group | `tools/plot_finetune_options.py` |
+| `ptm_groups/forgetting.csv` | forgetting per group (Figure S3) | `tools/score_forgetting.py` |
+| `04r_rescoring/meta.tsv` | rescoring per PTM and analyzer (Note S4.11) | `experiments/04r_rescoring/scripts/meta_analysis.py` |
+| `04r_rescoring/meta_20pools.tsv` | the same on the 20 pools the paper reports (Figure 4 C, Figures S4, S5) | `experiments/04r_rescoring/scripts/merge_pools.py` |
 
 ## `peptide_axis/cells.csv`: the data-size experiment (728 design runs)
 
@@ -97,10 +94,7 @@ counts are the rows `set == expected`.
 
 **Rows kept here: the comparison the paper reports,** `baseline == Oktoberfest original (no predictions)`,
 `rescoring == Oktoberfest` (4,032 of 16,128 rows; `meta_20pools.tsv` 3,840 of 15,360). The rows left out compare
-with MSFragger's own Percolator results, a baseline of the colleague's that the paper does not report and that cannot
-be recomputed from the Zenodo record; the full tables are in that record. Header and kept rows are byte-identical and
-in their order. `meta_analysis.py` writes all rows when it is rerun with that baseline present. No figure, table or
-number of the paper reads a left-out row (checked: the analysis scripts select this comparison).
+with MSFragger's own Percolator results, which the paper does not report; the full tables are in the Zenodo record.
 
 | column | meaning |
 |---|---|
@@ -123,8 +117,8 @@ again:
 |---|---|
 | `shared`, `gained`, `lost`, `baseline_n`, `rescored_n` | summed; each pool keeps its own search and its own Percolator run |
 | `gain_pct` | recomputed from the summed counts |
-| `sa_median_data` | the median over the PSMs of **both** pools, not the mean of the two medians (`merge_pools.py sa`, from the rescoring runs; each pool's own median was checked against the stored `spectral_angle.tsv`) |
+| `sa_median_data` | the median over the PSMs of **both** pools, not the mean of the two medians |
 | `n_sa_psms` | summed |
-| `sa_median_train`, `sa_median_train_before`, `sa_gain_train`, `n_train` | one model for both pools, so the value is carried unchanged (checked equal) |
+| `sa_median_train`, `sa_median_train_before`, `sa_gain_train`, `n_train` | one model for both pools, so the value is carried unchanged |
 
-The other 19 pools' rows are the rows of `meta.tsv`, unchanged. The 21-pool table stays and is not superseded.
+The other 19 pools' rows are the rows of `meta.tsv`, unchanged.
