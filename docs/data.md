@@ -1,7 +1,7 @@
 # Data
 
-Facts the experiment scripts rely on, checked on 2026-10-05/06 (`tools/data_checks.py`,
-`tools/ptm_grouping_analysis.py`, `tools/notation_matrix.py`; outputs in `reports/`).
+Facts the experiment scripts rely on, checked on 2026-10-05/06 with one-off checks that are not part of this
+repository.
 Every run pins the Hub commit of each dataset it reads (`config.json`, `data.source` or `data.sources`).
 
 ## Datasets
@@ -34,7 +34,7 @@ Columns used: `modified_sequence`, `intensities_raw` (174 values, -1 = impossibl
   raw files are the ProteomeTools pools `TUM_proteo_TMT_21` to `_24`, whose unlabelled spectra
   are in Prosit-2020; "TMT" names the pool. So in experiment 1 the exclusion removes ordinary
   peptides, not labelled ones (in the PTM holdout it does remove the TMT-labelled peptides).
-  **Since 2026-11-16 experiment 1 keeps them** (decision 24): its splits are the Hub's, whole.
+  **Since 2026-11-16 experiment 1 keeps them**: its splits are the Hub's, whole.
 - **The Koina predictions cover both Prosit-2020 test splits whole** (checked 2026-11-16,
   `tools/prosit_row_counts.py`): one row per test row, in the Hub's order (423,519 CID, 1,419,705
   HCD), with the same raw file, scan, peptide, charge and labels on every row, the TMT-pool rows
@@ -42,7 +42,7 @@ Columns used: `modified_sequence`, `intensities_raw` (174 values, -1 = impossibl
 - **Dtypes differ between datasets** (charge one-hot int32/int64, energy
   float32/float64); experiment 1 casts before concatenating HCD and CID.
 - **Distinct modified sequences per split** (checked 2026-12-18, `tools/dataset_table_counts.py`, report
-  `reports/dataset_table_counts.md`; every row of each Hub split, as experiment 1 reads them, decision 24; another
+  `reports/dataset_table_counts.md`; every row of each Hub split, as experiment 1 reads them; another
   oxidized M or site is another sequence): HCD 593,710 / 170,236 / 84,620, CID 499,940 / 142,673 / 71,344
   (train / val / test). **No sequence is in two HCD splits; one is in both the CID val and test splits**:
   `[]-EGHVYWTDDEVWAIR-[]`, 1 val and 10 test spectra, all from the pool `TUM_second_addon_34` (all other CID split
@@ -55,22 +55,22 @@ Columns used: `modified_sequence`, `intensities_raw` (174 values, -1 = impossibl
   spectra of the shuffled training split, 2,388 (2,216 peptides) do, **all of them across methods** (1,330 HCD
   training spectra of a CID test peptide, 1,058 the reverse; none within a method): the Prosit-2020 splits are
   peptide-disjoint within a method, not across HCD and CID (checked 2026-11-28 on these 102,388 spectra).
-  The replay pool drops them (decision 36). Checked and written by `tools/replay_pool.py`
-  (`reports/forgetting/forgetting_set.json`, `reports/replay/pool.json`).
+  The replay pool drops them. Checked and written by `tools/replay_pool.py`
+  (`reports/results/replay/pool.json`).
 
 ## Holdout notation (fixed on the Hub, 2026-10-06)
 
 The `holdout` configs of `prospect-ptms-ms2` and `prospect-ptms-irt` were written
 without termini (`PEPTIDE`), with N-terminal mods glued to the first residue
 (`[UNIMOD:737]PEPTIDE`); their `data` configs spell out `[]-SEQ-[]`. dlomix 0.3.1
-rejects the hyphen-less form. `tools/unify_holdout_notation.py` rewrote both holdouts
+rejects the hyphen-less form. A one-time edit on the Hub rewrote both holdouts
 to `[N-term]-SEQ-[C-term]` (ms2: commit `87e258bf`, irt: `2b14991a`) and verified row
-count, row order and every other column against the saved pre-state (`backups/`).
+count, row order and every other column against the saved pre-state.
 
 ## Holdout biotin and glutaryl (fixed on the Hub, 2026-10-10)
 
 The ms2 holdout was checked against the per-pool parquet files it was built from
-(`/cmnfs/data/proteomics/Prosit_PTMs/21PTMs`, all but `Kmod_Malonyl_nl`), by raw file and
+(the per-pool files of the 21 PTM pools, all but `Kmod_Malonyl_nl`), by raw file and
 scan. Every row of 19 pools is in it, except about 2% that appear under another scan of
 the same peptide. Some intensities differ in a few weak peaks (13% of matched rows,
 Malonyl 52%). The two exceptions, both already in the 2024 upload and not caused by the
@@ -90,18 +90,15 @@ copies of a spectrum, mostly TrainKit and `PTM_1..8_01` files); they are left as
 
 **irt and charge holdouts** (checked 2026-10-13/14, against the same parquet and the biotin
 MaxQuant search). irt (45,264 rows, one spectrum per peptide and pool) had the same GG label
-on 126 Glutaryl-pool peptides: `tools/fix_holdout_irt_glutaryl.py` relabelled them in place
-to `K[UNIMOD:1848]` (commit `f6def479`; only `modified_sequence` of those rows changed; report
-`reports/fix_holdout_irt_glutaryl.md`). charge (42,028 rows, one per peptide) already has
-glutaryl right. Neither has the biotin peptides; adding them needs the curators' build rules
-(open questions in `docs/curators_prospect_ptms_holdouts.md`). irt also has 11 rows with NaN
-`indexed_retention_time`.
+on 126 Glutaryl-pool peptides: a one-time edit on the Hub relabelled them in place
+to `K[UNIMOD:1848]` (commit `f6def479`; only `modified_sequence` of those rows changed). charge (42,028 rows,
+one per peptide) already has glutaryl right. Neither has the biotin peptides; adding them needs the curators'
+build rules. irt also has 11 rows with NaN `indexed_retention_time`.
 
 ## Modification datasets (2026-10-08)
 
 Five datasets made from the default config (train/val/test) of `Wilhelmlab/prospect-ptms-ms2`
-(commit `87e258bf`; that config is byte-identical at `68f263aa`, so they stand) by `tools/create_ptm_datasets.py`,
-private under `omsh` until reviewed (to move to Wilhelmlab): a spectrum
+(commit `87e258bf`; that config is byte-identical at `68f263aa`, so they stand) by `tools/create_ptm_datasets.py`: a spectrum
 is kept when the target is its peptide's only modification besides `C[UNIMOD:4]` and `M[UNIMOD:35]`,
 and its raw file is not a TMT or combPTM pool. Splits, row order and columns as upstream. The pyro-glu
 dataset holds both forms, each its own token: from E (`E[UNIMOD:27]`) and from Q (`Q[UNIMOD:28]`); the
@@ -133,14 +130,14 @@ two forms also exist apart (`--datasets pyroglu-e pyroglu-q`), their rows exactl
   with packages `TUM_mod_OGalNAc_5`, `_13`); 2 train peptides occur in both. Peptides can carry
   `S[UNIMOD:43]` and `T[UNIMOD:43]` together. `Wilhelmlab/prospect-ogalnac-ms2` and `Wilhelmlab/prospect-oglcnac-ms2`
   were made by `tools/create_ptm_datasets.py --datasets ogalnac oglcnac --push` (2026-10-11, commits `eb3d69d5`
-  and `12ec59b9`, verified; `reports/ptm_datasets_ogalnac_oglcnac.md`).
+  and `12ec59b9`, verified).
 - **cit was made differently**, from the citrullination raw files (`package` values such as
   `TUM_first_pool_51` sit inside them), so 44% of it carries no citrulline. Filtering upstream by
   `[UNIMOD:7]` gives exactly its citrullinated spectra (train 47,943, val 13,489, test 6,499).
 
 ## PTM groups of the holdout (2026-10-10, 22 groups since 2026-10-11)
 
-`Wilhelmlab/prospect-ptm-groups-ms2` (private until reviewed, like the modification datasets), made by
+`Wilhelmlab/prospect-ptm-groups-ms2`, made by
 `tools/create_ptm_groups.py` from the `holdout` config of `Wilhelmlab/prospect-ptms-ms2`: experiment 3's
 data. One config per group, named like experiment 3's run folders (`R_UNIMOD_36`), each with
 train/val/test: the group's peptides split 70/10/20 by dlomix's `sequence_unique` splitter, seed 42. Rows
@@ -149,7 +146,7 @@ keep the holdout's columns, in holdout order, plus `holdout_position`. The count
 
 - **Two versions.** Commit `2d5b8897` (2026-10-10): 20 groups from the holdout at `87e258bf`, the
   `Kmod_Glutaryl` pool excluded. Commit `a542643a` (2026-10-11): 22 groups from the fixed holdout at
-  `68f263aa` ("Holdout biotin and glutaryl" above), the Glutaryl pool included (decision 14): biotin
+  `68f263aa` ("Holdout biotin and glutaryl" above), the Glutaryl pool included: biotin
   `K[UNIMOD:3]` (5,935 spectra, 230 peptides) and glutaryl `K[UNIMOD:1848]` (7,204, 233) are new. The other
   20 groups are identical in both, every row and column, `holdout_position` included.
 - **What is left out** (at `68f263aa`): the TMT and combPTM pools (789,085 -> 244,489 spectra), and the
@@ -163,8 +160,8 @@ keep the holdout's columns, in holdout order, plus `holdout_position`. The count
 
 ## Excluded raw files
 
-TMT and combPTM pools are excluded from every experiment (`docs/decisions.md`), by
-raw-file name. In the holdout every TMT-labelled peptide comes from a raw file with
+TMT and combPTM pools are excluded by raw-file name in experiments 2 and 3 (and in experiment 1 until
+2026-11-16, see above). In the holdout every TMT-labelled peptide comes from a raw file with
 `TMT` in its name; after excluding `TMT` and `combPTM`, 238,554 of 783,150 spectra
 remain (229,348 also without the Glutaryl pool). Prosit-2020 and cit contain neither.
 
@@ -183,8 +180,9 @@ The base model's alphabet (Prosit-2020): the 20 residues, `C[UNIMOD:4]`,
   `experiments/02_finetune.py --data cit-noq` (`config.json`, `data.rows`). Of these rows (with an unseen token),
   **CID / HCD 21,033 / 46,831** over the three splits (train 14,910 / 32,960, val 4,168 / 9,328, test 1,955 /
   4,543), and **1,951 / 535 / 250 distinct modified sequences** in the Hub splits train / val / test (checked
-  2026-12-18, `tools/dataset_table_counts.py`; the same as `reports/finetune_data_comparison_datasets.csv`).
-- **ptms holdout**: 22 PTM groups, see `docs/decisions.md` and "PTM groups of the holdout" above.
+  2026-12-18, `tools/dataset_table_counts.py`).
+- **ptms holdout**: 22 PTM groups, see "PTM groups of the holdout" above (the paper reports 20 of them,
+  without `S[UNIMOD:21]` and `T[UNIMOD:21]`).
 
 ## Koina predictions
 
