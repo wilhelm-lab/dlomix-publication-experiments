@@ -1,0 +1,729 @@
+dataset,K,seed,start,mode,spectra_train,spectra_val,peptides_train,peptides_val,sa_median_start,sa_median,selected,forgetting,best_epoch,epochs,steps_to_best,cap_reached,run
+cit-noq,25,42,best-fit,all weights,368,173,17,8,0.776775565554471,0.776775565554471,initial,0.0,1,6,6,False,runs/02_finetune_cit-noq-peptide-axis/best-fit/p25
+cit-noq,50,42,best-fit,all weights,959,212,39,11,0.776775565554471,0.8166605769057276,lr1e-04,0.028166138501733773,12,17,180,False,runs/02_finetune_cit-noq-peptide-axis/best-fit/p50
+cit-noq,100,42,best-fit,all weights,1984,301,83,17,0.776775565554471,0.8370026352905235,lr1e-04,0.03627185453385806,10,15,310,False,runs/02_finetune_cit-noq-peptide-axis/best-fit/p100
+cit-noq,250,42,best-fit,all weights,4681,892,207,43,0.7883073229578935,0.8483029625887366,lr1e-04,0.04646878491911577,16,21,1184,False,runs/02_finetune_cit-noq-peptide-axis/best-fit/p250
+cit-noq,500,42,best-fit,all weights,9365,2238,397,103,0.7883073229578935,0.8598258161956419,lr1e-04,0.045459145250690836,12,17,1764,False,runs/02_finetune_cit-noq-peptide-axis/best-fit/p500
+cit-noq,1000,42,best-fit,all weights,19524,4933,798,202,0.7883073229578935,0.8755254670692156,lr1e-04,0.03993392173816701,7,12,2142,False,runs/02_finetune_cit-noq-peptide-axis/best-fit/p1000
+cit-noq,25,42,mean,all weights,368,173,17,8,0.7475356537806517,0.7538948148816594,lr1e-04,0.007117072346227937,1,6,6,False,runs/02_finetune_cit-noq-peptide-axis/mean/p25
+cit-noq,50,42,mean,all weights,959,212,39,11,0.7475356537806517,0.7750417914978083,lr1e-04,0.05745941403284516,18,23,270,False,runs/02_finetune_cit-noq-peptide-axis/mean/p50
+cit-noq,100,42,mean,all weights,1984,301,83,17,0.7475356537806517,0.7897749950978408,lr1e-04,0.06701831310568851,20,25,620,False,runs/02_finetune_cit-noq-peptide-axis/mean/p100
+cit-noq,250,42,mean,all weights,4681,892,207,43,0.7475356537806517,0.8341661174958024,lr1e-04,0.057168059824943995,19,24,1406,False,runs/02_finetune_cit-noq-peptide-axis/mean/p250
+cit-noq,500,42,mean,all weights,9365,2238,397,103,0.7475356537806517,0.8544519773677482,lr1e-04,0.05301695813793228,12,17,1764,False,runs/02_finetune_cit-noq-peptide-axis/mean/p500
+cit-noq,1000,42,mean,all weights,19524,4933,798,202,0.7475356537806517,0.8713661155591801,lr1e-04,0.04806034640224821,10,15,3060,False,runs/02_finetune_cit-noq-peptide-axis/mean/p1000
+cit-noq,25,42,random,all weights,368,173,17,8,0.7362761096030701,0.7476842192350419,lr1e-04,0.006134310607063487,1,6,6,False,runs/02_finetune_cit-noq-peptide-axis/random/p25
+cit-noq,50,42,random,all weights,959,212,39,11,0.7362761096030701,0.7898620122157858,lr1e-04,0.05378435470253795,18,23,270,False,runs/02_finetune_cit-noq-peptide-axis/random/p50
+cit-noq,100,42,random,all weights,1984,301,83,17,0.7362761096030701,0.8133378917582452,lr1e-04,0.05783142988818768,22,27,682,False,runs/02_finetune_cit-noq-peptide-axis/random/p100
+cit-noq,250,42,random,all weights,4681,892,207,43,0.7362761096030701,0.8383749365249895,lr1e-04,0.05019083043797401,18,23,1332,False,runs/02_finetune_cit-noq-peptide-axis/random/p250
+cit-noq,500,42,random,all weights,9365,2238,397,103,0.7362761096030701,0.8541902031523063,lr1e-04,0.04722030204458383,9,14,1323,False,runs/02_finetune_cit-noq-peptide-axis/random/p500
+cit-noq,1000,42,random,all weights,19524,4933,798,202,0.7362761096030701,0.8682553145137064,lr1e-04,0.04049500033999742,7,12,2142,False,runs/02_finetune_cit-noq-peptide-axis/random/p1000
+cit-noq,25,42,unmodified,all weights,368,173,17,8,0.32059092638050457,0.7185781377016125,lr1e-04,0.10260152815294143,71,76,426,False,runs/02_finetune_cit-noq-peptide-axis/unmodified/p25
+cit-noq,50,42,unmodified,all weights,959,212,39,11,0.32059092638050457,0.7603196572727273,lr1e-04,0.08665083484013247,47,52,705,False,runs/02_finetune_cit-noq-peptide-axis/unmodified/p50
+cit-noq,100,42,unmodified,all weights,1984,301,83,17,0.32059092638050457,0.7978623370342499,lr1e-04,0.08806570495371446,33,38,1023,False,runs/02_finetune_cit-noq-peptide-axis/unmodified/p100
+cit-noq,250,42,unmodified,all weights,4681,892,207,43,0.32059092638050457,0.8232629309365742,lr1e-04,0.08056826824177632,19,24,1406,False,runs/02_finetune_cit-noq-peptide-axis/unmodified/p250
+cit-noq,500,42,unmodified,all weights,9365,2238,397,103,0.32059092638050457,0.8475162316925402,lr1e-04,0.07085361689726377,22,27,3234,False,runs/02_finetune_cit-noq-peptide-axis/unmodified/p500
+cit-noq,1000,42,unmodified,all weights,19524,4933,798,202,0.32059092638050457,0.867244452122579,lr1e-04,0.05741890733076338,24,29,7344,False,runs/02_finetune_cit-noq-peptide-axis/unmodified/p1000
+cit-noq,25,43,best-fit,all weights,297,196,19,6,0.786611129973033,0.786611129973033,initial,0.0,1,6,5,False,runs/02_finetune_cit-noq-peptide-axis-seed43/best-fit/p25
+cit-noq,50,43,best-fit,all weights,831,289,40,10,0.786611129973033,0.786611129973033,initial,0.0,10,15,130,False,runs/02_finetune_cit-noq-peptide-axis-seed43/best-fit/p50
+cit-noq,100,43,best-fit,all weights,2065,468,82,18,0.7864472944645214,0.8234273703858122,lr1e-04,0.04015607893061901,8,13,264,False,runs/02_finetune_cit-noq-peptide-axis-seed43/best-fit/p100
+cit-noq,250,43,best-fit,all weights,5036,1490,197,53,0.7864472944645214,0.8528986223937834,lr1e-04,0.0449240811858308,18,23,1422,False,runs/02_finetune_cit-noq-peptide-axis-seed43/best-fit/p250
+cit-noq,25,43,mean,all weights,297,196,19,6,0.7475356537806517,0.7475356537806517,initial,0.0,1,6,5,False,runs/02_finetune_cit-noq-peptide-axis-seed43/mean/p25
+cit-noq,50,43,mean,all weights,831,289,40,10,0.7475356537806517,0.7475356537806517,initial,0.0,1,6,13,False,runs/02_finetune_cit-noq-peptide-axis-seed43/mean/p50
+cit-noq,100,43,mean,all weights,2065,468,82,18,0.7475356537806517,0.8016480827288738,lr1e-04,0.07288722022819605,36,41,1188,False,runs/02_finetune_cit-noq-peptide-axis-seed43/mean/p100
+cit-noq,250,43,mean,all weights,5036,1490,197,53,0.7475356537806517,0.8401583594223263,lr1e-04,0.05923688010769401,23,28,1817,False,runs/02_finetune_cit-noq-peptide-axis-seed43/mean/p250
+cit-noq,25,43,random,all weights,297,196,19,6,0.5610025834395405,0.6965811542362463,lr1e-04,0.042176680247717035,10,15,50,False,runs/02_finetune_cit-noq-peptide-axis-seed43/random/p25
+cit-noq,50,43,random,all weights,831,289,40,10,0.5610025834395405,0.7631468523581235,lr1e-04,0.07231828723422207,28,33,364,False,runs/02_finetune_cit-noq-peptide-axis-seed43/random/p50
+cit-noq,100,43,random,all weights,2065,468,82,18,0.5610025834395405,0.8047173655072803,lr1e-04,0.061827238660313255,16,21,528,False,runs/02_finetune_cit-noq-peptide-axis-seed43/random/p100
+cit-noq,250,43,random,all weights,5036,1490,197,53,0.5610025834395405,0.8344892791828958,lr1e-04,0.05291317969458609,13,18,1027,False,runs/02_finetune_cit-noq-peptide-axis-seed43/random/p250
+cit-noq,25,43,unmodified,all weights,297,196,19,6,0.32059092638050457,0.6394856399336462,lr1e-04,0.06274970240954914,30,35,150,False,runs/02_finetune_cit-noq-peptide-axis-seed43/unmodified/p25
+cit-noq,50,43,unmodified,all weights,831,289,40,10,0.32059092638050457,0.738027458902383,lr1e-04,0.08934872408311345,17,22,221,False,runs/02_finetune_cit-noq-peptide-axis-seed43/unmodified/p50
+cit-noq,100,43,unmodified,all weights,2065,468,82,18,0.32059092638050457,0.7957430566821102,lr1e-04,0.08057837423407532,23,28,759,False,runs/02_finetune_cit-noq-peptide-axis-seed43/unmodified/p100
+cit-noq,250,43,unmodified,all weights,5036,1490,197,53,0.32059092638050457,0.835041597173946,lr1e-04,0.07492252012888756,16,21,1264,False,runs/02_finetune_cit-noq-peptide-axis-seed43/unmodified/p250
+cit-noq,25,44,best-fit,all weights,670,116,19,6,0.7885918390098382,0.7885918390098382,initial,0.0,1,6,11,False,runs/02_finetune_cit-noq-peptide-axis-seed44/best-fit/p25
+cit-noq,50,44,best-fit,all weights,1033,250,38,12,0.7886239977283598,0.8015601268456125,lr1e-04,0.0577983263690911,20,25,340,False,runs/02_finetune_cit-noq-peptide-axis-seed44/best-fit/p50
+cit-noq,100,44,best-fit,all weights,2015,516,73,27,0.7886239977283598,0.8222582252633561,lr1e-04,0.055001510237290496,11,16,352,False,runs/02_finetune_cit-noq-peptide-axis-seed44/best-fit/p100
+cit-noq,250,44,best-fit,all weights,5039,1254,192,58,0.7886239977283598,0.8398644614358743,lr1e-04,0.05331982036171823,23,28,1817,False,runs/02_finetune_cit-noq-peptide-axis-seed44/best-fit/p250
+cit-noq,25,44,mean,all weights,670,116,19,6,0.7475356537806517,0.7507673895251084,lr1e-04,0.014647889828605765,1,6,11,False,runs/02_finetune_cit-noq-peptide-axis-seed44/mean/p25
+cit-noq,50,44,mean,all weights,1033,250,38,12,0.7475356537806517,0.756787294286963,lr1e-04,0.07515861078755448,22,27,374,False,runs/02_finetune_cit-noq-peptide-axis-seed44/mean/p50
+cit-noq,100,44,mean,all weights,2015,516,73,27,0.7475356537806517,0.7906224464540155,lr1e-04,0.06838535721652605,27,32,864,False,runs/02_finetune_cit-noq-peptide-axis-seed44/mean/p100
+cit-noq,250,44,mean,all weights,5039,1254,192,58,0.7475356537806517,0.8272667917827949,lr1e-04,0.05771131118131012,12,17,948,False,runs/02_finetune_cit-noq-peptide-axis-seed44/mean/p250
+cit-noq,25,44,random,all weights,670,116,19,6,0.6825177402526884,0.785229709759613,lr1e-04,0.061721822565998785,23,28,253,False,runs/02_finetune_cit-noq-peptide-axis-seed44/random/p25
+cit-noq,50,44,random,all weights,1033,250,38,12,0.6825177402526884,0.7969544543661071,lr1e-04,0.06928992639860476,30,35,510,False,runs/02_finetune_cit-noq-peptide-axis-seed44/random/p50
+cit-noq,100,44,random,all weights,2015,516,73,27,0.6825177402526884,0.8248135864345572,lr1e-04,0.06080992634609417,18,23,576,False,runs/02_finetune_cit-noq-peptide-axis-seed44/random/p100
+cit-noq,250,44,random,all weights,5039,1254,192,58,0.6825177402526884,0.8464772029342202,lr1e-04,0.04929837073241261,15,20,1185,False,runs/02_finetune_cit-noq-peptide-axis-seed44/random/p250
+cit-noq,25,44,unmodified,all weights,670,116,19,6,0.32059092638050457,0.7416180262196049,lr1e-04,0.10783986550834768,30,35,330,False,runs/02_finetune_cit-noq-peptide-axis-seed44/unmodified/p25
+cit-noq,50,44,unmodified,all weights,1033,250,38,12,0.32059092638050457,0.7535733061799939,lr1e-04,0.10510824930101559,23,28,391,False,runs/02_finetune_cit-noq-peptide-axis-seed44/unmodified/p50
+cit-noq,100,44,unmodified,all weights,2015,516,73,27,0.32059092638050457,0.7876536897071249,lr1e-04,0.09176646431959079,27,32,864,False,runs/02_finetune_cit-noq-peptide-axis-seed44/unmodified/p100
+cit-noq,250,44,unmodified,all weights,5039,1254,192,58,0.32059092638050457,0.8255108558467377,lr1e-04,0.07599972049934045,20,25,1580,False,runs/02_finetune_cit-noq-peptide-axis-seed44/unmodified/p250
+cit-noq,all,42,best-fit,all weights,38147,9723,1561,390,0.7886239977283598,0.8832368558520853,lr1e-04,0.03690089361590898,8,13,4776,False,runs/02_finetune_cit-noq/best-fit/nall
+cit-noq,all,42,mean,all weights,38147,9723,1561,390,0.7475356537806517,0.8817063705551027,lr1e-04,0.03874509857341968,8,13,4776,False,runs/02_finetune_cit-noq/mean/nall
+cit-noq,all,42,random,all weights,38147,9723,1561,390,0.7362761096030701,0.880986079094406,lr1e-04,0.03624994610506538,8,13,4776,False,runs/02_finetune_cit-noq/random/nall
+cit-noq,all,42,unmodified,all weights,38147,9723,1561,390,0.32059092638050457,0.8802236843684739,lr1e-04,0.04080713169630745,8,13,4776,False,runs/02_finetune_cit-noq-peptide-axis/unmodified/pall
+cit-noq,25,42,best-fit,new token only,368,173,17,8,0.776775565554471,0.8137603641706617,lr1e-03,0.0,8,13,48,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/best-fit/p25
+cit-noq,50,42,best-fit,new token only,959,212,39,11,0.776775565554471,0.8229080869780572,lr1e-03,0.0,8,13,120,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/best-fit/p50
+cit-noq,100,42,best-fit,new token only,1984,301,83,17,0.776775565554471,0.8335321788793261,lr1e-03,0.0,20,25,620,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/best-fit/p100
+cit-noq,250,42,best-fit,new token only,4681,892,207,43,0.7883073229578935,0.8340580639635833,lr1e-03,0.0,7,12,518,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/best-fit/p250
+cit-noq,500,42,best-fit,new token only,9365,2238,397,103,0.7883073229578935,0.8377578245843069,lr1e-03,0.0,10,15,1470,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/best-fit/p500
+cit-noq,1000,42,best-fit,new token only,19524,4933,798,202,0.7883073229578935,0.8374806304051954,lr1e-03,0.0,11,16,3366,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/best-fit/p1000
+cit-noq,25,42,mean,new token only,368,173,17,8,0.7475356537806517,0.825493863480389,lr1e-03,0.0,45,50,270,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/mean/p25
+cit-noq,50,42,mean,new token only,959,212,39,11,0.7475356537806517,0.8268171030131188,lr1e-03,0.0,8,13,120,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/mean/p50
+cit-noq,100,42,mean,new token only,1984,301,83,17,0.7475356537806517,0.8337762484707686,lr1e-03,0.0,28,33,868,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/mean/p100
+cit-noq,250,42,mean,new token only,4681,892,207,43,0.7475356537806517,0.8330071762043068,lr1e-03,0.0,7,12,518,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/mean/p250
+cit-noq,500,42,mean,new token only,9365,2238,397,103,0.7475356537806517,0.8382962250872403,lr1e-03,0.0,26,31,3822,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/mean/p500
+cit-noq,1000,42,mean,new token only,19524,4933,798,202,0.7475356537806517,0.8381080584829566,lr1e-03,0.0,11,16,3366,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/mean/p1000
+cit-noq,25,42,random,new token only,368,173,17,8,0.7362761096030701,0.8154425786059629,lr1e-03,0.0,84,89,504,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/random/p25
+cit-noq,50,42,random,new token only,959,212,39,11,0.7362761096030701,0.82083685904278,lr1e-03,0.0,23,28,345,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/random/p50
+cit-noq,100,42,random,new token only,1984,301,83,17,0.7362761096030701,0.8271518895178146,lr1e-03,0.0,24,29,744,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/random/p100
+cit-noq,250,42,random,new token only,4681,892,207,43,0.7362761096030701,0.8332890607160477,lr1e-03,0.0,17,22,1258,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/random/p250
+cit-noq,500,42,random,new token only,9365,2238,397,103,0.7362761096030701,0.836421780324905,lr1e-03,0.0,15,20,2205,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/random/p500
+cit-noq,1000,42,random,new token only,19524,4933,798,202,0.7362761096030701,0.8382865553531335,lr1e-03,0.0,22,27,6732,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/random/p1000
+cit-noq,25,42,unmodified,new token only,368,173,17,8,0.32059092638050457,0.798104006930734,lr1e-03,0.0,12,17,72,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/unmodified/p25
+cit-noq,50,42,unmodified,new token only,959,212,39,11,0.32059092638050457,0.8040580383999189,lr1e-03,0.0,6,11,90,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/unmodified/p50
+cit-noq,100,42,unmodified,new token only,1984,301,83,17,0.32059092638050457,0.8344084245057237,lr1e-03,0.0,28,33,868,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/unmodified/p100
+cit-noq,250,42,unmodified,new token only,4681,892,207,43,0.32059092638050457,0.8336059882244738,lr1e-03,0.0,12,17,888,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/unmodified/p250
+cit-noq,500,42,unmodified,new token only,9365,2238,397,103,0.32059092638050457,0.8386942544052918,lr1e-03,0.0,26,31,3822,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/unmodified/p500
+cit-noq,1000,42,unmodified,new token only,19524,4933,798,202,0.32059092638050457,0.8381717051173004,lr1e-03,0.0,13,18,3978,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/unmodified/p1000
+cit-noq,25,43,best-fit,new token only,297,196,19,6,0.786611129973033,0.8192581524718072,lr1e-03,0.0,8,13,40,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/best-fit/p25
+cit-noq,50,43,best-fit,new token only,831,289,40,10,0.786611129973033,0.8240063095774208,lr1e-03,0.0,13,18,169,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/best-fit/p50
+cit-noq,100,43,best-fit,new token only,2065,468,82,18,0.7864472944645214,0.8274455312082606,lr1e-03,0.0,5,10,165,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/best-fit/p100
+cit-noq,250,43,best-fit,new token only,5036,1490,197,53,0.7864472944645214,0.8330180833538952,lr1e-03,0.0,18,23,1422,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/best-fit/p250
+cit-noq,25,43,mean,new token only,297,196,19,6,0.7475356537806517,0.8186331585614873,lr1e-03,0.0,11,16,55,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/mean/p25
+cit-noq,50,43,mean,new token only,831,289,40,10,0.7475356537806517,0.8282485331047114,lr1e-03,0.0,29,34,377,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/mean/p50
+cit-noq,100,43,mean,new token only,2065,468,82,18,0.7475356537806517,0.8219965925633643,lr1e-03,0.0,5,10,165,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/mean/p100
+cit-noq,250,43,mean,new token only,5036,1490,197,53,0.7475356537806517,0.8329746962260343,lr1e-03,0.0,18,23,1422,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/mean/p250
+cit-noq,25,43,random,new token only,297,196,19,6,0.5610025834395405,0.8110304304647349,lr1e-03,0.0,30,35,150,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/random/p25
+cit-noq,50,43,random,new token only,831,289,40,10,0.5610025834395405,0.8075250435503509,lr1e-03,0.0,14,19,182,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/random/p50
+cit-noq,100,43,random,new token only,2065,468,82,18,0.5610025834395405,0.831935780632995,lr1e-03,0.0,34,39,1122,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/random/p100
+cit-noq,250,43,random,new token only,5036,1490,197,53,0.5610025834395405,0.8331612328821104,lr1e-03,0.0,25,30,1975,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/random/p250
+cit-noq,25,43,unmodified,new token only,297,196,19,6,0.32059092638050457,0.8222838093392335,lr1e-03,0.0,38,43,190,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/unmodified/p25
+cit-noq,50,43,unmodified,new token only,831,289,40,10,0.32059092638050457,0.8217030379017238,lr1e-03,0.0,20,25,260,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/unmodified/p50
+cit-noq,100,43,unmodified,new token only,2065,468,82,18,0.32059092638050457,0.8272041464775852,lr1e-03,0.0,12,17,396,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/unmodified/p100
+cit-noq,250,43,unmodified,new token only,5036,1490,197,53,0.32059092638050457,0.8327076023264322,lr1e-03,0.0,18,23,1422,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed43/unmodified/p250
+cit-noq,25,44,best-fit,new token only,670,116,19,6,0.7885918390098382,0.8274800304080164,lr1e-03,0.0,12,17,132,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/best-fit/p25
+cit-noq,50,44,best-fit,new token only,1033,250,38,12,0.7886239977283598,0.829767832861426,lr1e-03,0.0,14,19,238,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/best-fit/p50
+cit-noq,100,44,best-fit,new token only,2015,516,73,27,0.7886239977283598,0.8326980251915148,lr1e-03,0.0,41,46,1312,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/best-fit/p100
+cit-noq,250,44,best-fit,new token only,5039,1254,192,58,0.7886239977283598,0.8352677227650156,lr1e-03,0.0,20,25,1580,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/best-fit/p250
+cit-noq,25,44,mean,new token only,670,116,19,6,0.7475356537806517,0.806657609858075,lr1e-03,0.0,3,8,33,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/mean/p25
+cit-noq,50,44,mean,new token only,1033,250,38,12,0.7475356537806517,0.8282645167132804,lr1e-03,0.0,18,23,306,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/mean/p50
+cit-noq,100,44,mean,new token only,2015,516,73,27,0.7475356537806517,0.8338427186749946,lr1e-03,0.0,28,33,896,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/mean/p100
+cit-noq,250,44,mean,new token only,5039,1254,192,58,0.7475356537806517,0.8360917864696675,lr1e-03,0.0,24,29,1896,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/mean/p250
+cit-noq,25,44,random,new token only,670,116,19,6,0.6825177402526884,0.8171943630029961,lr1e-03,0.0,11,16,121,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/random/p25
+cit-noq,50,44,random,new token only,1033,250,38,12,0.6825177402526884,0.8283310198995836,lr1e-03,0.0,33,38,561,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/random/p50
+cit-noq,100,44,random,new token only,2015,516,73,27,0.6825177402526884,0.8341635795369887,lr1e-03,0.0,18,23,576,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/random/p100
+cit-noq,250,44,random,new token only,5039,1254,192,58,0.6825177402526884,0.8373027206184218,lr1e-03,0.0,20,25,1580,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/random/p250
+cit-noq,25,44,unmodified,new token only,670,116,19,6,0.32059092638050457,0.7996371525658004,lr1e-03,0.0,10,15,110,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/unmodified/p25
+cit-noq,50,44,unmodified,new token only,1033,250,38,12,0.32059092638050457,0.7919252671652066,lr1e-03,0.0,5,10,85,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/unmodified/p50
+cit-noq,100,44,unmodified,new token only,2015,516,73,27,0.32059092638050457,0.833112650618432,lr1e-03,0.0,20,25,640,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/unmodified/p100
+cit-noq,250,44,unmodified,new token only,5039,1254,192,58,0.32059092638050457,0.8353529627970937,lr1e-03,0.0,30,35,2370,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis-seed44/unmodified/p250
+cit-noq,all,42,best-fit,new token only,38147,9723,1561,390,0.7886239977283598,0.8381962196288568,lr1e-03,0.0,11,16,6567,False,runs/02_finetune_cit-noq_train_new_tokens_only-lr1e-3/best-fit/nall
+cit-noq,all,42,mean,new token only,38147,9723,1561,390,0.7475356537806517,0.8396780239952036,lr1e-03,0.0,18,23,10746,False,runs/02_finetune_cit-noq_train_new_tokens_only-lr1e-3/mean/nall
+cit-noq,all,42,random,new token only,38147,9723,1561,390,0.7362761096030701,0.8383974925653754,lr1e-03,0.0,11,16,6567,False,runs/02_finetune_cit-noq_train_new_tokens_only-lr1e-3/random/nall
+cit-noq,all,42,unmodified,new token only,38147,9723,1561,390,0.32059092638050457,0.8384442012493243,lr1e-03,0.0,11,16,6567,False,runs/02_finetune_cit-noq_train_new_tokens_only-peptide-axis/unmodified/pall
+phospho,25,42,best-fit,all weights,399,60,22,3,0.7777951014664843,0.7839351216389698,lr1e-04,0.04797625228960467,8,13,56,False,runs/02_finetune_phospho-peptide-axis/best-fit/p25
+phospho,50,42,best-fit,all weights,737,98,44,6,0.7771649496021966,0.7952477850995098,lr1e-04,0.054419706383087574,6,11,72,False,runs/02_finetune_phospho-peptide-axis/best-fit/p50
+phospho,100,42,best-fit,all weights,1640,353,86,14,0.7781170524152974,0.8246000786730152,lr1e-04,0.062047146152942045,34,39,884,False,runs/02_finetune_phospho-peptide-axis/best-fit/p100
+phospho,250,42,best-fit,all weights,4103,914,205,45,0.7771649496021966,0.8271322484695303,lr1e-04,0.0779149549707725,24,29,1560,False,runs/02_finetune_phospho-peptide-axis/best-fit/p250
+phospho,500,42,best-fit,all weights,8821,2070,403,97,0.7771649496021966,0.8509470306125169,lr1e-04,0.0678157209667889,17,22,2346,False,runs/02_finetune_phospho-peptide-axis/best-fit/p500
+phospho,1000,42,best-fit,all weights,17211,4055,806,194,0.7771649496021966,0.8696160384050391,lr1e-04,0.05648073207622639,8,13,2152,False,runs/02_finetune_phospho-peptide-axis/best-fit/p1000
+phospho,2500,42,best-fit,all weights,42266,10016,2003,497,0.7781170524152974,0.8861980808498182,lr1e-04,0.04537685790836066,5,10,3305,False,runs/02_finetune_phospho-peptide-axis/best-fit/p2500
+phospho,5000,42,best-fit,all weights,84674,19999,4034,966,0.7781170524152974,0.8950883217076611,lr1e-04,0.045467009105154554,6,11,7944,False,runs/02_finetune_phospho-peptide-axis/best-fit/p5000
+phospho,10000,42,best-fit,all weights,171357,41555,8039,1961,0.7780340782134851,0.9026326421290449,lr1e-04,0.044273370844890136,5,10,13390,False,runs/02_finetune_phospho-peptide-axis/best-fit/p10000
+phospho,25,42,mean,all weights,399,60,22,3,0.745023820480579,0.7487310083843901,lr1e-04,0.07167313346161452,15,20,105,False,runs/02_finetune_phospho-peptide-axis/mean/p25
+phospho,50,42,mean,all weights,737,98,44,6,0.745023820480579,0.7580202372917728,lr1e-04,0.06913863139211007,6,11,72,False,runs/02_finetune_phospho-peptide-axis/mean/p50
+phospho,100,42,mean,all weights,1640,353,86,14,0.745023820480579,0.7625005502343991,lr1e-04,0.05612660610091669,2,7,52,False,runs/02_finetune_phospho-peptide-axis/mean/p100
+phospho,250,42,mean,all weights,4103,914,205,45,0.745023820480579,0.7992018972823786,lr1e-04,0.0924982966377157,24,29,1560,False,runs/02_finetune_phospho-peptide-axis/mean/p250
+phospho,500,42,mean,all weights,8821,2070,403,97,0.745023820480579,0.8375530350753684,lr1e-04,0.07355829813415493,15,20,2070,False,runs/02_finetune_phospho-peptide-axis/mean/p500
+phospho,1000,42,mean,all weights,17211,4055,806,194,0.745023820480579,0.864915786166385,lr1e-04,0.06341897388782058,15,20,4035,False,runs/02_finetune_phospho-peptide-axis/mean/p1000
+phospho,2500,42,mean,all weights,42266,10016,2003,497,0.745023820480579,0.8839746675466886,lr1e-04,0.054427789663797466,12,17,7932,False,runs/02_finetune_phospho-peptide-axis/mean/p2500
+phospho,5000,42,mean,all weights,84674,19999,4034,966,0.745023820480579,0.8938273394550151,lr1e-04,0.04757536305278631,6,11,7944,False,runs/02_finetune_phospho-peptide-axis/mean/p5000
+phospho,10000,42,mean,all weights,171357,41555,8039,1961,0.745023820480579,0.9023604512287418,lr1e-04,0.045329636268768736,5,10,13390,False,runs/02_finetune_phospho-peptide-axis/mean/p10000
+phospho,25,42,random,all weights,399,60,22,3,0.7088029617538592,0.7262748630623932,lr1e-04,0.06148832436766383,13,18,91,False,runs/02_finetune_phospho-peptide-axis/random/p25
+phospho,50,42,random,all weights,737,98,44,6,0.7088029617538592,0.7532405353451992,lr1e-04,0.0678145458513788,16,21,192,False,runs/02_finetune_phospho-peptide-axis/random/p50
+phospho,100,42,random,all weights,1640,353,86,14,0.7088029617538592,0.7627970849666607,lr1e-04,0.07214325096452912,8,13,208,False,runs/02_finetune_phospho-peptide-axis/random/p100
+phospho,250,42,random,all weights,4103,914,205,45,0.7088029617538592,0.8144099198635816,lr1e-04,0.07753013865546365,24,29,1560,False,runs/02_finetune_phospho-peptide-axis/random/p250
+phospho,500,42,random,all weights,8821,2070,403,97,0.7088029617538592,0.8405720029920735,lr1e-04,0.066955812230303,12,17,1656,False,runs/02_finetune_phospho-peptide-axis/random/p500
+phospho,1000,42,random,all weights,17211,4055,806,194,0.7088029617538592,0.8623470391016439,lr1e-04,0.05843759710869356,13,18,3497,False,runs/02_finetune_phospho-peptide-axis/random/p1000
+phospho,2500,42,random,all weights,42266,10016,2003,497,0.7088029617538592,0.8797404910550825,lr1e-04,0.054411944486732144,10,15,6610,False,runs/02_finetune_phospho-peptide-axis/random/p2500
+phospho,5000,42,random,all weights,84674,19999,4034,966,0.7088029617538592,0.8924583961236412,lr1e-04,0.04823607278944397,9,14,11916,False,runs/02_finetune_phospho-peptide-axis/random/p5000
+phospho,10000,42,random,all weights,171357,41555,8039,1961,0.7088029617538592,0.9009072975839605,lr1e-04,0.042668783789492126,5,10,13390,False,runs/02_finetune_phospho-peptide-axis/random/p10000
+phospho,25,42,unmodified,all weights,399,60,22,3,0.7390361223130775,0.7470766818585628,lr1e-04,0.07985758641529928,24,29,168,False,runs/02_finetune_phospho-peptide-axis/unmodified/p25
+phospho,50,42,unmodified,all weights,737,98,44,6,0.7390361223130775,0.754712354537584,lr1e-04,0.06798625767397537,6,11,72,False,runs/02_finetune_phospho-peptide-axis/unmodified/p50
+phospho,100,42,unmodified,all weights,1640,353,86,14,0.7390361223130775,0.7616375242000181,lr1e-04,0.07227765150520826,4,9,104,False,runs/02_finetune_phospho-peptide-axis/unmodified/p100
+phospho,250,42,unmodified,all weights,4103,914,205,45,0.7390361223130775,0.8074795058248807,lr1e-04,0.0894830919644134,24,29,1560,False,runs/02_finetune_phospho-peptide-axis/unmodified/p250
+phospho,500,42,unmodified,all weights,8821,2070,403,97,0.7390361223130775,0.84710992282428,lr1e-04,0.07396145348984162,24,29,3312,False,runs/02_finetune_phospho-peptide-axis/unmodified/p500
+phospho,1000,42,unmodified,all weights,17211,4055,806,194,0.7390361223130775,0.8676929403421844,lr1e-04,0.06582292287915315,13,18,3497,False,runs/02_finetune_phospho-peptide-axis/unmodified/p1000
+phospho,2500,42,unmodified,all weights,42266,10016,2003,497,0.7390361223130775,0.8840647315234753,lr1e-04,0.05447925648938812,5,10,3305,False,runs/02_finetune_phospho-peptide-axis/unmodified/p2500
+phospho,5000,42,unmodified,all weights,84674,19999,4034,966,0.7390361223130775,0.8943672785969505,lr1e-04,0.0482617509278378,6,11,7944,False,runs/02_finetune_phospho-peptide-axis/unmodified/p5000
+phospho,10000,42,unmodified,all weights,171357,41555,8039,1961,0.7390361223130775,0.9023516224666924,lr1e-04,0.045857482232410374,5,10,13390,False,runs/02_finetune_phospho-peptide-axis/unmodified/p10000
+phospho,25,43,best-fit,all weights,511,92,23,2,0.7781170524152974,0.795276536715678,lr1e-04,0.04669898903665204,37,42,296,False,runs/02_finetune_phospho-peptide-axis-seed43/best-fit/p25
+phospho,50,43,best-fit,all weights,937,300,43,7,0.7781170524152974,0.8097005479287434,lr1e-04,0.049747036825772195,25,30,375,False,runs/02_finetune_phospho-peptide-axis-seed43/best-fit/p50
+phospho,100,43,best-fit,all weights,1923,539,86,14,0.7781170524152974,0.8197697507835322,lr1e-04,0.046190339362870425,8,13,248,False,runs/02_finetune_phospho-peptide-axis-seed43/best-fit/p100
+phospho,250,43,best-fit,all weights,4490,1290,202,48,0.7781170524152974,0.8434224639254428,lr1e-04,0.05077393917126316,13,18,923,False,runs/02_finetune_phospho-peptide-axis-seed43/best-fit/p250
+phospho,25,43,mean,all weights,511,92,23,2,0.745023820480579,0.745023820480579,initial,0.0,1,6,8,False,runs/02_finetune_phospho-peptide-axis-seed43/mean/p25
+phospho,50,43,mean,all weights,937,300,43,7,0.745023820480579,0.7648852270518336,lr1e-04,0.08688036149119371,35,40,525,False,runs/02_finetune_phospho-peptide-axis-seed43/mean/p50
+phospho,100,43,mean,all weights,1923,539,86,14,0.745023820480579,0.7718729106996929,lr1e-04,0.0687398215807773,3,8,93,False,runs/02_finetune_phospho-peptide-axis-seed43/mean/p100
+phospho,250,43,mean,all weights,4490,1290,202,48,0.745023820480579,0.8160462825684076,lr1e-04,0.08596715207289019,39,44,2769,False,runs/02_finetune_phospho-peptide-axis-seed43/mean/p250
+phospho,25,43,random,all weights,511,92,23,2,0.7002550033672255,0.7002550033672255,initial,0.0,1,6,8,False,runs/02_finetune_phospho-peptide-axis-seed43/random/p25
+phospho,50,43,random,all weights,937,300,43,7,0.7002550033672255,0.7659247901294925,lr1e-04,0.07386028508878151,51,56,765,False,runs/02_finetune_phospho-peptide-axis-seed43/random/p50
+phospho,100,43,random,all weights,1923,539,86,14,0.7002550033672255,0.7882801881087895,lr1e-04,0.07589124468502484,29,34,899,False,runs/02_finetune_phospho-peptide-axis-seed43/random/p100
+phospho,250,43,random,all weights,4490,1290,202,48,0.7002550033672255,0.8215341926598201,lr1e-04,0.07176989645110954,28,33,1988,False,runs/02_finetune_phospho-peptide-axis-seed43/random/p250
+phospho,25,43,unmodified,all weights,511,92,23,2,0.7390361223130775,0.756441849513668,lr1e-04,0.061515946265623844,7,12,56,False,runs/02_finetune_phospho-peptide-axis-seed43/unmodified/p25
+phospho,50,43,unmodified,all weights,937,300,43,7,0.7390361223130775,0.7648250355757759,lr1e-04,0.08040918576581624,13,18,195,False,runs/02_finetune_phospho-peptide-axis-seed43/unmodified/p50
+phospho,100,43,unmodified,all weights,1923,539,86,14,0.7390361223130775,0.774731478275375,lr1e-04,0.07514105287111317,4,9,124,False,runs/02_finetune_phospho-peptide-axis-seed43/unmodified/p100
+phospho,250,43,unmodified,all weights,4490,1290,202,48,0.7390361223130775,0.8213045009896827,lr1e-04,0.08884100376735127,50,55,3550,False,runs/02_finetune_phospho-peptide-axis-seed43/unmodified/p250
+phospho,25,44,best-fit,all weights,565,74,22,3,0.7643287471067701,0.7778252101563362,lr1e-04,0.02021703177022205,2,7,18,False,runs/02_finetune_phospho-peptide-axis-seed44/best-fit/p25
+phospho,50,44,best-fit,all weights,839,229,41,9,0.7733591644818578,0.7969712456226123,lr1e-04,0.05496833433832293,15,20,210,False,runs/02_finetune_phospho-peptide-axis-seed44/best-fit/p50
+phospho,100,44,best-fit,all weights,1686,286,84,16,0.7766609746018349,0.8146159915427269,lr1e-04,0.06316281161719539,37,42,999,False,runs/02_finetune_phospho-peptide-axis-seed44/best-fit/p100
+phospho,250,44,best-fit,all weights,4205,871,207,43,0.7780340782134851,0.829447219435224,lr1e-04,0.06822315093487619,17,22,1122,False,runs/02_finetune_phospho-peptide-axis-seed44/best-fit/p250
+phospho,25,44,mean,all weights,565,74,22,3,0.745023820480579,0.7649567000306001,lr1e-04,0.044159231230830986,3,8,27,False,runs/02_finetune_phospho-peptide-axis-seed44/mean/p25
+phospho,50,44,mean,all weights,839,229,41,9,0.745023820480579,0.745023820480579,initial,0.0,1,6,14,False,runs/02_finetune_phospho-peptide-axis-seed44/mean/p50
+phospho,100,44,mean,all weights,1686,286,84,16,0.745023820480579,0.7711583180862861,lr1e-04,0.04511146221213891,2,7,54,False,runs/02_finetune_phospho-peptide-axis-seed44/mean/p100
+phospho,250,44,mean,all weights,4205,871,207,43,0.745023820480579,0.8171367404639216,lr1e-04,0.08351452002827942,57,62,3762,False,runs/02_finetune_phospho-peptide-axis-seed44/mean/p250
+phospho,25,44,random,all weights,565,74,22,3,0.6926204727455396,0.6926204727455396,initial,0.0,1,6,9,False,runs/02_finetune_phospho-peptide-axis-seed44/random/p25
+phospho,50,44,random,all weights,839,229,41,9,0.6926204727455396,0.7642037072525962,lr1e-04,0.06539805031047674,16,21,224,False,runs/02_finetune_phospho-peptide-axis-seed44/random/p50
+phospho,100,44,random,all weights,1686,286,84,16,0.6926204727455396,0.7900322891412574,lr1e-04,0.0689183255341308,37,42,999,False,runs/02_finetune_phospho-peptide-axis-seed44/random/p100
+phospho,250,44,random,all weights,4205,871,207,43,0.6926204727455396,0.8238223076544469,lr1e-04,0.07266374181757695,41,46,2706,False,runs/02_finetune_phospho-peptide-axis-seed44/random/p250
+phospho,25,44,unmodified,all weights,565,74,22,3,0.7390361223130775,0.7623511275471535,lr1e-04,0.07140022402825519,21,26,189,False,runs/02_finetune_phospho-peptide-axis-seed44/unmodified/p25
+phospho,50,44,unmodified,all weights,839,229,41,9,0.7390361223130775,0.7604979884193348,lr1e-04,0.024763356324236208,1,6,14,False,runs/02_finetune_phospho-peptide-axis-seed44/unmodified/p50
+phospho,100,44,unmodified,all weights,1686,286,84,16,0.7390361223130775,0.7775262255994435,lr1e-04,0.0656257265149367,10,15,270,False,runs/02_finetune_phospho-peptide-axis-seed44/unmodified/p100
+phospho,250,44,unmodified,all weights,4205,871,207,43,0.7390361223130775,0.8185776528861665,lr1e-04,0.07722578469319297,17,22,1122,False,runs/02_finetune_phospho-peptide-axis-seed44/unmodified/p250
+phospho,all,42,best-fit,all weights,696054,178273,32851,8373,0.7780340782134851,0.9144733275691795,lr1e-04,0.05063459786989988,8,13,87008,False,runs/02_finetune_phospho/best-fit/nall
+phospho,all,42,mean,all weights,696054,178273,32851,8373,0.745023820480579,0.9145599474867918,lr1e-04,0.049405905249734205,8,13,87008,False,runs/02_finetune_phospho/mean/nall
+phospho,all,42,random,all weights,696054,178273,32851,8373,0.7088029617538592,0.9145876087647469,lr1e-04,0.0439827067425127,8,13,87008,False,runs/02_finetune_phospho/random/nall
+phospho,all,42,unmodified,all weights,696054,178273,32851,8373,0.7390361223130775,0.9146788920762763,lr1e-04,0.0483023443439603,8,13,87008,False,runs/02_finetune_phospho-peptide-axis/unmodified/pall
+phospho,25,42,best-fit,new token only,399,60,22,3,0.7777951014664843,0.7906188636431553,lr1e-03,0.0,13,18,91,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p25
+phospho,50,42,best-fit,new token only,737,98,44,6,0.7771649496021966,0.8165132067635837,lr1e-03,0.0,41,46,492,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p50
+phospho,100,42,best-fit,new token only,1640,353,86,14,0.7781170524152974,0.8264541566966531,lr1e-03,0.0,20,25,520,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p100
+phospho,250,42,best-fit,new token only,4103,914,205,45,0.7771649496021966,0.837475308798028,lr1e-03,0.0,20,25,1300,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p250
+phospho,500,42,best-fit,new token only,8821,2070,403,97,0.7771649496021966,0.8386603711199794,lr1e-03,0.0,16,21,2208,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p500
+phospho,1000,42,best-fit,new token only,17211,4055,806,194,0.7771649496021966,0.842337754850713,lr1e-03,0.0,7,12,1883,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p1000
+phospho,2500,42,best-fit,new token only,42266,10016,2003,497,0.7781170524152974,0.8418429876077249,lr1e-03,0.0,12,17,7932,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p2500
+phospho,5000,42,best-fit,new token only,84674,19999,4034,966,0.7781170524152974,0.8423302079608634,lr1e-03,0.0,8,13,10592,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p5000
+phospho,10000,42,best-fit,new token only,171357,41555,8039,1961,0.7780340782134851,0.8435804468881796,lr1e-03,0.0,8,13,21424,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/best-fit/p10000
+phospho,25,42,mean,new token only,399,60,22,3,0.745023820480579,0.7851229049017721,lr1e-03,0.0,21,26,147,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p25
+phospho,50,42,mean,new token only,737,98,44,6,0.745023820480579,0.7780550634016832,lr1e-03,0.0,4,9,48,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p50
+phospho,100,42,mean,new token only,1640,353,86,14,0.745023820480579,0.8230101611253373,lr1e-03,0.0,38,43,988,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p100
+phospho,250,42,mean,new token only,4103,914,205,45,0.745023820480579,0.8372931293099146,lr1e-03,0.0,20,25,1300,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p250
+phospho,500,42,mean,new token only,8821,2070,403,97,0.745023820480579,0.838571977730002,lr1e-03,0.0,16,21,2208,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p500
+phospho,1000,42,mean,new token only,17211,4055,806,194,0.745023820480579,0.841914047390746,lr1e-03,0.0,7,12,1883,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p1000
+phospho,2500,42,mean,new token only,42266,10016,2003,497,0.745023820480579,0.8421418285155404,lr1e-03,0.0,12,17,7932,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p2500
+phospho,5000,42,mean,new token only,84674,19999,4034,966,0.745023820480579,0.8426088758175649,lr1e-03,0.0,6,11,7944,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p5000
+phospho,10000,42,mean,new token only,171357,41555,8039,1961,0.745023820480579,0.8436161996705471,lr1e-03,0.0,8,13,21424,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/mean/p10000
+phospho,25,42,random,new token only,399,60,22,3,0.7088029617538592,0.7486013629407622,lr1e-03,0.0,25,30,175,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p25
+phospho,50,42,random,new token only,737,98,44,6,0.7088029617538592,0.7632839016417889,lr1e-03,0.0,10,15,120,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p50
+phospho,100,42,random,new token only,1640,353,86,14,0.7088029617538592,0.7610813696528058,lr1e-03,0.0,4,9,104,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p100
+phospho,250,42,random,new token only,4103,914,205,45,0.7088029617538592,0.8370065149017125,lr1e-03,0.0,45,50,2925,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p250
+phospho,500,42,random,new token only,8821,2070,403,97,0.7088029617538592,0.8389926430649819,lr1e-03,0.0,25,30,3450,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p500
+phospho,1000,42,random,new token only,17211,4055,806,194,0.7088029617538592,0.8419302158804987,lr1e-03,0.0,23,28,6187,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p1000
+phospho,2500,42,random,new token only,42266,10016,2003,497,0.7088029617538592,0.8420008099974075,lr1e-03,0.0,12,17,7932,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p2500
+phospho,5000,42,random,new token only,84674,19999,4034,966,0.7088029617538592,0.8427209256148787,lr1e-03,0.0,15,20,19860,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p5000
+phospho,10000,42,random,new token only,171357,41555,8039,1961,0.7088029617538592,0.8435164061316216,lr1e-03,0.0,8,13,21424,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/random/p10000
+phospho,25,42,unmodified,new token only,399,60,22,3,0.7390361223130775,0.7695669539388625,lr1e-03,0.0,14,19,98,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p25
+phospho,50,42,unmodified,new token only,737,98,44,6,0.7390361223130775,0.8073438080825783,lr1e-03,0.0,34,39,408,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p50
+phospho,100,42,unmodified,new token only,1640,353,86,14,0.7390361223130775,0.7930426092133155,lr1e-03,0.0,3,8,78,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p100
+phospho,250,42,unmodified,new token only,4103,914,205,45,0.7390361223130775,0.8369609122804642,lr1e-03,0.0,15,20,975,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p250
+phospho,500,42,unmodified,new token only,8821,2070,403,97,0.7390361223130775,0.8385639858647147,lr1e-03,0.0,16,21,2208,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p500
+phospho,1000,42,unmodified,new token only,17211,4055,806,194,0.7390361223130775,0.8418904912494305,lr1e-03,0.0,5,10,1345,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p1000
+phospho,2500,42,unmodified,new token only,42266,10016,2003,497,0.7390361223130775,0.8423957059234038,lr1e-03,0.0,5,10,3305,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p2500
+phospho,5000,42,unmodified,new token only,84674,19999,4034,966,0.7390361223130775,0.8423945446308665,lr1e-03,0.0,8,13,10592,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p5000
+phospho,10000,42,unmodified,new token only,171357,41555,8039,1961,0.7390361223130775,0.843592910587886,lr1e-03,0.0,6,11,16068,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/p10000
+phospho,25,43,best-fit,new token only,511,92,23,2,0.7781170524152974,0.8138610015554648,lr1e-03,0.0,15,20,120,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/best-fit/p25
+phospho,50,43,best-fit,new token only,937,300,43,7,0.7781170524152974,0.824271099359016,lr1e-03,0.0,13,18,195,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/best-fit/p50
+phospho,100,43,best-fit,new token only,1923,539,86,14,0.7781170524152974,0.8304067542114388,lr1e-03,0.0,44,49,1364,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/best-fit/p100
+phospho,250,43,best-fit,new token only,4490,1290,202,48,0.7781170524152974,0.8336723621736057,lr1e-03,0.0,24,29,1704,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/best-fit/p250
+phospho,25,43,mean,new token only,511,92,23,2,0.745023820480579,0.7995015319742982,lr1e-03,0.0,7,12,56,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/mean/p25
+phospho,50,43,mean,new token only,937,300,43,7,0.745023820480579,0.8254905141789943,lr1e-03,0.0,38,43,570,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/mean/p50
+phospho,100,43,mean,new token only,1923,539,86,14,0.745023820480579,0.8316792022452622,lr1e-03,0.0,35,40,1085,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/mean/p100
+phospho,250,43,mean,new token only,4490,1290,202,48,0.745023820480579,0.8350545921623542,lr1e-03,0.0,24,29,1704,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/mean/p250
+phospho,25,43,random,new token only,511,92,23,2,0.7002550033672255,0.7807366482937225,lr1e-03,0.0,16,21,128,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/random/p25
+phospho,50,43,random,new token only,937,300,43,7,0.7002550033672255,0.8175841842788946,lr1e-03,0.0,130,135,1950,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/random/p50
+phospho,100,43,random,new token only,1923,539,86,14,0.7002550033672255,0.8266229412431936,lr1e-03,0.0,66,71,2046,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/random/p100
+phospho,250,43,random,new token only,4490,1290,202,48,0.7002550033672255,0.8327961866265008,lr1e-03,0.0,43,48,3053,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/random/p250
+phospho,25,43,unmodified,new token only,511,92,23,2,0.7390361223130775,0.7920358989877496,lr1e-03,0.0,5,10,40,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/unmodified/p25
+phospho,50,43,unmodified,new token only,937,300,43,7,0.7390361223130775,0.8201473180508931,lr1e-03,0.0,13,18,195,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/unmodified/p50
+phospho,100,43,unmodified,new token only,1923,539,86,14,0.7390361223130775,0.830924539319073,lr1e-03,0.0,39,44,1209,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/unmodified/p100
+phospho,250,43,unmodified,new token only,4490,1290,202,48,0.7390361223130775,0.8343278758547918,lr1e-03,0.0,24,29,1704,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed43/unmodified/p250
+phospho,25,44,best-fit,new token only,565,74,22,3,0.7643287471067701,0.8070265584656633,lr1e-03,0.0,42,47,378,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/best-fit/p25
+phospho,50,44,best-fit,new token only,839,229,41,9,0.7733591644818578,0.8126595228472784,lr1e-03,0.0,26,31,364,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/best-fit/p50
+phospho,100,44,best-fit,new token only,1686,286,84,16,0.7766609746018349,0.8281127935881694,lr1e-03,0.0,51,56,1377,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/best-fit/p100
+phospho,250,44,best-fit,new token only,4205,871,207,43,0.7780340782134851,0.8336798852693275,lr1e-03,0.0,41,46,2706,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/best-fit/p250
+phospho,25,44,mean,new token only,565,74,22,3,0.745023820480579,0.8092336005304386,lr1e-03,0.0,42,47,378,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/mean/p25
+phospho,50,44,mean,new token only,839,229,41,9,0.745023820480579,0.803820541761066,lr1e-03,0.0,20,25,280,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/mean/p50
+phospho,100,44,mean,new token only,1686,286,84,16,0.745023820480579,0.8263051381140354,lr1e-03,0.0,55,60,1485,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/mean/p100
+phospho,250,44,mean,new token only,4205,871,207,43,0.745023820480579,0.8333103791115097,lr1e-03,0.0,34,39,2244,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/mean/p250
+phospho,25,44,random,new token only,565,74,22,3,0.6926204727455396,0.8131602829127123,lr1e-03,0.0,60,65,540,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/random/p25
+phospho,50,44,random,new token only,839,229,41,9,0.6926204727455396,0.7680002141203581,lr1e-03,0.0,11,16,154,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/random/p50
+phospho,100,44,random,new token only,1686,286,84,16,0.6926204727455396,0.8214918220332864,lr1e-03,0.0,55,60,1485,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/random/p100
+phospho,250,44,random,new token only,4205,871,207,43,0.6926204727455396,0.834600470102709,lr1e-03,0.0,41,46,2706,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/random/p250
+phospho,25,44,unmodified,new token only,565,74,22,3,0.7390361223130775,0.8090072507429059,lr1e-03,0.0,40,45,360,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/unmodified/p25
+phospho,50,44,unmodified,new token only,839,229,41,9,0.7390361223130775,0.8016047118211209,lr1e-03,0.0,11,16,154,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/unmodified/p50
+phospho,100,44,unmodified,new token only,1686,286,84,16,0.7390361223130775,0.8293340117382,lr1e-03,0.0,55,60,1485,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/unmodified/p100
+phospho,250,44,unmodified,new token only,4205,871,207,43,0.7390361223130775,0.8345324450109994,lr1e-03,0.0,41,46,2706,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis-seed44/unmodified/p250
+phospho,all,42,best-fit,new token only,696054,178273,32851,8373,0.7780340782134851,0.8438308176826879,lr1e-03,0.0,1,6,10876,False,runs/02_finetune_phospho_train_new_tokens_only-lr1e-3/best-fit/nall
+phospho,all,42,mean,new token only,696054,178273,32851,8373,0.745023820480579,0.843688097898188,lr1e-03,0.0,1,6,10876,False,runs/02_finetune_phospho_train_new_tokens_only-lr1e-3/mean/nall
+phospho,all,42,random,new token only,696054,178273,32851,8373,0.7088029617538592,0.8439039207899856,lr1e-03,0.0,1,6,10876,False,runs/02_finetune_phospho_train_new_tokens_only-lr1e-3/random/nall
+phospho,all,42,unmodified,new token only,696054,178273,32851,8373,0.7390361223130775,0.8436037377235387,lr1e-03,0.0,1,6,10876,False,runs/02_finetune_phospho_train_new_tokens_only-peptide-axis/unmodified/pall
+pyroglu-e,25,42,best-fit,all weights,760,211,21,4,0.7085644444331745,0.8349054540264391,lr1e-04,0.07405908506201153,7,12,84,False,runs/02_finetune_pyroglu-e-peptide-axis/best-fit/p25
+pyroglu-e,50,42,best-fit,all weights,1333,310,43,7,0.7085644444331745,0.8544924315662332,lr1e-04,0.09111996442029724,8,13,168,False,runs/02_finetune_pyroglu-e-peptide-axis/best-fit/p50
+pyroglu-e,100,42,best-fit,all weights,2403,855,79,21,0.7085644444331745,0.8677240752501403,lr1e-04,0.10720853310337297,9,14,342,False,runs/02_finetune_pyroglu-e-peptide-axis/best-fit/p100
+pyroglu-e,250,42,best-fit,all weights,6148,1792,200,50,0.7085644444331745,0.8826351957575997,lr1e-04,0.12149846568312817,11,16,1067,False,runs/02_finetune_pyroglu-e-peptide-axis/best-fit/p250
+pyroglu-e,500,42,best-fit,all weights,11834,3098,403,97,0.7085644444331745,0.8948385612491361,lr1e-04,0.12564331691468023,5,10,925,False,runs/02_finetune_pyroglu-e-peptide-axis/best-fit/p500
+pyroglu-e,25,42,mean,all weights,760,211,21,4,0.6024309236508016,0.8245244341332201,lr1e-04,0.1444131110379202,21,26,252,False,runs/02_finetune_pyroglu-e-peptide-axis/mean/p25
+pyroglu-e,50,42,mean,all weights,1333,310,43,7,0.6024309236508016,0.8491782822402354,lr1e-04,0.16447105737441392,15,20,315,False,runs/02_finetune_pyroglu-e-peptide-axis/mean/p50
+pyroglu-e,100,42,mean,all weights,2403,855,79,21,0.6024309236508016,0.8636605804318246,lr1e-04,0.17501500842156947,11,16,418,False,runs/02_finetune_pyroglu-e-peptide-axis/mean/p100
+pyroglu-e,250,42,mean,all weights,6148,1792,200,50,0.6024309236508016,0.8822493307307715,lr1e-04,0.18488245305759632,11,16,1067,False,runs/02_finetune_pyroglu-e-peptide-axis/mean/p250
+pyroglu-e,500,42,mean,all weights,11834,3098,403,97,0.6024309236508016,0.8923821172404365,lr1e-04,0.19538216833612854,12,17,2220,False,runs/02_finetune_pyroglu-e-peptide-axis/mean/p500
+pyroglu-e,25,42,random,all weights,760,211,21,4,0.6042704809119884,0.8182760065744439,lr1e-04,0.11382819908990394,21,26,252,False,runs/02_finetune_pyroglu-e-peptide-axis/random/p25
+pyroglu-e,50,42,random,all weights,1333,310,43,7,0.6042704809119884,0.8431664955662441,lr1e-04,0.1357442347769977,25,30,525,False,runs/02_finetune_pyroglu-e-peptide-axis/random/p50
+pyroglu-e,100,42,random,all weights,2403,855,79,21,0.6042704809119884,0.8577339410983007,lr1e-04,0.1482470208202722,16,21,608,False,runs/02_finetune_pyroglu-e-peptide-axis/random/p100
+pyroglu-e,250,42,random,all weights,6148,1792,200,50,0.6042704809119884,0.8800125787461057,lr1e-04,0.15822549897819538,11,16,1067,False,runs/02_finetune_pyroglu-e-peptide-axis/random/p250
+pyroglu-e,500,42,random,all weights,11834,3098,403,97,0.6042704809119884,0.8909708004536281,lr1e-04,0.17038744058573196,9,14,1665,False,runs/02_finetune_pyroglu-e-peptide-axis/random/p500
+pyroglu-e,25,42,unmodified,all weights,760,211,21,4,0.6678872888990045,0.8319938388318092,lr1e-04,0.10249982279767544,21,26,252,False,runs/02_finetune_pyroglu-e-peptide-axis/unmodified/p25
+pyroglu-e,50,42,unmodified,all weights,1333,310,43,7,0.6678872888990045,0.8522973799033631,lr1e-04,0.11939955049393625,15,20,315,False,runs/02_finetune_pyroglu-e-peptide-axis/unmodified/p50
+pyroglu-e,100,42,unmodified,all weights,2403,855,79,21,0.6678872888990045,0.865281653750651,lr1e-04,0.13664699712414252,13,18,494,False,runs/02_finetune_pyroglu-e-peptide-axis/unmodified/p100
+pyroglu-e,250,42,unmodified,all weights,6148,1792,200,50,0.6678872888990045,0.8818278558745235,lr1e-04,0.1462652957465027,11,16,1067,False,runs/02_finetune_pyroglu-e-peptide-axis/unmodified/p250
+pyroglu-e,500,42,unmodified,all weights,11834,3098,403,97,0.6678872888990045,0.8902237509299816,lr1e-04,0.15288920461433786,5,10,925,False,runs/02_finetune_pyroglu-e-peptide-axis/unmodified/p500
+pyroglu-e,25,43,best-fit,all weights,572,253,18,7,0.7085644444331745,0.8306835672906283,lr1e-04,0.08229617298302427,26,31,234,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/best-fit/p25
+pyroglu-e,50,43,best-fit,all weights,1193,370,38,12,0.7085644444331745,0.8514213187591662,lr1e-04,0.10222437600746404,15,20,285,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/best-fit/p50
+pyroglu-e,100,43,best-fit,all weights,2361,785,75,25,0.7085644444331745,0.8673377345112057,lr1e-04,0.11195042776370023,8,13,296,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/best-fit/p100
+pyroglu-e,250,43,best-fit,all weights,6014,1754,195,55,0.7085644444331745,0.8822213004913745,lr1e-04,0.12088015474146652,5,10,470,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/best-fit/p250
+pyroglu-e,25,43,mean,all weights,572,253,18,7,0.6024309236508016,0.8155330145545653,lr1e-04,0.14812481102113095,43,48,387,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/mean/p25
+pyroglu-e,50,43,mean,all weights,1193,370,38,12,0.6024309236508016,0.8422552814336933,lr1e-04,0.16814405002277732,16,21,304,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/mean/p50
+pyroglu-e,100,43,mean,all weights,2361,785,75,25,0.6024309236508016,0.8627855125040909,lr1e-04,0.18498838195154965,12,17,444,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/mean/p100
+pyroglu-e,250,43,mean,all weights,6014,1754,195,55,0.6024309236508016,0.8790392989440693,lr1e-04,0.18996657210832013,5,10,470,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/mean/p250
+pyroglu-e,25,43,random,all weights,572,253,18,7,0.5467445909634107,0.8011626002731707,lr1e-04,0.15078626917792826,43,48,387,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/random/p25
+pyroglu-e,50,43,random,all weights,1193,370,38,12,0.5467445909634107,0.8285747639509792,lr1e-04,0.16799877377315808,21,26,399,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/random/p50
+pyroglu-e,100,43,random,all weights,2361,785,75,25,0.5467445909634107,0.8527157336357285,lr1e-04,0.18137100467231004,14,19,518,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/random/p100
+pyroglu-e,250,43,random,all weights,6014,1754,195,55,0.5467445909634107,0.8748612643610826,lr1e-04,0.1840549773086172,9,14,846,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/random/p250
+pyroglu-e,25,43,unmodified,all weights,572,253,18,7,0.6678872888990045,0.8239989568648616,lr1e-04,0.09920468397596705,20,25,180,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/unmodified/p25
+pyroglu-e,50,43,unmodified,all weights,1193,370,38,12,0.6678872888990045,0.8451031828507695,lr1e-04,0.12554340780592876,18,23,342,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/unmodified/p50
+pyroglu-e,100,43,unmodified,all weights,2361,785,75,25,0.6678872888990045,0.8648454960800834,lr1e-04,0.13797003491201676,8,13,296,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/unmodified/p100
+pyroglu-e,250,43,unmodified,all weights,6014,1754,195,55,0.6678872888990045,0.8775204535736802,lr1e-04,0.1450776522272198,5,10,470,False,runs/02_finetune_pyroglu-e-peptide-axis-seed43/unmodified/p250
+pyroglu-e,25,44,best-fit,all weights,684,56,22,3,0.7085644444331745,0.8390230395620192,lr1e-04,0.08145679776180548,11,16,121,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/best-fit/p25
+pyroglu-e,50,44,best-fit,all weights,1299,161,42,8,0.7085644444331745,0.8532469685989709,lr1e-04,0.09963019448727617,12,17,252,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/best-fit/p50
+pyroglu-e,100,44,best-fit,all weights,2154,617,78,22,0.7085644444331745,0.8637897464038955,lr1e-04,0.10567525154168822,9,14,306,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/best-fit/p100
+pyroglu-e,250,44,best-fit,all weights,5713,1513,197,53,0.7085644444331745,0.8789058355110557,lr1e-04,0.12871670200897367,11,16,990,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/best-fit/p250
+pyroglu-e,25,44,mean,all weights,684,56,22,3,0.6024309236508016,0.8218842653158168,lr1e-04,0.13666538701234654,11,16,121,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/mean/p25
+pyroglu-e,50,44,mean,all weights,1299,161,42,8,0.6024309236508016,0.8459468418251735,lr1e-04,0.1628861094598577,12,17,252,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/mean/p50
+pyroglu-e,100,44,mean,all weights,2154,617,78,22,0.6024309236508016,0.859944366323957,lr1e-04,0.17267743571667493,13,18,442,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/mean/p100
+pyroglu-e,250,44,mean,all weights,5713,1513,197,53,0.6024309236508016,0.8766508163689044,lr1e-04,0.19147247039669213,11,16,990,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/mean/p250
+pyroglu-e,25,44,random,all weights,684,56,22,3,0.4891876116484106,0.8071698289259507,lr1e-04,0.10594555037706765,23,28,253,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/random/p25
+pyroglu-e,50,44,random,all weights,1299,161,42,8,0.4891876116484106,0.8346588029635225,lr1e-04,0.1364661266161602,22,27,462,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/random/p50
+pyroglu-e,100,44,random,all weights,2154,617,78,22,0.4891876116484106,0.8472943200857722,lr1e-04,0.14976904374767785,22,27,748,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/random/p100
+pyroglu-e,250,44,random,all weights,5713,1513,197,53,0.4891876116484106,0.8726548740433725,lr1e-04,0.16133598931457138,13,18,1170,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/random/p250
+pyroglu-e,25,44,unmodified,all weights,684,56,22,3,0.6678872888990045,0.8288641605292519,lr1e-04,0.10537651914729818,11,16,121,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/unmodified/p25
+pyroglu-e,50,44,unmodified,all weights,1299,161,42,8,0.6678872888990045,0.8505186768538457,lr1e-04,0.1289660838745329,11,16,231,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/unmodified/p50
+pyroglu-e,100,44,unmodified,all weights,2154,617,78,22,0.6678872888990045,0.8643477450239093,lr1e-04,0.13682548876728562,13,18,442,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/unmodified/p100
+pyroglu-e,250,44,unmodified,all weights,5713,1513,197,53,0.6678872888990045,0.8792690905864845,lr1e-04,0.15163137545838834,9,14,810,False,runs/02_finetune_pyroglu-e-peptide-axis-seed44/unmodified/p250
+pyroglu-e,all,42,best-fit,all weights,23360,5755,800,189,0.7085644444331745,0.8991873666270587,lr1e-04,0.13805016691436978,6,11,2190,False,runs/02_finetune_pyroglu-e/best-fit/nall
+pyroglu-e,all,42,mean,all weights,23360,5755,800,189,0.6024309236508016,0.8975903856970339,lr1e-04,0.19677788410922747,6,11,2190,False,runs/02_finetune_pyroglu-e/mean/nall
+pyroglu-e,all,42,random,all weights,23360,5755,800,189,0.6042704809119884,0.8966094720397431,lr1e-04,0.1711873193557658,6,11,2190,False,runs/02_finetune_pyroglu-e/random/nall
+pyroglu-e,all,42,unmodified,all weights,23360,5755,800,189,0.6678872888990045,0.897872372887449,lr1e-04,0.16686844935341805,8,13,2920,False,runs/02_finetune_pyroglu-e-peptide-axis/unmodified/pall
+pyroglu-e,25,42,best-fit,new token only,760,211,21,4,0.7085644444331745,0.7870175470776991,lr1e-03,0.0,3,8,36,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/best-fit/p25
+pyroglu-e,50,42,best-fit,new token only,1333,310,43,7,0.7085644444331745,0.7947687393949747,lr1e-03,0.0,2,7,42,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/best-fit/p50
+pyroglu-e,100,42,best-fit,new token only,2403,855,79,21,0.7085644444331745,0.8314783304961606,lr1e-03,0.0,61,66,2318,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/best-fit/p100
+pyroglu-e,250,42,best-fit,new token only,6148,1792,200,50,0.7085644444331745,0.8307732814261236,lr1e-03,0.0,47,52,4559,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/best-fit/p250
+pyroglu-e,500,42,best-fit,new token only,11834,3098,403,97,0.7085644444331745,0.8332447148639556,lr1e-03,0.0,24,29,4440,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/best-fit/p500
+pyroglu-e,25,42,mean,new token only,760,211,21,4,0.6024309236508016,0.801331414174284,lr1e-03,0.0,13,18,156,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/mean/p25
+pyroglu-e,50,42,mean,new token only,1333,310,43,7,0.6024309236508016,0.8031285040364726,lr1e-03,0.0,9,14,189,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/mean/p50
+pyroglu-e,100,42,mean,new token only,2403,855,79,21,0.6024309236508016,0.8308591367134707,lr1e-03,0.0,75,80,2850,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/mean/p100
+pyroglu-e,250,42,mean,new token only,6148,1792,200,50,0.6024309236508016,0.8308720777773427,lr1e-03,0.0,58,63,5626,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/mean/p250
+pyroglu-e,500,42,mean,new token only,11834,3098,403,97,0.6024309236508016,0.8329686968926482,lr1e-03,0.0,28,33,5180,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/mean/p500
+pyroglu-e,25,42,random,new token only,760,211,21,4,0.6042704809119884,0.7920122955592197,lr1e-03,0.0,16,21,192,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/random/p25
+pyroglu-e,50,42,random,new token only,1333,310,43,7,0.6042704809119884,0.792567489986933,lr1e-03,0.0,8,13,168,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/random/p50
+pyroglu-e,100,42,random,new token only,2403,855,79,21,0.6042704809119884,0.8330655508571418,lr1e-03,0.0,150,155,5700,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/random/p100
+pyroglu-e,250,42,random,new token only,6148,1792,200,50,0.6042704809119884,0.8307154571408764,lr1e-03,0.0,22,27,2134,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/random/p250
+pyroglu-e,500,42,random,new token only,11834,3098,403,97,0.6042704809119884,0.832702438730453,lr1e-03,0.0,14,19,2590,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/random/p500
+pyroglu-e,25,42,unmodified,new token only,760,211,21,4,0.6678872888990045,0.804914173330525,lr1e-03,0.0,13,18,156,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/unmodified/p25
+pyroglu-e,50,42,unmodified,new token only,1333,310,43,7,0.6678872888990045,0.8060073513189909,lr1e-03,0.0,9,14,189,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/unmodified/p50
+pyroglu-e,100,42,unmodified,new token only,2403,855,79,21,0.6678872888990045,0.8276335491020708,lr1e-03,0.0,35,40,1330,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/unmodified/p100
+pyroglu-e,250,42,unmodified,new token only,6148,1792,200,50,0.6678872888990045,0.8309935330836813,lr1e-03,0.0,58,63,5626,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/unmodified/p250
+pyroglu-e,500,42,unmodified,new token only,11834,3098,403,97,0.6678872888990045,0.8329365276235574,lr1e-03,0.0,28,33,5180,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/unmodified/p500
+pyroglu-e,25,43,best-fit,new token only,572,253,18,7,0.7085644444331745,0.7978925204047206,lr1e-03,0.0,6,11,54,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/best-fit/p25
+pyroglu-e,50,43,best-fit,new token only,1193,370,38,12,0.7085644444331745,0.8130729605576297,lr1e-03,0.0,22,27,418,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/best-fit/p50
+pyroglu-e,100,43,best-fit,new token only,2361,785,75,25,0.7085644444331745,0.8199253600633427,lr1e-03,0.0,12,17,444,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/best-fit/p100
+pyroglu-e,250,43,best-fit,new token only,6014,1754,195,55,0.7085644444331745,0.8310592494013979,lr1e-03,0.0,23,28,2162,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/best-fit/p250
+pyroglu-e,25,43,mean,new token only,572,253,18,7,0.6024309236508016,0.8083497551760208,lr1e-03,0.0,44,49,396,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/mean/p25
+pyroglu-e,50,43,mean,new token only,1193,370,38,12,0.6024309236508016,0.8148396380821619,lr1e-03,0.0,33,38,627,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/mean/p50
+pyroglu-e,100,43,mean,new token only,2361,785,75,25,0.6024309236508016,0.8125923360577672,lr1e-03,0.0,6,11,222,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/mean/p100
+pyroglu-e,250,43,mean,new token only,6014,1754,195,55,0.6024309236508016,0.8316717100415674,lr1e-03,0.0,35,40,3290,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/mean/p250
+pyroglu-e,25,43,random,new token only,572,253,18,7,0.5467445909634107,0.7903893718689957,lr1e-03,0.0,33,38,297,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/random/p25
+pyroglu-e,50,43,random,new token only,1193,370,38,12,0.5467445909634107,0.7921315937604935,lr1e-03,0.0,14,19,266,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/random/p50
+pyroglu-e,100,43,random,new token only,2361,785,75,25,0.5467445909634107,0.8139090679568639,lr1e-03,0.0,42,47,1554,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/random/p100
+pyroglu-e,250,43,random,new token only,6014,1754,195,55,0.5467445909634107,0.8232023216428909,lr1e-03,0.0,56,61,5264,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/random/p250
+pyroglu-e,25,43,unmodified,new token only,572,253,18,7,0.6678872888990045,0.8085577964345544,lr1e-03,0.0,28,33,252,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/unmodified/p25
+pyroglu-e,50,43,unmodified,new token only,1193,370,38,12,0.6678872888990045,0.8152359055717987,lr1e-03,0.0,23,28,437,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/unmodified/p50
+pyroglu-e,100,43,unmodified,new token only,2361,785,75,25,0.6678872888990045,0.8159676289536318,lr1e-03,0.0,6,11,222,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/unmodified/p100
+pyroglu-e,250,43,unmodified,new token only,6014,1754,195,55,0.6678872888990045,0.8315530160875049,lr1e-03,0.0,35,40,3290,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed43/unmodified/p250
+pyroglu-e,25,44,best-fit,new token only,684,56,22,3,0.7085644444331745,0.8242476858932676,lr1e-03,0.0,25,30,275,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/best-fit/p25
+pyroglu-e,50,44,best-fit,new token only,1299,161,42,8,0.7085644444331745,0.8142770864822322,lr1e-03,0.0,14,19,294,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/best-fit/p50
+pyroglu-e,100,44,best-fit,new token only,2154,617,78,22,0.7085644444331745,0.8302988252519856,lr1e-03,0.0,37,42,1258,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/best-fit/p100
+pyroglu-e,250,44,best-fit,new token only,5713,1513,197,53,0.7085644444331745,0.829344647168724,lr1e-03,0.0,13,18,1170,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/best-fit/p250
+pyroglu-e,25,44,mean,new token only,684,56,22,3,0.6024309236508016,0.8003612537331566,lr1e-03,0.0,10,15,110,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/mean/p25
+pyroglu-e,50,44,mean,new token only,1299,161,42,8,0.6024309236508016,0.8105970054982282,lr1e-03,0.0,25,30,525,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/mean/p50
+pyroglu-e,100,44,mean,new token only,2154,617,78,22,0.6024309236508016,0.8301299737034877,lr1e-03,0.0,68,73,2312,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/mean/p100
+pyroglu-e,250,44,mean,new token only,5713,1513,197,53,0.6024309236508016,0.8303928232238437,lr1e-03,0.0,26,31,2340,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/mean/p250
+pyroglu-e,25,44,random,new token only,684,56,22,3,0.4891876116484106,0.8107140234751306,lr1e-03,0.0,46,51,506,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/random/p25
+pyroglu-e,50,44,random,new token only,1299,161,42,8,0.4891876116484106,0.8109945729614582,lr1e-03,0.0,54,59,1134,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/random/p50
+pyroglu-e,100,44,random,new token only,2154,617,78,22,0.4891876116484106,0.815813604033109,lr1e-03,0.0,34,39,1156,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/random/p100
+pyroglu-e,250,44,random,new token only,5713,1513,197,53,0.4891876116484106,0.8303312441932715,lr1e-03,0.0,27,32,2430,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/random/p250
+pyroglu-e,25,44,unmodified,new token only,684,56,22,3,0.6678872888990045,0.8060540408796679,lr1e-03,0.0,11,16,121,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/unmodified/p25
+pyroglu-e,50,44,unmodified,new token only,1299,161,42,8,0.6678872888990045,0.818402272260264,lr1e-03,0.0,14,19,294,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/unmodified/p50
+pyroglu-e,100,44,unmodified,new token only,2154,617,78,22,0.6678872888990045,0.8306396786659094,lr1e-03,0.0,57,62,1938,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/unmodified/p100
+pyroglu-e,250,44,unmodified,new token only,5713,1513,197,53,0.6678872888990045,0.830607788408112,lr1e-03,0.0,26,31,2340,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis-seed44/unmodified/p250
+pyroglu-e,all,42,best-fit,new token only,23360,5755,800,189,0.7085644444331745,0.8353129695254132,lr1e-03,0.0,15,20,5475,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-lr1e-3/best-fit/nall
+pyroglu-e,all,42,mean,new token only,23360,5755,800,189,0.6024309236508016,0.8348390161345968,lr1e-03,0.0,15,20,5475,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-lr1e-3/mean/nall
+pyroglu-e,all,42,random,new token only,23360,5755,800,189,0.6042704809119884,0.8330635946950289,lr1e-03,0.0,15,20,5475,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-lr1e-3/random/nall
+pyroglu-e,all,42,unmodified,new token only,23360,5755,800,189,0.6678872888990045,0.8348499794646762,lr1e-03,0.0,15,20,5475,False,runs/02_finetune_pyroglu-e_train_new_tokens_only-peptide-axis/unmodified/pall
+pyroglu-q,25,42,best-fit,all weights,928,280,19,6,0.702134704973582,0.8249671096247362,lr1e-04,0.08409118308893082,17,22,255,False,runs/02_finetune_pyroglu-q-peptide-axis/best-fit/p25
+pyroglu-q,50,42,best-fit,all weights,1533,484,36,14,0.702134704973582,0.8360120046889099,lr1e-04,0.08898966271654496,7,12,168,False,runs/02_finetune_pyroglu-q-peptide-axis/best-fit/p50
+pyroglu-q,100,42,best-fit,all weights,3130,806,77,23,0.702134704973582,0.8520889111424332,lr1e-04,0.10644059377462778,7,12,343,False,runs/02_finetune_pyroglu-q-peptide-axis/best-fit/p100
+pyroglu-q,250,42,best-fit,all weights,8609,1946,198,52,0.702134704973582,0.869583708235579,lr1e-04,0.12059857902104865,5,10,675,False,runs/02_finetune_pyroglu-q-peptide-axis/best-fit/p250
+pyroglu-q,500,42,best-fit,all weights,17859,4192,397,103,0.702134704973582,0.8798662269401791,lr1e-04,0.13276344891191583,6,11,1680,False,runs/02_finetune_pyroglu-q-peptide-axis/best-fit/p500
+pyroglu-q,1000,42,best-fit,all weights,35444,7811,803,197,0.702134704973582,0.8893801409271999,lr1e-04,0.14246426927741473,6,11,3324,False,runs/02_finetune_pyroglu-q-peptide-axis/best-fit/p1000
+pyroglu-q,2500,42,best-fit,all weights,88805,22224,2007,493,0.702134704973582,0.8983345627418572,lr1e-04,0.14777522798598852,3,8,4164,False,runs/02_finetune_pyroglu-q-peptide-axis/best-fit/p2500
+pyroglu-q,25,42,mean,all weights,928,280,19,6,0.6047360549718331,0.8084430941885543,lr1e-04,0.137037371225476,17,22,255,False,runs/02_finetune_pyroglu-q-peptide-axis/mean/p25
+pyroglu-q,50,42,mean,all weights,1533,484,36,14,0.6047360549718331,0.8225139761670541,lr1e-04,0.1528044698271751,14,19,336,False,runs/02_finetune_pyroglu-q-peptide-axis/mean/p50
+pyroglu-q,100,42,mean,all weights,3130,806,77,23,0.6047360549718331,0.8460872583563848,lr1e-04,0.17426330035584514,9,14,441,False,runs/02_finetune_pyroglu-q-peptide-axis/mean/p100
+pyroglu-q,250,42,mean,all weights,8609,1946,198,52,0.6047360549718331,0.8672540529672856,lr1e-04,0.18912672648627515,5,10,675,False,runs/02_finetune_pyroglu-q-peptide-axis/mean/p250
+pyroglu-q,500,42,mean,all weights,17859,4192,397,103,0.6047360549718331,0.8783040377369259,lr1e-04,0.19169951312033517,5,10,1400,False,runs/02_finetune_pyroglu-q-peptide-axis/mean/p500
+pyroglu-q,1000,42,mean,all weights,35444,7811,803,197,0.6047360549718331,0.8878432091654117,lr1e-04,0.19471571820003342,4,9,2216,False,runs/02_finetune_pyroglu-q-peptide-axis/mean/p1000
+pyroglu-q,2500,42,mean,all weights,88805,22224,2007,493,0.6047360549718331,0.8974184214539287,lr1e-04,0.20023215948549355,3,8,4164,False,runs/02_finetune_pyroglu-q-peptide-axis/mean/p2500
+pyroglu-q,25,42,random,all weights,928,280,19,6,0.6036201182970359,0.8088441567514346,lr1e-04,0.1203772212207993,29,34,435,False,runs/02_finetune_pyroglu-q-peptide-axis/random/p25
+pyroglu-q,50,42,random,all weights,1533,484,36,14,0.6036201182970359,0.8232722502331004,lr1e-04,0.1329994189951802,14,19,336,False,runs/02_finetune_pyroglu-q-peptide-axis/random/p50
+pyroglu-q,100,42,random,all weights,3130,806,77,23,0.6036201182970359,0.8457970584562777,lr1e-04,0.14833920465369788,9,14,441,False,runs/02_finetune_pyroglu-q-peptide-axis/random/p100
+pyroglu-q,250,42,random,all weights,8609,1946,198,52,0.6036201182970359,0.8656471963662876,lr1e-04,0.16141760292038776,5,10,675,False,runs/02_finetune_pyroglu-q-peptide-axis/random/p250
+pyroglu-q,500,42,random,all weights,17859,4192,397,103,0.6036201182970359,0.8766819902250199,lr1e-04,0.1740558265577219,8,13,2240,False,runs/02_finetune_pyroglu-q-peptide-axis/random/p500
+pyroglu-q,1000,42,random,all weights,35444,7811,803,197,0.6036201182970359,0.8881770249369632,lr1e-04,0.1773170015652702,5,10,2770,False,runs/02_finetune_pyroglu-q-peptide-axis/random/p1000
+pyroglu-q,2500,42,random,all weights,88805,22224,2007,493,0.6036201182970359,0.8971849298010763,lr1e-04,0.1769817666177469,3,8,4164,False,runs/02_finetune_pyroglu-q-peptide-axis/random/p2500
+pyroglu-q,25,42,unmodified,all weights,928,280,19,6,0.6158794781905916,0.800142109381186,lr1e-04,0.1222983790171085,17,22,255,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/p25
+pyroglu-q,50,42,unmodified,all weights,1533,484,36,14,0.6158794781905916,0.8141815486298496,lr1e-04,0.142899857480407,14,19,336,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/p50
+pyroglu-q,100,42,unmodified,all weights,3130,806,77,23,0.6158794781905916,0.8401734588999198,lr1e-04,0.16191192321964254,14,19,686,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/p100
+pyroglu-q,250,42,unmodified,all weights,8609,1946,198,52,0.6158794781905916,0.8622152162452441,lr1e-04,0.17086878793295135,7,12,945,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/p250
+pyroglu-q,500,42,unmodified,all weights,17859,4192,397,103,0.6158794781905916,0.8760935530537808,lr1e-04,0.1789313421243237,8,13,2240,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/p500
+pyroglu-q,1000,42,unmodified,all weights,35444,7811,803,197,0.6158794781905916,0.8869066928006446,lr1e-04,0.18259763582490696,6,11,3324,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/p1000
+pyroglu-q,2500,42,unmodified,all weights,88805,22224,2007,493,0.6158794781905916,0.8972779438962328,lr1e-04,0.18713408468143444,3,8,4164,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/p2500
+pyroglu-q,25,43,best-fit,all weights,787,210,20,5,0.702134704973582,0.8256118816154223,lr1e-04,0.08910218987887242,21,26,273,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/best-fit/p25
+pyroglu-q,50,43,best-fit,all weights,1525,646,38,12,0.702134704973582,0.8370055632885197,lr1e-04,0.09815987988005714,10,15,240,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/best-fit/p50
+pyroglu-q,100,43,best-fit,all weights,3249,1224,77,23,0.702134704973582,0.8554815934784955,lr1e-04,0.11511235813342635,7,12,357,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/best-fit/p100
+pyroglu-q,250,43,best-fit,all weights,9684,1851,208,42,0.702134704973582,0.8740824937562902,lr1e-04,0.12197311523335952,5,10,760,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/best-fit/p250
+pyroglu-q,25,43,mean,all weights,787,210,20,5,0.6047360549718331,0.808224148844388,lr1e-04,0.1466979487361636,29,34,377,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/mean/p25
+pyroglu-q,50,43,mean,all weights,1525,646,38,12,0.6047360549718331,0.8244919663502823,lr1e-04,0.15946931701771438,10,15,240,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/mean/p50
+pyroglu-q,100,43,mean,all weights,3249,1224,77,23,0.6047360549718331,0.84710747928094,lr1e-04,0.17759433212248799,7,12,357,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/mean/p100
+pyroglu-q,250,43,mean,all weights,9684,1851,208,42,0.6047360549718331,0.8716762113833232,lr1e-04,0.18480970770616467,5,10,760,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/mean/p250
+pyroglu-q,25,43,random,all weights,787,210,20,5,0.5643649037837326,0.7943988213592611,lr1e-04,0.14301493799611043,28,33,364,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/random/p25
+pyroglu-q,50,43,random,all weights,1525,646,38,12,0.5643649037837326,0.8137723823578894,lr1e-04,0.1530324232703959,10,15,240,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/random/p50
+pyroglu-q,100,43,random,all weights,3249,1224,77,23,0.5643649037837326,0.8416632481291746,lr1e-04,0.17132701769197722,8,13,408,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/random/p100
+pyroglu-q,250,43,random,all weights,9684,1851,208,42,0.5643649037837326,0.8669888092537349,lr1e-04,0.1890984990034883,12,17,1824,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/random/p250
+pyroglu-q,25,43,unmodified,all weights,787,210,20,5,0.6158794781905916,0.8004074865620241,lr1e-04,0.1342644595713427,19,24,247,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/unmodified/p25
+pyroglu-q,50,43,unmodified,all weights,1525,646,38,12,0.6158794781905916,0.8201192854466377,lr1e-04,0.15249735119394803,18,23,432,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/unmodified/p50
+pyroglu-q,100,43,unmodified,all weights,3249,1224,77,23,0.6158794781905916,0.8411248825115545,lr1e-04,0.16812228139268282,16,21,816,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/unmodified/p100
+pyroglu-q,250,43,unmodified,all weights,9684,1851,208,42,0.6158794781905916,0.8673289518236151,lr1e-04,0.18563151655220334,12,17,1824,False,runs/02_finetune_pyroglu-q-peptide-axis-seed43/unmodified/p250
+pyroglu-q,25,44,best-fit,all weights,1065,228,20,5,0.702134704973582,0.8244548498779569,lr1e-04,0.08145517730224583,8,13,136,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/best-fit/p25
+pyroglu-q,50,44,best-fit,all weights,2192,320,41,9,0.702134704973582,0.8445517677433484,lr1e-04,0.09260432191361956,5,10,175,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/best-fit/p50
+pyroglu-q,100,44,best-fit,all weights,4111,828,79,21,0.702134704973582,0.8589973824464745,lr1e-04,0.11138257868950419,5,10,325,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/best-fit/p100
+pyroglu-q,250,44,best-fit,all weights,9692,2293,198,52,0.702134704973582,0.872502450106037,lr1e-04,0.11624884984300166,3,8,456,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/best-fit/p250
+pyroglu-q,25,44,mean,all weights,1065,228,20,5,0.6047360549718331,0.8073087765007042,lr1e-04,0.1401757083635402,8,13,136,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/mean/p25
+pyroglu-q,50,44,mean,all weights,2192,320,41,9,0.6047360549718331,0.833414971527068,lr1e-04,0.1593992682744796,5,10,175,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/mean/p50
+pyroglu-q,100,44,mean,all weights,4111,828,79,21,0.6047360549718331,0.8526294116907093,lr1e-04,0.17962397063496027,5,10,325,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/mean/p100
+pyroglu-q,250,44,mean,all weights,9692,2293,198,52,0.6047360549718331,0.8706084766450057,lr1e-04,0.1857406225849335,4,9,608,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/mean/p250
+pyroglu-q,25,44,random,all weights,1065,228,20,5,0.5085409827150438,0.7957959377499217,lr1e-04,0.12248888244415168,16,21,272,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/random/p25
+pyroglu-q,50,44,random,all weights,2192,320,41,9,0.5085409827150438,0.8213976093502138,lr1e-04,0.1394546915108551,15,20,525,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/random/p50
+pyroglu-q,100,44,random,all weights,4111,828,79,21,0.5085409827150438,0.842024929825819,lr1e-04,0.14378164656223336,8,13,520,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/random/p100
+pyroglu-q,250,44,random,all weights,9692,2293,198,52,0.5085409827150438,0.8651644285084806,lr1e-04,0.15339214634231468,6,11,912,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/random/p250
+pyroglu-q,25,44,unmodified,all weights,1065,228,20,5,0.6158794781905916,0.802287609716696,lr1e-04,0.13174475662943563,16,21,272,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/unmodified/p25
+pyroglu-q,50,44,unmodified,all weights,2192,320,41,9,0.6158794781905916,0.8244776091214334,lr1e-04,0.14052401200655074,5,10,175,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/unmodified/p50
+pyroglu-q,100,44,unmodified,all weights,4111,828,79,21,0.6158794781905916,0.8462713579716625,lr1e-04,0.16067567466951194,8,13,520,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/unmodified/p100
+pyroglu-q,250,44,unmodified,all weights,9692,2293,198,52,0.6158794781905916,0.8667916434782722,lr1e-04,0.16935386260733098,5,10,760,False,runs/02_finetune_pyroglu-q-peptide-axis-seed44/unmodified/p250
+pyroglu-q,all,42,best-fit,all weights,162632,41810,3650,923,0.702134704973582,0.902982804094507,lr1e-04,0.16664018423801574,4,9,10168,False,runs/02_finetune_pyroglu-q/best-fit/nall
+pyroglu-q,all,42,mean,all weights,162632,41810,3650,923,0.6047360549718331,0.9027889959415192,lr1e-04,0.21047390093084972,4,9,10168,False,runs/02_finetune_pyroglu-q/mean/nall
+pyroglu-q,all,42,random,all weights,162632,41810,3650,923,0.6036201182970359,0.9026972064099931,lr1e-04,0.19126032923284986,4,9,10168,False,runs/02_finetune_pyroglu-q/random/nall
+pyroglu-q,all,42,unmodified,all weights,162632,41810,3650,923,0.6158794781905916,0.9025976930276023,lr1e-04,0.1999629953193205,4,9,10168,False,runs/02_finetune_pyroglu-q-peptide-axis/unmodified/pall
+pyroglu-q,25,42,best-fit,new token only,928,280,19,6,0.702134704973582,0.814142997244234,lr1e-03,0.0,59,64,885,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/best-fit/p25
+pyroglu-q,50,42,best-fit,new token only,1533,484,36,14,0.702134704973582,0.8163059358883167,lr1e-03,0.0,56,61,1344,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/best-fit/p50
+pyroglu-q,100,42,best-fit,new token only,3130,806,77,23,0.702134704973582,0.8194651832912281,lr1e-03,0.0,35,40,1715,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/best-fit/p100
+pyroglu-q,250,42,best-fit,new token only,8609,1946,198,52,0.702134704973582,0.8246580950147901,lr1e-03,0.0,22,27,2970,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/best-fit/p250
+pyroglu-q,500,42,best-fit,new token only,17859,4192,397,103,0.702134704973582,0.8268888747103347,lr1e-03,0.0,22,27,6160,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/best-fit/p500
+pyroglu-q,1000,42,best-fit,new token only,35444,7811,803,197,0.702134704973582,0.8282165355393205,lr1e-03,0.0,15,20,8310,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/best-fit/p1000
+pyroglu-q,2500,42,best-fit,new token only,88805,22224,2007,493,0.702134704973582,0.8279375979541045,lr1e-03,0.0,6,11,8328,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/best-fit/p2500
+pyroglu-q,25,42,mean,new token only,928,280,19,6,0.6047360549718331,0.8119320700513819,lr1e-03,0.0,47,52,705,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/mean/p25
+pyroglu-q,50,42,mean,new token only,1533,484,36,14,0.6047360549718331,0.8140559738956376,lr1e-03,0.0,56,61,1344,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/mean/p50
+pyroglu-q,100,42,mean,new token only,3130,806,77,23,0.6047360549718331,0.8189990850654635,lr1e-03,0.0,43,48,2107,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/mean/p100
+pyroglu-q,250,42,mean,new token only,8609,1946,198,52,0.6047360549718331,0.824696412594963,lr1e-03,0.0,22,27,2970,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/mean/p250
+pyroglu-q,500,42,mean,new token only,17859,4192,397,103,0.6047360549718331,0.8260720739869462,lr1e-03,0.0,14,19,3920,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/mean/p500
+pyroglu-q,1000,42,mean,new token only,35444,7811,803,197,0.6047360549718331,0.8274379799288077,lr1e-03,0.0,7,12,3878,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/mean/p1000
+pyroglu-q,2500,42,mean,new token only,88805,22224,2007,493,0.6047360549718331,0.8277250136890626,lr1e-03,0.0,5,10,6940,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/mean/p2500
+pyroglu-q,25,42,random,new token only,928,280,19,6,0.6036201182970359,0.8073442279517633,lr1e-03,0.0,63,68,945,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/random/p25
+pyroglu-q,50,42,random,new token only,1533,484,36,14,0.6036201182970359,0.8118578965179732,lr1e-03,0.0,71,76,1704,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/random/p50
+pyroglu-q,100,42,random,new token only,3130,806,77,23,0.6036201182970359,0.819139120179571,lr1e-03,0.0,52,57,2548,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/random/p100
+pyroglu-q,250,42,random,new token only,8609,1946,198,52,0.6036201182970359,0.8249910797260226,lr1e-03,0.0,25,30,3375,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/random/p250
+pyroglu-q,500,42,random,new token only,17859,4192,397,103,0.6036201182970359,0.8256011023951224,lr1e-03,0.0,14,19,3920,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/random/p500
+pyroglu-q,1000,42,random,new token only,35444,7811,803,197,0.6036201182970359,0.8269646337681062,lr1e-03,0.0,7,12,3878,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/random/p1000
+pyroglu-q,2500,42,random,new token only,88805,22224,2007,493,0.6036201182970359,0.8279087060101374,lr1e-03,0.0,5,10,6940,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/random/p2500
+pyroglu-q,25,42,unmodified,new token only,928,280,19,6,0.6158794781905916,0.8131036566878096,lr1e-03,0.0,58,63,870,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/p25
+pyroglu-q,50,42,unmodified,new token only,1533,484,36,14,0.6158794781905916,0.8128067378547402,lr1e-03,0.0,61,66,1464,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/p50
+pyroglu-q,100,42,unmodified,new token only,3130,806,77,23,0.6158794781905916,0.8184427674990961,lr1e-03,0.0,35,40,1715,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/p100
+pyroglu-q,250,42,unmodified,new token only,8609,1946,198,52,0.6158794781905916,0.8247403993954251,lr1e-03,0.0,22,27,2970,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/p250
+pyroglu-q,500,42,unmodified,new token only,17859,4192,397,103,0.6158794781905916,0.8260697422271446,lr1e-03,0.0,14,19,3920,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/p500
+pyroglu-q,1000,42,unmodified,new token only,35444,7811,803,197,0.6158794781905916,0.8270094868583403,lr1e-03,0.0,5,10,2770,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/p1000
+pyroglu-q,2500,42,unmodified,new token only,88805,22224,2007,493,0.6158794781905916,0.8279329625604167,lr1e-03,0.0,6,11,8328,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/p2500
+pyroglu-q,25,43,best-fit,new token only,787,210,20,5,0.702134704973582,0.811476750769465,lr1e-03,0.0,51,56,663,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/best-fit/p25
+pyroglu-q,50,43,best-fit,new token only,1525,646,38,12,0.702134704973582,0.8025667442965455,lr1e-03,0.0,5,10,120,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/best-fit/p50
+pyroglu-q,100,43,best-fit,new token only,3249,1224,77,23,0.702134704973582,0.8087354929571212,lr1e-03,0.0,5,10,255,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/best-fit/p100
+pyroglu-q,250,43,best-fit,new token only,9684,1851,208,42,0.702134704973582,0.826240474243857,lr1e-03,0.0,18,23,2736,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/best-fit/p250
+pyroglu-q,25,43,mean,new token only,787,210,20,5,0.6047360549718331,0.7925740081254794,lr1e-03,0.0,6,11,78,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/mean/p25
+pyroglu-q,50,43,mean,new token only,1525,646,38,12,0.6047360549718331,0.8092537530158836,lr1e-03,0.0,19,24,456,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/mean/p50
+pyroglu-q,100,43,mean,new token only,3249,1224,77,23,0.6047360549718331,0.8161281464625242,lr1e-03,0.0,25,30,1275,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/mean/p100
+pyroglu-q,250,43,mean,new token only,9684,1851,208,42,0.6047360549718331,0.8266064648386158,lr1e-03,0.0,24,29,3648,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/mean/p250
+pyroglu-q,25,43,random,new token only,787,210,20,5,0.5643649037837326,0.794926555302324,lr1e-03,0.0,43,48,559,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/random/p25
+pyroglu-q,50,43,random,new token only,1525,646,38,12,0.5643649037837326,0.799644134533686,lr1e-03,0.0,17,22,408,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/random/p50
+pyroglu-q,100,43,random,new token only,3249,1224,77,23,0.5643649037837326,0.8152209826378545,lr1e-03,0.0,107,112,5457,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/random/p100
+pyroglu-q,250,43,random,new token only,9684,1851,208,42,0.5643649037837326,0.8267224173773812,lr1e-03,0.0,16,21,2432,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/random/p250
+pyroglu-q,25,43,unmodified,new token only,787,210,20,5,0.6158794781905916,0.7768954276764919,lr1e-03,0.0,6,11,78,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/unmodified/p25
+pyroglu-q,50,43,unmodified,new token only,1525,646,38,12,0.6158794781905916,0.8112415038540219,lr1e-03,0.0,19,24,456,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/unmodified/p50
+pyroglu-q,100,43,unmodified,new token only,3249,1224,77,23,0.6158794781905916,0.8120390087004433,lr1e-03,0.0,12,17,612,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/unmodified/p100
+pyroglu-q,250,43,unmodified,new token only,9684,1851,208,42,0.6158794781905916,0.8267358145618534,lr1e-03,0.0,24,29,3648,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed43/unmodified/p250
+pyroglu-q,25,44,best-fit,new token only,1065,228,20,5,0.702134704973582,0.801317744522298,lr1e-03,0.0,7,12,119,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/best-fit/p25
+pyroglu-q,50,44,best-fit,new token only,2192,320,41,9,0.702134704973582,0.8133534390040774,lr1e-03,0.0,22,27,770,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/best-fit/p50
+pyroglu-q,100,44,best-fit,new token only,4111,828,79,21,0.702134704973582,0.8161223395740613,lr1e-03,0.0,14,19,910,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/best-fit/p100
+pyroglu-q,250,44,best-fit,new token only,9692,2293,198,52,0.702134704973582,0.8267602772242367,lr1e-03,0.0,13,18,1976,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/best-fit/p250
+pyroglu-q,25,44,mean,new token only,1065,228,20,5,0.6047360549718331,0.7842121637498444,lr1e-03,0.0,7,12,119,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/mean/p25
+pyroglu-q,50,44,mean,new token only,2192,320,41,9,0.6047360549718331,0.8054075109910733,lr1e-03,0.0,7,12,245,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/mean/p50
+pyroglu-q,100,44,mean,new token only,4111,828,79,21,0.6047360549718331,0.8180974677470996,lr1e-03,0.0,47,52,3055,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/mean/p100
+pyroglu-q,250,44,mean,new token only,9692,2293,198,52,0.6047360549718331,0.8263440682387784,lr1e-03,0.0,13,18,1976,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/mean/p250
+pyroglu-q,25,44,random,new token only,1065,228,20,5,0.5085409827150438,0.797510176844017,lr1e-03,0.0,26,31,442,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/random/p25
+pyroglu-q,50,44,random,new token only,2192,320,41,9,0.5085409827150438,0.8093268164532679,lr1e-03,0.0,46,51,1610,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/random/p50
+pyroglu-q,100,44,random,new token only,4111,828,79,21,0.5085409827150438,0.8180727428339643,lr1e-03,0.0,47,52,3055,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/random/p100
+pyroglu-q,250,44,random,new token only,9692,2293,198,52,0.5085409827150438,0.826416358020589,lr1e-03,0.0,16,21,2432,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/random/p250
+pyroglu-q,25,44,unmodified,new token only,1065,228,20,5,0.6158794781905916,0.7998194186650835,lr1e-03,0.0,10,15,170,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/unmodified/p25
+pyroglu-q,50,44,unmodified,new token only,2192,320,41,9,0.6158794781905916,0.8091209809399977,lr1e-03,0.0,13,18,455,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/unmodified/p50
+pyroglu-q,100,44,unmodified,new token only,4111,828,79,21,0.6158794781905916,0.815475780088363,lr1e-03,0.0,14,19,910,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/unmodified/p100
+pyroglu-q,250,44,unmodified,new token only,9692,2293,198,52,0.6158794781905916,0.826322080524004,lr1e-03,0.0,13,18,1976,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis-seed44/unmodified/p250
+pyroglu-q,all,42,best-fit,new token only,162632,41810,3650,923,0.702134704973582,0.8282590209383313,lr1e-03,0.0,3,8,7626,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-lr1e-3/best-fit/nall
+pyroglu-q,all,42,mean,new token only,162632,41810,3650,923,0.6047360549718331,0.8282697661007875,lr1e-03,0.0,3,8,7626,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-lr1e-3/mean/nall
+pyroglu-q,all,42,random,new token only,162632,41810,3650,923,0.6036201182970359,0.8283285800665693,lr1e-03,0.0,3,8,7626,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-lr1e-3/random/nall
+pyroglu-q,all,42,unmodified,new token only,162632,41810,3650,923,0.6158794781905916,0.8282046638367515,lr1e-03,0.0,3,8,7626,False,runs/02_finetune_pyroglu-q_train_new_tokens_only-peptide-axis/unmodified/pall
+ogalnac,25,42,best-fit,all weights,722,48,21,4,0.6349108687438418,0.658786539536508,lr1e-04,0.04724519628179391,3,8,36,False,runs/02_finetune_ogalnac-peptide-axis/best-fit/p25
+ogalnac,50,42,best-fit,all weights,1407,234,42,8,0.6366662582099274,0.6601364470936459,lr1e-04,0.0830327777812272,4,9,88,False,runs/02_finetune_ogalnac-peptide-axis/best-fit/p50
+ogalnac,100,42,best-fit,all weights,2818,717,80,20,0.6394692464858098,0.6744504670208891,lr1e-04,0.12368993370736692,16,21,720,False,runs/02_finetune_ogalnac-peptide-axis/best-fit/p100
+ogalnac,250,42,best-fit,all weights,6733,1757,202,48,0.635638620515351,0.7366424286358921,lr1e-04,0.14298719834687068,29,34,3074,False,runs/02_finetune_ogalnac-peptide-axis/best-fit/p250
+ogalnac,500,42,best-fit,all weights,14530,2954,413,87,0.635638620515351,0.7883538916310479,lr1e-04,0.138082482165496,30,35,6840,False,runs/02_finetune_ogalnac-peptide-axis/best-fit/p500
+ogalnac,1000,42,best-fit,all weights,28060,6336,808,192,0.6422813020137665,0.8151805405980679,lr1e-04,0.1292615776019348,13,18,5707,False,runs/02_finetune_ogalnac-peptide-axis/best-fit/p1000
+ogalnac,25,42,mean,all weights,722,48,21,4,0.6372512305747442,0.6548714064452701,lr1e-04,0.03923982579834506,2,7,24,False,runs/02_finetune_ogalnac-peptide-axis/mean/p25
+ogalnac,50,42,mean,all weights,1407,234,42,8,0.6372512305747442,0.6621549037769718,lr1e-04,0.07815776988878653,3,8,66,False,runs/02_finetune_ogalnac-peptide-axis/mean/p50
+ogalnac,100,42,mean,all weights,2818,717,80,20,0.6372512305747442,0.6780479571610105,lr1e-04,0.13704583777786272,42,47,1890,False,runs/02_finetune_ogalnac-peptide-axis/mean/p100
+ogalnac,250,42,mean,all weights,6733,1757,202,48,0.6372512305747442,0.7309961711493744,lr1e-04,0.14693437417799393,26,31,2756,False,runs/02_finetune_ogalnac-peptide-axis/mean/p250
+ogalnac,500,42,mean,all weights,14530,2954,413,87,0.6372512305747442,0.7897257681100481,lr1e-04,0.14066031554405756,30,35,6840,False,runs/02_finetune_ogalnac-peptide-axis/mean/p500
+ogalnac,1000,42,mean,all weights,28060,6336,808,192,0.6372512305747442,0.8145918445225455,lr1e-04,0.12923553254770614,13,18,5707,False,runs/02_finetune_ogalnac-peptide-axis/mean/p1000
+ogalnac,25,42,random,all weights,722,48,21,4,0.6255949726266365,0.6607036401976438,lr1e-04,0.06101093958588488,4,9,48,False,runs/02_finetune_ogalnac-peptide-axis/random/p25
+ogalnac,50,42,random,all weights,1407,234,42,8,0.6255949726266365,0.6822640265816096,lr1e-04,0.10085456075516941,17,22,374,False,runs/02_finetune_ogalnac-peptide-axis/random/p50
+ogalnac,100,42,random,all weights,2818,717,80,20,0.6255949726266365,0.7099718258674184,lr1e-04,0.10031699697286489,16,21,720,False,runs/02_finetune_ogalnac-peptide-axis/random/p100
+ogalnac,250,42,random,all weights,6733,1757,202,48,0.6255949726266365,0.7559656972610229,lr1e-04,0.1305518060403117,35,40,3710,False,runs/02_finetune_ogalnac-peptide-axis/random/p250
+ogalnac,500,42,random,all weights,14530,2954,413,87,0.6255949726266365,0.7948341463730411,lr1e-04,0.13254451148554247,25,30,5700,False,runs/02_finetune_ogalnac-peptide-axis/random/p500
+ogalnac,1000,42,random,all weights,28060,6336,808,192,0.6255949726266365,0.8140312777039994,lr1e-04,0.12065514798618349,13,18,5707,False,runs/02_finetune_ogalnac-peptide-axis/random/p1000
+ogalnac,25,42,unmodified,all weights,722,48,21,4,0.6335429340489716,0.6574968765483722,lr1e-04,0.049428436912458795,3,8,36,False,runs/02_finetune_ogalnac-peptide-axis/unmodified/p25
+ogalnac,50,42,unmodified,all weights,1407,234,42,8,0.6335429340489716,0.6660983149836845,lr1e-04,0.08762251965184853,4,9,88,False,runs/02_finetune_ogalnac-peptide-axis/unmodified/p50
+ogalnac,100,42,unmodified,all weights,2818,717,80,20,0.6335429340489716,0.6879417970406525,lr1e-04,0.13937568302323688,57,62,2565,False,runs/02_finetune_ogalnac-peptide-axis/unmodified/p100
+ogalnac,250,42,unmodified,all weights,6733,1757,202,48,0.6335429340489716,0.7400933666957309,lr1e-04,0.14839908366148646,26,31,2756,False,runs/02_finetune_ogalnac-peptide-axis/unmodified/p250
+ogalnac,500,42,unmodified,all weights,14530,2954,413,87,0.6335429340489716,0.7906489127674787,lr1e-04,0.140657200487028,24,29,5472,False,runs/02_finetune_ogalnac-peptide-axis/unmodified/p500
+ogalnac,1000,42,unmodified,all weights,28060,6336,808,192,0.6335429340489716,0.8145668078123555,lr1e-04,0.1370688344943498,11,16,4829,False,runs/02_finetune_ogalnac-peptide-axis/unmodified/p1000
+ogalnac,25,43,best-fit,all weights,511,335,16,9,0.634611702474555,0.6636684478664282,lr1e-04,0.06354728305119528,12,17,96,False,runs/02_finetune_ogalnac-peptide-axis-seed43/best-fit/p25
+ogalnac,50,43,best-fit,all weights,1231,553,34,16,0.634611702474555,0.6823235794872963,lr1e-04,0.11631277292697151,32,37,640,False,runs/02_finetune_ogalnac-peptide-axis-seed43/best-fit/p50
+ogalnac,100,43,best-fit,all weights,2710,739,76,24,0.6382892164603358,0.6996261539054973,lr1e-04,0.12508908119165651,23,28,989,False,runs/02_finetune_ogalnac-peptide-axis-seed43/best-fit/p100
+ogalnac,250,43,best-fit,all weights,7440,1648,197,53,0.6363034118691445,0.7685868569144746,lr1e-04,0.1331316932388873,32,37,3744,False,runs/02_finetune_ogalnac-peptide-axis-seed43/best-fit/p250
+ogalnac,25,43,mean,all weights,511,335,16,9,0.6372512305747442,0.6563162289072342,lr1e-04,0.04553417194785925,4,9,32,False,runs/02_finetune_ogalnac-peptide-axis-seed43/mean/p25
+ogalnac,50,43,mean,all weights,1231,553,34,16,0.6372512305747442,0.6541603634350622,lr1e-04,0.05552878865360489,2,7,40,False,runs/02_finetune_ogalnac-peptide-axis-seed43/mean/p50
+ogalnac,100,43,mean,all weights,2710,739,76,24,0.6372512305747442,0.6874828073911368,lr1e-04,0.12780332851690446,23,28,989,False,runs/02_finetune_ogalnac-peptide-axis-seed43/mean/p100
+ogalnac,250,43,mean,all weights,7440,1648,197,53,0.6372512305747442,0.7606682284751367,lr1e-04,0.1326588769484398,32,37,3744,False,runs/02_finetune_ogalnac-peptide-axis-seed43/mean/p250
+ogalnac,25,43,random,all weights,511,335,16,9,0.569464779122278,0.6093729456103048,lr1e-04,0.03198533623312949,3,8,24,False,runs/02_finetune_ogalnac-peptide-axis-seed43/random/p25
+ogalnac,50,43,random,all weights,1231,553,34,16,0.569464779122278,0.669862871537221,lr1e-04,0.09481106832689767,32,37,640,False,runs/02_finetune_ogalnac-peptide-axis-seed43/random/p50
+ogalnac,100,43,random,all weights,2710,739,76,24,0.569464779122278,0.7167517841025497,lr1e-04,0.12344995090062416,37,42,1591,False,runs/02_finetune_ogalnac-peptide-axis-seed43/random/p100
+ogalnac,250,43,random,all weights,7440,1648,197,53,0.569464779122278,0.7641655125385077,lr1e-04,0.1366255449667727,32,37,3744,False,runs/02_finetune_ogalnac-peptide-axis-seed43/random/p250
+ogalnac,25,43,unmodified,all weights,511,335,16,9,0.6335429340489716,0.6608547582592431,lr1e-04,0.06701726095691118,12,17,96,False,runs/02_finetune_ogalnac-peptide-axis-seed43/unmodified/p25
+ogalnac,50,43,unmodified,all weights,1231,553,34,16,0.6335429340489716,0.6512375620910011,lr1e-04,0.05947580732632707,2,7,40,False,runs/02_finetune_ogalnac-peptide-axis-seed43/unmodified/p50
+ogalnac,100,43,unmodified,all weights,2710,739,76,24,0.6335429340489716,0.686831037703466,lr1e-04,0.12713645204620994,11,16,473,False,runs/02_finetune_ogalnac-peptide-axis-seed43/unmodified/p100
+ogalnac,250,43,unmodified,all weights,7440,1648,197,53,0.6335429340489716,0.7670384094714817,lr1e-04,0.1361368524692076,32,37,3744,False,runs/02_finetune_ogalnac-peptide-axis-seed43/unmodified/p250
+ogalnac,25,44,best-fit,all weights,786,163,19,6,0.6369879343387719,0.6772275186859118,lr1e-04,0.11637616091194092,67,72,871,False,runs/02_finetune_ogalnac-peptide-axis-seed44/best-fit/p25
+ogalnac,50,44,best-fit,all weights,1800,252,42,8,0.6364889665110547,0.6831596927952929,lr1e-04,0.10913705341018698,6,11,174,False,runs/02_finetune_ogalnac-peptide-axis-seed44/best-fit/p50
+ogalnac,100,44,best-fit,all weights,3070,777,79,21,0.6364889665110547,0.7091105666321373,lr1e-04,0.13095627532029175,25,30,1200,False,runs/02_finetune_ogalnac-peptide-axis-seed44/best-fit/p100
+ogalnac,250,44,best-fit,all weights,7601,1511,207,43,0.6352437283617798,0.764145125653195,lr1e-04,0.13437856082238908,24,29,2856,False,runs/02_finetune_ogalnac-peptide-axis-seed44/best-fit/p250
+ogalnac,25,44,mean,all weights,786,163,19,6,0.6372512305747442,0.6616626418615752,lr1e-04,0.11521566599071986,46,51,598,False,runs/02_finetune_ogalnac-peptide-axis-seed44/mean/p25
+ogalnac,50,44,mean,all weights,1800,252,42,8,0.6372512305747442,0.6690381415927601,lr1e-04,0.11818761413478807,6,11,174,False,runs/02_finetune_ogalnac-peptide-axis-seed44/mean/p50
+ogalnac,100,44,mean,all weights,3070,777,79,21,0.6372512305747442,0.6855848425061101,lr1e-04,0.14493215306528384,18,23,864,False,runs/02_finetune_ogalnac-peptide-axis-seed44/mean/p100
+ogalnac,250,44,mean,all weights,7601,1511,207,43,0.6372512305747442,0.7533226930804584,lr1e-04,0.14604242231430775,30,35,3570,False,runs/02_finetune_ogalnac-peptide-axis-seed44/mean/p250
+ogalnac,25,44,random,all weights,786,163,19,6,0.6232822238593168,0.6724321822031216,lr1e-04,0.1117783552873145,31,36,403,False,runs/02_finetune_ogalnac-peptide-axis-seed44/random/p25
+ogalnac,50,44,random,all weights,1800,252,42,8,0.6232822238593168,0.6967793171802277,lr1e-04,0.12284594414282313,13,18,377,False,runs/02_finetune_ogalnac-peptide-axis-seed44/random/p50
+ogalnac,100,44,random,all weights,3070,777,79,21,0.6232822238593168,0.7266775074265359,lr1e-04,0.1315345331832689,18,23,864,False,runs/02_finetune_ogalnac-peptide-axis-seed44/random/p100
+ogalnac,250,44,random,all weights,7601,1511,207,43,0.6232822238593168,0.7668870781061415,lr1e-04,0.14537886728865523,14,19,1666,False,runs/02_finetune_ogalnac-peptide-axis-seed44/random/p250
+ogalnac,25,44,unmodified,all weights,786,163,19,6,0.6335429340489716,0.6661497419854241,lr1e-04,0.11602765572610041,46,51,598,False,runs/02_finetune_ogalnac-peptide-axis-seed44/unmodified/p25
+ogalnac,50,44,unmodified,all weights,1800,252,42,8,0.6335429340489716,0.6773150146567103,lr1e-04,0.13445373354527113,14,19,406,False,runs/02_finetune_ogalnac-peptide-axis-seed44/unmodified/p50
+ogalnac,100,44,unmodified,all weights,3070,777,79,21,0.6335429340489716,0.6929548553168878,lr1e-04,0.14419654854318764,18,23,864,False,runs/02_finetune_ogalnac-peptide-axis-seed44/unmodified/p100
+ogalnac,250,44,unmodified,all weights,7601,1511,207,43,0.6335429340489716,0.7578733678574001,lr1e-04,0.1444513934103906,14,19,1666,False,runs/02_finetune_ogalnac-peptide-axis-seed44/unmodified/p250
+ogalnac,all,42,best-fit,all weights,61854,13722,1708,402,0.6403623827594196,0.8286128473906922,lr1e-04,0.1272569254948379,12,17,11604,False,runs/02_finetune_ogalnac/best-fit/nall
+ogalnac,all,42,mean,all weights,61854,13722,1708,402,0.6372512305747442,0.8272577516139104,lr1e-04,0.13195023721981314,12,17,11604,False,runs/02_finetune_ogalnac/mean/nall
+ogalnac,all,42,random,all weights,61854,13722,1708,402,0.6255949726266365,0.8276704509767295,lr1e-04,0.1320088968640727,25,30,24175,False,runs/02_finetune_ogalnac/random/nall
+ogalnac,all,42,unmodified,all weights,61854,13722,1708,402,0.6335429340489716,0.8269755030407947,lr1e-04,0.1407096324923638,12,17,11604,False,runs/02_finetune_ogalnac-peptide-axis/unmodified/pall
+ogalnac,25,42,best-fit,new token only,722,48,21,4,0.6349108687438418,0.6525904559171796,lr1e-03,0.0,24,29,288,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/best-fit/p25
+ogalnac,50,42,best-fit,new token only,1407,234,42,8,0.6366662582099274,0.6484932684023836,lr1e-03,0.0,3,8,66,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/best-fit/p50
+ogalnac,100,42,best-fit,new token only,2818,717,80,20,0.6394692464858098,0.6658639586493456,lr1e-03,0.0,22,27,990,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/best-fit/p100
+ogalnac,250,42,best-fit,new token only,6733,1757,202,48,0.635638620515351,0.6728478873045832,lr1e-03,0.0,5,10,530,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/best-fit/p250
+ogalnac,500,42,best-fit,new token only,14530,2954,413,87,0.635638620515351,0.6825225630479186,lr1e-03,0.0,33,38,7524,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/best-fit/p500
+ogalnac,1000,42,best-fit,new token only,28060,6336,808,192,0.6422813020137665,0.6850829757365093,lr1e-03,0.0,6,11,2634,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/best-fit/p1000
+ogalnac,25,42,mean,new token only,722,48,21,4,0.6372512305747442,0.6505822394376601,lr1e-03,0.0,32,37,384,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/mean/p25
+ogalnac,50,42,mean,new token only,1407,234,42,8,0.6372512305747442,0.6492492353592687,lr1e-03,0.0,3,8,66,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/mean/p50
+ogalnac,100,42,mean,new token only,2818,717,80,20,0.6372512305747442,0.6642268251614811,lr1e-03,0.0,34,39,1530,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/mean/p100
+ogalnac,250,42,mean,new token only,6733,1757,202,48,0.6372512305747442,0.6742843690210204,lr1e-03,0.0,5,10,530,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/mean/p250
+ogalnac,500,42,mean,new token only,14530,2954,413,87,0.6372512305747442,0.6862326977778745,lr1e-03,0.0,12,17,2736,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/mean/p500
+ogalnac,1000,42,mean,new token only,28060,6336,808,192,0.6372512305747442,0.6884247870049381,lr1e-03,0.0,8,13,3512,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/mean/p1000
+ogalnac,25,42,random,new token only,722,48,21,4,0.6255949726266365,0.6510089685316436,lr1e-03,0.0,15,20,180,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/random/p25
+ogalnac,50,42,random,new token only,1407,234,42,8,0.6255949726266365,0.6444138911355559,lr1e-03,0.0,5,10,110,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/random/p50
+ogalnac,100,42,random,new token only,2818,717,80,20,0.6255949726266365,0.6699576518256134,lr1e-03,0.0,16,21,720,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/random/p100
+ogalnac,250,42,random,new token only,6733,1757,202,48,0.6255949726266365,0.677799319495177,lr1e-03,0.0,10,15,1060,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/random/p250
+ogalnac,500,42,random,new token only,14530,2954,413,87,0.6255949726266365,0.6842066692860433,lr1e-03,0.0,12,17,2736,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/random/p500
+ogalnac,1000,42,random,new token only,28060,6336,808,192,0.6255949726266365,0.6862919646525827,lr1e-03,0.0,6,11,2634,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/random/p1000
+ogalnac,25,42,unmodified,new token only,722,48,21,4,0.6335429340489716,0.652824534129038,lr1e-03,0.0,28,33,336,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/unmodified/p25
+ogalnac,50,42,unmodified,new token only,1407,234,42,8,0.6335429340489716,0.6515697746165843,lr1e-03,0.0,3,8,66,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/unmodified/p50
+ogalnac,100,42,unmodified,new token only,2818,717,80,20,0.6335429340489716,0.6687547792748487,lr1e-03,0.0,25,30,1125,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/unmodified/p100
+ogalnac,250,42,unmodified,new token only,6733,1757,202,48,0.6335429340489716,0.6746234371698476,lr1e-03,0.0,5,10,530,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/unmodified/p250
+ogalnac,500,42,unmodified,new token only,14530,2954,413,87,0.6335429340489716,0.6848560877066249,lr1e-03,0.0,28,33,6384,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/unmodified/p500
+ogalnac,1000,42,unmodified,new token only,28060,6336,808,192,0.6335429340489716,0.6858912587983867,lr1e-03,0.0,4,9,1756,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/unmodified/p1000
+ogalnac,25,43,best-fit,new token only,511,335,16,9,0.634611702474555,0.657004284900267,lr1e-03,0.0,27,32,216,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p25
+ogalnac,50,43,best-fit,new token only,1231,553,34,16,0.634611702474555,0.6595510248644045,lr1e-03,0.0,19,24,380,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p50
+ogalnac,100,43,best-fit,new token only,2710,739,76,24,0.6382892164603358,0.6716365639131562,lr1e-03,0.0,21,26,903,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p100
+ogalnac,250,43,best-fit,new token only,7440,1648,197,53,0.6363034118691445,0.6872441469628627,lr1e-03,0.0,21,26,2457,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p250
+ogalnac,25,43,mean,new token only,511,335,16,9,0.6372512305747442,0.6570482246686371,lr1e-03,0.0,34,39,272,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/mean/p25
+ogalnac,50,43,mean,new token only,1231,553,34,16,0.6372512305747442,0.6566309783792945,lr1e-03,0.0,26,31,520,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/mean/p50
+ogalnac,100,43,mean,new token only,2710,739,76,24,0.6372512305747442,0.6727093935110658,lr1e-03,0.0,20,25,860,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/mean/p100
+ogalnac,250,43,mean,new token only,7440,1648,197,53,0.6372512305747442,0.6871664040820925,lr1e-03,0.0,25,30,2925,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/mean/p250
+ogalnac,25,43,random,new token only,511,335,16,9,0.569464779122278,0.6555902096969288,lr1e-03,0.0,76,81,608,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/random/p25
+ogalnac,50,43,random,new token only,1231,553,34,16,0.569464779122278,0.6585335647119938,lr1e-03,0.0,47,52,940,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/random/p50
+ogalnac,100,43,random,new token only,2710,739,76,24,0.569464779122278,0.6691403472545279,lr1e-03,0.0,18,23,774,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/random/p100
+ogalnac,250,43,random,new token only,7440,1648,197,53,0.569464779122278,0.6812843767345351,lr1e-03,0.0,22,27,2574,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/random/p250
+ogalnac,25,43,unmodified,new token only,511,335,16,9,0.6335429340489716,0.6638816391358134,lr1e-03,0.0,26,31,208,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p25
+ogalnac,50,43,unmodified,new token only,1231,553,34,16,0.6335429340489716,0.6576010832511943,lr1e-03,0.0,38,43,760,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p50
+ogalnac,100,43,unmodified,new token only,2710,739,76,24,0.6335429340489716,0.668477727518745,lr1e-03,0.0,17,22,731,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p100
+ogalnac,250,43,unmodified,new token only,7440,1648,197,53,0.6335429340489716,0.6820832795956709,lr1e-03,0.0,18,23,2106,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p250
+ogalnac,25,44,best-fit,new token only,786,163,19,6,0.6369879343387719,0.6606363075552922,lr1e-03,0.0,18,23,234,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p25
+ogalnac,50,44,best-fit,new token only,1800,252,42,8,0.6364889665110547,0.661993836187093,lr1e-03,0.0,24,29,696,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p50
+ogalnac,100,44,best-fit,new token only,3070,777,79,21,0.6364889665110547,0.6708538836993256,lr1e-03,0.0,15,20,720,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p100
+ogalnac,250,44,best-fit,new token only,7601,1511,207,43,0.6352437283617798,0.6712973178601522,lr1e-03,0.0,3,8,357,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p250
+ogalnac,25,44,mean,new token only,786,163,19,6,0.6372512305747442,0.6451260742215719,lr1e-03,0.0,55,60,715,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/mean/p25
+ogalnac,50,44,mean,new token only,1800,252,42,8,0.6372512305747442,0.6605300881409262,lr1e-03,0.0,53,58,1537,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/mean/p50
+ogalnac,100,44,mean,new token only,3070,777,79,21,0.6372512305747442,0.6730312172170884,lr1e-03,0.0,32,37,1536,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/mean/p100
+ogalnac,250,44,mean,new token only,7601,1511,207,43,0.6372512305747442,0.6784146090831014,lr1e-03,0.0,15,20,1785,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/mean/p250
+ogalnac,25,44,random,new token only,786,163,19,6,0.6232822238593168,0.6571404665893993,lr1e-03,0.0,10,15,130,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/random/p25
+ogalnac,50,44,random,new token only,1800,252,42,8,0.6232822238593168,0.6581391833755916,lr1e-03,0.0,53,58,1537,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/random/p50
+ogalnac,100,44,random,new token only,3070,777,79,21,0.6232822238593168,0.6738684046741047,lr1e-03,0.0,45,50,2160,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/random/p100
+ogalnac,250,44,random,new token only,7601,1511,207,43,0.6232822238593168,0.6783796656710637,lr1e-03,0.0,21,26,2499,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/random/p250
+ogalnac,25,44,unmodified,new token only,786,163,19,6,0.6335429340489716,0.6577347279427921,lr1e-03,0.0,25,30,325,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p25
+ogalnac,50,44,unmodified,new token only,1800,252,42,8,0.6335429340489716,0.661442577605775,lr1e-03,0.0,37,42,1073,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p50
+ogalnac,100,44,unmodified,new token only,3070,777,79,21,0.6335429340489716,0.6732410829404812,lr1e-03,0.0,20,25,960,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p100
+ogalnac,250,44,unmodified,new token only,7601,1511,207,43,0.6335429340489716,0.6728959778949579,lr1e-03,0.0,5,10,595,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p250
+ogalnac,all,42,best-fit,new token only,61854,13722,1708,402,0.6403623827594196,0.6873864407993587,lr1e-03,0.0,26,31,25142,False,runs/02_finetune_ogalnac_train_new_tokens_only-lr1e-3/best-fit/nall
+ogalnac,all,42,mean,new token only,61854,13722,1708,402,0.6372512305747442,0.6918684111489272,lr1e-03,0.0,20,25,19340,False,runs/02_finetune_ogalnac_train_new_tokens_only-lr1e-3/mean/nall
+ogalnac,all,42,random,new token only,61854,13722,1708,402,0.6255949726266365,0.6909608547033559,lr1e-03,0.0,5,10,4835,False,runs/02_finetune_ogalnac_train_new_tokens_only-lr1e-3/random/nall
+ogalnac,all,42,unmodified,new token only,61854,13722,1708,402,0.6335429340489716,0.6932105920279273,lr1e-03,0.0,19,24,18373,False,runs/02_finetune_ogalnac_train_new_tokens_only-peptide-axis/unmodified/pall
+oglcnac,25,42,best-fit,all weights,782,94,21,4,0.5842840401262016,0.6458488198608625,lr1e-04,0.11006649126387336,4,9,52,False,runs/02_finetune_oglcnac-peptide-axis/best-fit/p25
+oglcnac,50,42,best-fit,all weights,1145,491,37,13,0.5838141034736379,0.6712000187102051,lr1e-04,0.16279813702777024,18,23,324,False,runs/02_finetune_oglcnac-peptide-axis/best-fit/p50
+oglcnac,100,42,best-fit,all weights,2278,662,76,24,0.5833977801522046,0.7071928537584594,lr1e-04,0.16246570635307156,27,32,972,False,runs/02_finetune_oglcnac-peptide-axis/best-fit/p100
+oglcnac,250,42,best-fit,all weights,6789,1472,201,49,0.571444307812939,0.7514147896206409,lr1e-04,0.16149994023894942,48,53,5136,False,runs/02_finetune_oglcnac-peptide-axis/best-fit/p250
+oglcnac,25,42,mean,all weights,782,94,21,4,0.5719074860929986,0.6183514584065375,lr1e-04,0.13261330455945264,4,9,52,False,runs/02_finetune_oglcnac-peptide-axis/mean/p25
+oglcnac,50,42,mean,all weights,1145,491,37,13,0.5719074860929986,0.6399167900341688,lr1e-04,0.1493292175156622,4,9,72,False,runs/02_finetune_oglcnac-peptide-axis/mean/p50
+oglcnac,100,42,mean,all weights,2278,662,76,24,0.5719074860929986,0.6958612273907357,lr1e-04,0.19268843030090832,46,51,1656,False,runs/02_finetune_oglcnac-peptide-axis/mean/p100
+oglcnac,250,42,mean,all weights,6789,1472,201,49,0.5719074860929986,0.7443698205124435,lr1e-04,0.15958166570437227,33,38,3531,False,runs/02_finetune_oglcnac-peptide-axis/mean/p250
+oglcnac,25,42,random,all weights,782,94,21,4,0.601884250356741,0.655953347061869,lr1e-04,0.13760000024271568,13,18,169,False,runs/02_finetune_oglcnac-peptide-axis/random/p25
+oglcnac,50,42,random,all weights,1145,491,37,13,0.601884250356741,0.6569226823331933,lr1e-04,0.14466467699902563,18,23,324,False,runs/02_finetune_oglcnac-peptide-axis/random/p50
+oglcnac,100,42,random,all weights,2278,662,76,24,0.601884250356741,0.7144067709653512,lr1e-04,0.15363196880367602,21,26,756,False,runs/02_finetune_oglcnac-peptide-axis/random/p100
+oglcnac,250,42,random,all weights,6789,1472,201,49,0.601884250356741,0.757285915343675,lr1e-04,0.13906585962709272,25,30,2675,False,runs/02_finetune_oglcnac-peptide-axis/random/p250
+oglcnac,25,42,unmodified,all weights,782,94,21,4,0.5589242384331476,0.6058672521896507,lr1e-04,0.12977841360694597,4,9,52,False,runs/02_finetune_oglcnac-peptide-axis/unmodified/p25
+oglcnac,50,42,unmodified,all weights,1145,491,37,13,0.5589242384331476,0.6308211347773058,lr1e-04,0.14987172593319364,4,9,72,False,runs/02_finetune_oglcnac-peptide-axis/unmodified/p50
+oglcnac,100,42,unmodified,all weights,2278,662,76,24,0.5589242384331476,0.7007123049588257,lr1e-04,0.1806297397294261,54,59,1944,False,runs/02_finetune_oglcnac-peptide-axis/unmodified/p100
+oglcnac,250,42,unmodified,all weights,6789,1472,201,49,0.5589242384331476,0.7480381876057407,lr1e-04,0.15293687984368587,25,30,2675,False,runs/02_finetune_oglcnac-peptide-axis/unmodified/p250
+oglcnac,25,43,best-fit,all weights,700,30,20,5,0.571444307812939,0.6576733682683761,lr1e-04,0.10067661658942195,21,26,231,False,runs/02_finetune_oglcnac-peptide-axis-seed43/best-fit/p25
+oglcnac,50,43,best-fit,all weights,1449,121,41,9,0.5848511510328884,0.6441640802785926,lr1e-04,0.11438248582065302,12,17,276,False,runs/02_finetune_oglcnac-peptide-axis-seed43/best-fit/p50
+oglcnac,100,43,best-fit,all weights,2838,344,80,20,0.571444307812939,0.7028851750262358,lr1e-04,0.12589384361935296,24,29,1080,False,runs/02_finetune_oglcnac-peptide-axis-seed43/best-fit/p100
+oglcnac,250,43,best-fit,all weights,6433,1359,195,55,0.571444307812939,0.7681941410451631,lr1e-04,0.1620989406078972,57,62,5757,False,runs/02_finetune_oglcnac-peptide-axis-seed43/best-fit/p250
+oglcnac,25,43,mean,all weights,700,30,20,5,0.5719074860929986,0.648126202537777,lr1e-04,0.11771370071198062,21,26,231,False,runs/02_finetune_oglcnac-peptide-axis-seed43/mean/p25
+oglcnac,50,43,mean,all weights,1449,121,41,9,0.5719074860929986,0.6324370364750518,lr1e-04,0.10603734452833169,7,12,161,False,runs/02_finetune_oglcnac-peptide-axis-seed43/mean/p50
+oglcnac,100,43,mean,all weights,2838,344,80,20,0.5719074860929986,0.6707206861747834,lr1e-04,0.1513264983186623,28,33,1260,False,runs/02_finetune_oglcnac-peptide-axis-seed43/mean/p100
+oglcnac,250,43,mean,all weights,6433,1359,195,55,0.5719074860929986,0.7457676493041017,lr1e-04,0.16046089131595398,55,60,5555,False,runs/02_finetune_oglcnac-peptide-axis-seed43/mean/p250
+oglcnac,25,43,random,all weights,700,30,20,5,0.49959620461705956,0.6357960638560118,lr1e-04,0.09691045149195299,21,26,231,False,runs/02_finetune_oglcnac-peptide-axis-seed43/random/p25
+oglcnac,50,43,random,all weights,1449,121,41,9,0.49959620461705956,0.6531355292982546,lr1e-04,0.10196772729548953,16,21,368,False,runs/02_finetune_oglcnac-peptide-axis-seed43/random/p50
+oglcnac,100,43,random,all weights,2838,344,80,20,0.49959620461705956,0.6829487242981541,lr1e-04,0.12160428218753827,14,19,630,False,runs/02_finetune_oglcnac-peptide-axis-seed43/random/p100
+oglcnac,250,43,random,all weights,6433,1359,195,55,0.49959620461705956,0.7522356114938948,lr1e-04,0.15660772513755405,38,43,3838,False,runs/02_finetune_oglcnac-peptide-axis-seed43/random/p250
+oglcnac,25,43,unmodified,all weights,700,30,20,5,0.5589242384331476,0.6541759737137793,lr1e-04,0.10594413158001559,21,26,231,False,runs/02_finetune_oglcnac-peptide-axis-seed43/unmodified/p25
+oglcnac,50,43,unmodified,all weights,1449,121,41,9,0.5589242384331476,0.6488429592499083,lr1e-04,0.12645354383401686,11,16,253,False,runs/02_finetune_oglcnac-peptide-axis-seed43/unmodified/p50
+oglcnac,100,43,unmodified,all weights,2838,344,80,20,0.5589242384331476,0.678550485536051,lr1e-04,0.1497252230597319,24,29,1080,False,runs/02_finetune_oglcnac-peptide-axis-seed43/unmodified/p100
+oglcnac,250,43,unmodified,all weights,6433,1359,195,55,0.5589242384331476,0.7562768061639793,lr1e-04,0.1628343433619579,38,43,3838,False,runs/02_finetune_oglcnac-peptide-axis-seed43/unmodified/p250
+oglcnac,25,44,best-fit,all weights,685,252,19,6,0.5759812753986121,0.6491034952794759,lr1e-04,0.1018947541337678,16,21,176,False,runs/02_finetune_oglcnac-peptide-axis-seed44/best-fit/p25
+oglcnac,50,44,best-fit,all weights,1147,310,35,15,0.5836249067764592,0.6752038044748583,lr1e-04,0.13758051864175358,12,17,216,False,runs/02_finetune_oglcnac-peptide-axis-seed44/best-fit/p50
+oglcnac,100,44,best-fit,all weights,2336,603,74,26,0.590414473187941,0.7064431707396273,lr1e-04,0.12505255080798827,19,24,703,False,runs/02_finetune_oglcnac-peptide-axis-seed44/best-fit/p100
+oglcnac,250,44,best-fit,all weights,6375,1450,196,54,0.5785980561908461,0.7322802775014405,lr1e-04,0.15117077118601352,22,27,2200,False,runs/02_finetune_oglcnac-peptide-axis-seed44/best-fit/p250
+oglcnac,25,44,mean,all weights,685,252,19,6,0.5719074860929986,0.6317265327091317,lr1e-04,0.14088434301101116,22,27,242,False,runs/02_finetune_oglcnac-peptide-axis-seed44/mean/p25
+oglcnac,50,44,mean,all weights,1147,310,35,15,0.5719074860929986,0.6390951908675175,lr1e-04,0.16085043607212635,12,17,216,False,runs/02_finetune_oglcnac-peptide-axis-seed44/mean/p50
+oglcnac,100,44,mean,all weights,2336,603,74,26,0.5719074860929986,0.6595295223903428,lr1e-04,0.17208581804355294,10,15,370,False,runs/02_finetune_oglcnac-peptide-axis-seed44/mean/p100
+oglcnac,250,44,mean,all weights,6375,1450,196,54,0.5719074860929986,0.7335794741379789,lr1e-04,0.1600494395472134,21,26,2100,False,runs/02_finetune_oglcnac-peptide-axis-seed44/mean/p250
+oglcnac,25,44,random,all weights,685,252,19,6,0.5775663370247363,0.6523361507992884,lr1e-04,0.13236854095326445,23,28,253,False,runs/02_finetune_oglcnac-peptide-axis-seed44/random/p25
+oglcnac,50,44,random,all weights,1147,310,35,15,0.5775663370247363,0.6613686291551186,lr1e-04,0.14537369964237823,14,19,252,False,runs/02_finetune_oglcnac-peptide-axis-seed44/random/p50
+oglcnac,100,44,random,all weights,2336,603,74,26,0.5775663370247363,0.6828551281936603,lr1e-04,0.15338767927341035,6,11,222,False,runs/02_finetune_oglcnac-peptide-axis-seed44/random/p100
+oglcnac,250,44,random,all weights,6375,1450,196,54,0.5775663370247363,0.7477571324142627,lr1e-04,0.1604817220302137,24,29,2400,False,runs/02_finetune_oglcnac-peptide-axis-seed44/random/p250
+oglcnac,25,44,unmodified,all weights,685,252,19,6,0.5589242384331476,0.6029913084848738,lr1e-04,0.10566869147477664,5,10,55,False,runs/02_finetune_oglcnac-peptide-axis-seed44/unmodified/p25
+oglcnac,50,44,unmodified,all weights,1147,310,35,15,0.5589242384331476,0.64006722613315,lr1e-04,0.16892637862755466,21,26,378,False,runs/02_finetune_oglcnac-peptide-axis-seed44/unmodified/p50
+oglcnac,100,44,unmodified,all weights,2336,603,74,26,0.5589242384331476,0.6563830833002311,lr1e-04,0.16796177266454249,10,15,370,False,runs/02_finetune_oglcnac-peptide-axis-seed44/unmodified/p100
+oglcnac,250,44,unmodified,all weights,6375,1450,196,54,0.5589242384331476,0.7476248064808568,lr1e-04,0.15538331720318632,24,29,2400,False,runs/02_finetune_oglcnac-peptide-axis-seed44/unmodified/p250
+oglcnac,all,42,best-fit,all weights,10291,2329,305,85,0.571444307812939,0.7678637299168991,lr1e-04,0.14857267373455052,29,34,4669,False,runs/02_finetune_oglcnac/best-fit/nall
+oglcnac,all,42,mean,all weights,10291,2329,305,85,0.5719074860929986,0.7587662168415068,lr1e-04,0.15168566324161492,33,38,5313,False,runs/02_finetune_oglcnac/mean/nall
+oglcnac,all,42,random,all weights,10291,2329,305,85,0.601884250356741,0.769539554266603,lr1e-04,0.13779055376377747,37,42,5957,False,runs/02_finetune_oglcnac/random/nall
+oglcnac,all,42,unmodified,all weights,10291,2329,305,85,0.5589242384331476,0.7720021484705593,lr1e-04,0.1490823245508206,35,40,5635,False,runs/02_finetune_oglcnac-peptide-axis/unmodified/pall
+oglcnac,25,42,best-fit,new token only,782,94,21,4,0.5842840401262016,0.6191211122888484,lr1e-03,0.0,20,25,260,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/best-fit/p25
+oglcnac,50,42,best-fit,new token only,1145,491,37,13,0.5838141034736379,0.6188525471025113,lr1e-03,0.0,9,14,162,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/best-fit/p50
+oglcnac,100,42,best-fit,new token only,2278,662,76,24,0.5833977801522046,0.6391378355885684,lr1e-03,0.0,32,37,1152,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/best-fit/p100
+oglcnac,250,42,best-fit,new token only,6789,1472,201,49,0.571444307812939,0.627081243823709,lr1e-03,0.0,3,8,321,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/best-fit/p250
+oglcnac,25,42,mean,new token only,782,94,21,4,0.5719074860929986,0.6210356311309175,lr1e-03,0.0,15,20,195,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/mean/p25
+oglcnac,50,42,mean,new token only,1145,491,37,13,0.5719074860929986,0.6107045405255936,lr1e-03,0.0,19,24,342,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/mean/p50
+oglcnac,100,42,mean,new token only,2278,662,76,24,0.5719074860929986,0.6180361146192346,lr1e-03,0.0,10,15,360,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/mean/p100
+oglcnac,250,42,mean,new token only,6789,1472,201,49,0.5719074860929986,0.6392212290233762,lr1e-03,0.0,7,12,749,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/mean/p250
+oglcnac,25,42,random,new token only,782,94,21,4,0.601884250356741,0.6271361064568701,lr1e-03,0.0,18,23,234,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/random/p25
+oglcnac,50,42,random,new token only,1145,491,37,13,0.601884250356741,0.6154242463574671,lr1e-03,0.0,20,25,360,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/random/p50
+oglcnac,100,42,random,new token only,2278,662,76,24,0.601884250356741,0.6168365023081595,lr1e-03,0.0,4,9,144,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/random/p100
+oglcnac,250,42,random,new token only,6789,1472,201,49,0.601884250356741,0.6130711032286569,lr1e-03,0.0,1,6,107,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/random/p250
+oglcnac,25,42,unmodified,new token only,782,94,21,4,0.5589242384331476,0.6206334332971735,lr1e-03,0.0,21,26,273,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/unmodified/p25
+oglcnac,50,42,unmodified,new token only,1145,491,37,13,0.5589242384331476,0.6135183692465666,lr1e-03,0.0,11,16,198,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/unmodified/p50
+oglcnac,100,42,unmodified,new token only,2278,662,76,24,0.5589242384331476,0.6319730882333678,lr1e-03,0.0,7,12,252,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/unmodified/p100
+oglcnac,250,42,unmodified,new token only,6789,1472,201,49,0.5589242384331476,0.6314534805835691,lr1e-03,0.0,8,13,856,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/unmodified/p250
+oglcnac,25,43,best-fit,new token only,700,30,20,5,0.571444307812939,0.5826569189002654,lr1e-03,0.0,1,6,11,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p25
+oglcnac,50,43,best-fit,new token only,1449,121,41,9,0.5848511510328884,0.6358619420941574,lr1e-03,0.0,26,31,598,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p50
+oglcnac,100,43,best-fit,new token only,2838,344,80,20,0.571444307812939,0.6471516390377363,lr1e-03,0.0,11,16,495,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p100
+oglcnac,250,43,best-fit,new token only,6433,1359,195,55,0.571444307812939,0.6436555203277672,lr1e-03,0.0,10,15,1010,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/best-fit/p250
+oglcnac,25,43,mean,new token only,700,30,20,5,0.5719074860929986,0.5719074860929986,initial,0.0,1,6,11,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/mean/p25
+oglcnac,50,43,mean,new token only,1449,121,41,9,0.5719074860929986,0.6346870298923631,lr1e-03,0.0,29,34,667,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/mean/p50
+oglcnac,100,43,mean,new token only,2838,344,80,20,0.5719074860929986,0.6453188611881586,lr1e-03,0.0,16,21,720,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/mean/p100
+oglcnac,250,43,mean,new token only,6433,1359,195,55,0.5719074860929986,0.6302779684968685,lr1e-03,0.0,5,10,505,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/mean/p250
+oglcnac,25,43,random,new token only,700,30,20,5,0.49959620461705956,0.5747538502618668,lr1e-03,0.0,4,9,44,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/random/p25
+oglcnac,50,43,random,new token only,1449,121,41,9,0.49959620461705956,0.6196904303981239,lr1e-03,0.0,32,37,736,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/random/p50
+oglcnac,100,43,random,new token only,2838,344,80,20,0.49959620461705956,0.6233419954100468,lr1e-03,0.0,12,17,540,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/random/p100
+oglcnac,250,43,random,new token only,6433,1359,195,55,0.49959620461705956,0.6174415521506298,lr1e-03,0.0,3,8,303,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/random/p250
+oglcnac,25,43,unmodified,new token only,700,30,20,5,0.5589242384331476,0.6078661325940258,lr1e-03,0.0,5,10,55,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p25
+oglcnac,50,43,unmodified,new token only,1449,121,41,9,0.5589242384331476,0.631925485849708,lr1e-03,0.0,10,15,230,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p50
+oglcnac,100,43,unmodified,new token only,2838,344,80,20,0.5589242384331476,0.6319251023452084,lr1e-03,0.0,7,12,315,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p100
+oglcnac,250,43,unmodified,new token only,6433,1359,195,55,0.5589242384331476,0.6406596725694358,lr1e-03,0.0,6,11,606,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed43/unmodified/p250
+oglcnac,25,44,best-fit,new token only,685,252,19,6,0.5759812753986121,0.5772220626504215,lr1e-03,0.0,2,7,22,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p25
+oglcnac,50,44,best-fit,new token only,1147,310,35,15,0.5836249067764592,0.6002545668302984,lr1e-03,0.0,16,21,288,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p50
+oglcnac,100,44,best-fit,new token only,2336,603,74,26,0.590414473187941,0.6252585413550015,lr1e-03,0.0,15,20,555,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p100
+oglcnac,250,44,best-fit,new token only,6375,1450,196,54,0.5785980561908461,0.6279471249740476,lr1e-03,0.0,6,11,600,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/best-fit/p250
+oglcnac,25,44,mean,new token only,685,252,19,6,0.5719074860929986,0.5893590330421034,lr1e-03,0.0,7,12,77,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/mean/p25
+oglcnac,50,44,mean,new token only,1147,310,35,15,0.5719074860929986,0.6292726745719519,lr1e-03,0.0,36,41,648,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/mean/p50
+oglcnac,100,44,mean,new token only,2336,603,74,26,0.5719074860929986,0.6243892823292846,lr1e-03,0.0,10,15,370,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/mean/p100
+oglcnac,250,44,mean,new token only,6375,1450,196,54,0.5719074860929986,0.6271337445852944,lr1e-03,0.0,16,21,1600,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/mean/p250
+oglcnac,25,44,random,new token only,685,252,19,6,0.5775663370247363,0.5964843292880158,lr1e-03,0.0,8,13,88,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/random/p25
+oglcnac,50,44,random,new token only,1147,310,35,15,0.5775663370247363,0.6014435057606966,lr1e-03,0.0,6,11,108,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/random/p50
+oglcnac,100,44,random,new token only,2336,603,74,26,0.5775663370247363,0.616932493704856,lr1e-03,0.0,5,10,185,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/random/p100
+oglcnac,250,44,random,new token only,6375,1450,196,54,0.5775663370247363,0.6382142584617632,lr1e-03,0.0,6,11,600,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/random/p250
+oglcnac,25,44,unmodified,new token only,685,252,19,6,0.5589242384331476,0.587661484262431,lr1e-03,0.0,7,12,77,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p25
+oglcnac,50,44,unmodified,new token only,1147,310,35,15,0.5589242384331476,0.6157461027278186,lr1e-03,0.0,25,30,450,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p50
+oglcnac,100,44,unmodified,new token only,2336,603,74,26,0.5589242384331476,0.6336058521806169,lr1e-03,0.0,8,13,296,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p100
+oglcnac,250,44,unmodified,new token only,6375,1450,196,54,0.5589242384331476,0.6300793463826432,lr1e-03,0.0,18,23,1800,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis-seed44/unmodified/p250
+oglcnac,all,42,best-fit,new token only,10291,2329,305,85,0.571444307812939,0.6285975143278423,lr1e-03,0.0,3,8,483,False,runs/02_finetune_oglcnac_train_new_tokens_only-lr1e-3/best-fit/nall
+oglcnac,all,42,mean,new token only,10291,2329,305,85,0.5719074860929986,0.6187790882976865,lr1e-03,0.0,1,6,161,False,runs/02_finetune_oglcnac_train_new_tokens_only-lr1e-3/mean/nall
+oglcnac,all,42,random,new token only,10291,2329,305,85,0.601884250356741,0.61498399184242,lr1e-03,0.0,7,12,1127,False,runs/02_finetune_oglcnac_train_new_tokens_only-lr1e-3/random/nall
+oglcnac,all,42,unmodified,new token only,10291,2329,305,85,0.5589242384331476,0.6291765683605897,lr1e-03,0.0,19,24,3059,False,runs/02_finetune_oglcnac_train_new_tokens_only-peptide-axis/unmodified/pall

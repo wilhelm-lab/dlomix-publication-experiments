@@ -1,0 +1,10 @@
+dataset,source,split,spectra,modified_sequences,CID,HCD,note
+Prosit 2020 HCD,Wilhelmlab/Prosit-2020-HCD@24036b50,train,9937728,593710,0,9937728,
+Prosit 2020 HCD,Wilhelmlab/Prosit-2020-HCD@24036b50,val,2839371,170236,0,2839371,
+Prosit 2020 HCD,Wilhelmlab/Prosit-2020-HCD@24036b50,test,1419705,84620,0,1419705,"modified sequences in two splits: train/val 0, train/test 0, val/test 0"
+Prosit 2020 CID,Wilhelmlab/Prosit-2020-CID@d67c4c46,train,2964623,499940,2964623,0,
+Prosit 2020 CID,Wilhelmlab/Prosit-2020-CID@d67c4c46,val,847035,142673,847035,0,
+Prosit 2020 CID,Wilhelmlab/Prosit-2020-CID@d67c4c46,test,423519,71344,423519,0,"modified sequences in two splits: train/val 0, train/test 0, val/test 1"
+"Citrullination (cit-noq, a token unknown to the base model)",Wilhelmlab/prospect-cit-ms2@e4beccd3,train,47870,1951,14910,32960,
+"Citrullination (cit-noq, a token unknown to the base model)",Wilhelmlab/prospect-cit-ms2@e4beccd3,val,13496,535,4168,9328,
+"Citrullination (cit-noq, a token unknown to the base model)",Wilhelmlab/prospect-cit-ms2@e4beccd3,test,6498,250,1955,4543,

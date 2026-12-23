@@ -1,0 +1,24 @@
+{
+  "prosit": "runs/01_base_models/combined",
+  "processed": "/cmnfs/proj/DLOmix/dlomix-publication/processed/01-combined-ead0c2f08525",
+  "sources": {
+    "Wilhelmlab/Prosit-2020-HCD": "24036b50e4b87ee408c1135b91fd800d614fa3c3",
+    "Wilhelmlab/Prosit-2020-CID": "d67c4c466fe649300c8561dcaabbb71970e483fe"
+  },
+  "seed": 42,
+  "dlomix": "0.4.0",
+  "split": "train",
+  "train_rows": 12902351,
+  "size": 100000,
+  "scanned": 102388,
+  "dropped_spectra": 2388,
+  "dropped_peptides": 2216,
+  "peptides": 90291,
+  "per_source": {
+    "Wilhelmlab/Prosit-2020-HCD": 77630,
+    "Wilhelmlab/Prosit-2020-CID": 22370
+  },
+  "sha256_source_position": "cfd749a05a567fcc21bf0ee4e5b33f51501ef4896ac0ce7dc1ddb83eae9c456f",
+  "forgetting_set_sha256": "ac1cdfa1bdc216d0a77e6102c7979030239df8283328a2c935039b2f0aad8e46",
+  "drawn_as": "np.random.default_rng(seed).permutation(train_rows) in order, forgetting-set peptides dropped, the first size kept; a replay run takes the first R x n_train rows (order)"
+}

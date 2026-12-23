@@ -1,0 +1,406 @@
+stage,q,psms,ptm,line,sa_ot_it
+Oktoberfest original (no predictions),0.001,24969,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0010916046733269,25510,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0012801761896398,25943,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0015013228841592,26371,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0017606720236957,27046,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0020648229689515,27694,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0024215151008992,28140,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0028398247559501,29043,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0033303961810985,29723,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0039057123858915,30826,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0045804127832847,31837,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0053716657020276,32808,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0062996052494743,33721,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0073878436411679,34455,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0086640720338628,35195,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.01,35775,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.010160765150695,35829,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0119160076282918,36574,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0139744631129277,37321,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0163885107652093,37983,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0192195780926221,38628,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0225397040250033,39187,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0264333720067339,39681,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0309996597502473,40117,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0363547603531737,40565,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0426349389311007,41033,Pmod_Hydroxyproline,Without predictions,
+Oktoberfest original (no predictions),0.0499999999999999,41493,Pmod_Hydroxyproline,Without predictions,
+"base (copy of AA, reference)",0.001,38735,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0010916046733269,39000,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0012801761896398,39365,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0015013228841592,39542,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0017606720236957,39823,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0020648229689515,40040,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0024215151008992,40289,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0028398247559501,40474,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0033303961810985,40649,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0039057123858915,40757,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0045804127832847,40850,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0053716657020276,40974,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0062996052494743,41074,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0073878436411679,41141,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0086640720338628,41209,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.01,41270,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.010160765150695,41274,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0119160076282918,41327,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0139744631129277,41384,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0163885107652093,41439,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0192195780926221,41480,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0225397040250033,41523,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0264333720067339,41564,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0309996597502473,41602,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0363547603531737,41645,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0426349389311007,41672,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+"base (copy of AA, reference)",0.0499999999999999,41711,Pmod_Hydroxyproline,Base model,0.90 / 0.89
+before fine-tuning,0.001,38735,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0010916046733269,39000,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0012801761896398,39365,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0015013228841592,39542,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0017606720236957,39823,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0020648229689515,40040,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0024215151008992,40289,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0028398247559501,40474,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0033303961810985,40649,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0039057123858915,40757,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0045804127832847,40850,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0053716657020276,40974,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0062996052494743,41074,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0073878436411679,41141,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0086640720338628,41209,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.01,41270,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.010160765150695,41274,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0119160076282918,41327,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0139744631129277,41384,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0163885107652093,41439,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0192195780926221,41480,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0225397040250033,41523,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0264333720067339,41564,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0309996597502473,41602,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0363547603531737,41645,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0426349389311007,41672,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+before fine-tuning,0.0499999999999999,41711,Pmod_Hydroxyproline,"Best-fit, before fine-tuning",0.90 / 0.89
+fine-tuned,0.001,38420,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0010916046733269,38823,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0012801761896398,39110,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0015013228841592,39512,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0017606720236957,39800,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0020648229689515,40074,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0024215151008992,40220,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0028398247559501,40430,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0033303961810985,40616,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0039057123858915,40750,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0045804127832847,40854,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0053716657020276,40942,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0062996052494743,41033,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0073878436411679,41095,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0086640720338628,41161,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.01,41219,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.010160765150695,41224,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0119160076282918,41271,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0139744631129277,41324,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0163885107652093,41372,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0192195780926221,41423,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0225397040250033,41483,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0264333720067339,41538,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0309996597502473,41577,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0363547603531737,41617,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0426349389311007,41651,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+fine-tuned,0.0499999999999999,41694,Pmod_Hydroxyproline,"Best-fit, after fine-tuning",0.94 / 0.91
+new token only,0.001,39024,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0010916046733269,39214,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0012801761896398,39488,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0015013228841592,39778,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0017606720236957,39934,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0020648229689515,40150,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0024215151008992,40371,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0028398247559501,40525,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0033303961810985,40673,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0039057123858915,40779,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0045804127832847,40877,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0053716657020276,40948,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0062996052494743,41021,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0073878436411679,41077,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0086640720338628,41136,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.01,41160,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.010160765150695,41163,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0119160076282918,41208,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0139744631129277,41265,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0163885107652093,41297,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0192195780926221,41335,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0225397040250033,41391,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0264333720067339,41472,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0309996597502473,41525,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0363547603531737,41574,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0426349389311007,41635,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+new token only,0.0499999999999999,41666,Pmod_Hydroxyproline,New token only (best-fit),0.92 / 0.90
+Oktoberfest original (no predictions),0.001,31515,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0010916046733269,31802,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0012801761896398,32336,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0015013228841592,32901,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0017606720236957,33344,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0020648229689515,34069,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0024215151008992,34409,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0028398247559501,34874,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0033303961810985,35402,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0039057123858915,35758,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0045804127832847,36101,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0053716657020276,36539,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0062996052494743,36911,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0073878436411679,37387,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0086640720338628,37871,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.01,38233,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.010160765150695,38272,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0119160076282918,38677,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0139744631129277,39095,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0163885107652093,39416,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0192195780926221,39859,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0225397040250033,40250,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0264333720067339,40634,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0309996597502473,40965,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0363547603531737,41212,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0426349389311007,41494,Rmod_Citrullin,Without predictions,
+Oktoberfest original (no predictions),0.0499999999999999,41617,Rmod_Citrullin,Without predictions,
+"base (copy of AA, reference)",0.001,36558,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0010916046733269,36777,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0012801761896398,37303,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0015013228841592,37730,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0017606720236957,38090,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0020648229689515,38517,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0024215151008992,38790,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0028398247559501,38990,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0033303961810985,39260,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0039057123858915,39539,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0045804127832847,39850,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0053716657020276,40172,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0062996052494743,40486,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0073878436411679,40668,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0086640720338628,40907,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.01,41053,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.010160765150695,41068,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0119160076282918,41188,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0139744631129277,41323,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0163885107652093,41442,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0192195780926221,41533,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0225397040250033,41613,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0264333720067339,41676,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0309996597502473,41749,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0363547603531737,41800,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0426349389311007,41856,Rmod_Citrullin,Base model,0.34 / 0.42
+"base (copy of AA, reference)",0.0499999999999999,41903,Rmod_Citrullin,Base model,0.34 / 0.42
+before fine-tuning,0.001,39789,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0010916046733269,39938,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0012801761896398,40192,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0015013228841592,40482,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0017606720236957,40651,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0020648229689515,40898,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0024215151008992,41121,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0028398247559501,41245,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0033303961810985,41311,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0039057123858915,41436,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0045804127832847,41535,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0053716657020276,41600,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0062996052494743,41675,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0073878436411679,41718,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0086640720338628,41768,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.01,41808,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.010160765150695,41814,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0119160076282918,41855,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0139744631129277,41882,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0163885107652093,41908,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0192195780926221,41928,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0225397040250033,41961,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0264333720067339,41977,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0309996597502473,41994,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0363547603531737,42017,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0426349389311007,42032,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+before fine-tuning,0.0499999999999999,42049,Rmod_Citrullin,"Best-fit, before fine-tuning",0.81 / 0.79
+fine-tuned,0.001,40858,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0010916046733269,40969,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0012801761896398,41166,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0015013228841592,41299,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0017606720236957,41417,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0020648229689515,41498,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0024215151008992,41564,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0028398247559501,41624,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0033303961810985,41683,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0039057123858915,41722,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0045804127832847,41753,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0053716657020276,41797,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0062996052494743,41821,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0073878436411679,41850,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0086640720338628,41875,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.01,41895,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.010160765150695,41898,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0119160076282918,41918,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0139744631129277,41937,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0163885107652093,41951,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0192195780926221,41964,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0225397040250033,41980,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0264333720067339,41995,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0309996597502473,42002,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0363547603531737,42013,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0426349389311007,42025,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+fine-tuned,0.0499999999999999,42033,Rmod_Citrullin,"Best-fit, after fine-tuning",0.92 / 0.87
+new token only,0.001,40442,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0010916046733269,40523,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0012801761896398,40690,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0015013228841592,40903,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0017606720236957,41085,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0020648229689515,41240,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0024215151008992,41432,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0028398247559501,41494,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0033303961810985,41570,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0039057123858915,41648,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0045804127832847,41707,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0053716657020276,41761,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0062996052494743,41807,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0073878436411679,41838,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0086640720338628,41868,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.01,41897,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.010160765150695,41899,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0119160076282918,41925,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0139744631129277,41944,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0163885107652093,41962,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0192195780926221,41979,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0225397040250033,41990,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0264333720067339,42001,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0309996597502473,42022,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0363547603531737,42040,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0426349389311007,42050,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+new token only,0.0499999999999999,42058,Rmod_Citrullin,New token only (best-fit),0.86 / 0.83
+Oktoberfest original (no predictions),0.001,34254,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0010916046733269,34513,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0012801761896398,35057,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0015013228841592,35488,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0017606720236957,35906,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0020648229689515,36302,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0024215151008992,36692,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0028398247559501,37116,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0033303961810985,37613,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0039057123858915,37976,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0045804127832847,38492,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0053716657020276,38796,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0062996052494743,39162,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0073878436411679,39603,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0086640720338628,40021,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.01,40352,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.010160765150695,40387,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0119160076282918,40728,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0139744631129277,41060,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0163885107652093,41545,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0192195780926221,41986,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0225397040250033,42344,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0264333720067339,42834,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0309996597502473,43157,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0363547603531737,43558,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0426349389311007,43852,Kmod_Malonyl,Without predictions,
+Oktoberfest original (no predictions),0.0499999999999999,44184,Kmod_Malonyl,Without predictions,
+"base (copy of AA, reference)",0.001,34724,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0010916046733269,35041,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0012801761896398,35568,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0015013228841592,36305,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0017606720236957,37053,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0020648229689515,37592,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0024215151008992,38044,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0028398247559501,38481,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0033303961810985,39003,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0039057123858915,39421,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0045804127832847,39859,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0053716657020276,40417,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0062996052494743,40871,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0073878436411679,41353,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0086640720338628,41913,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.01,42319,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.010160765150695,42354,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0119160076282918,42744,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0139744631129277,43144,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0163885107652093,43466,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0192195780926221,43835,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0225397040250033,44165,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0264333720067339,44436,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0309996597502473,44720,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0363547603531737,44977,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0426349389311007,45254,Kmod_Malonyl,Base model,0.42 / 0.42
+"base (copy of AA, reference)",0.0499999999999999,45475,Kmod_Malonyl,Base model,0.42 / 0.42
+before fine-tuning,0.001,35770,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0010916046733269,36054,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0012801761896398,36467,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0015013228841592,36946,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0017606720236957,37655,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0020648229689515,38223,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0024215151008992,38775,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0028398247559501,39399,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0033303961810985,39757,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0039057123858915,40018,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0045804127832847,40416,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0053716657020276,40908,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0062996052494743,41319,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0073878436411679,41803,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0086640720338628,42310,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.01,42639,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.010160765150695,42710,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0119160076282918,43153,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0139744631129277,43583,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0163885107652093,43928,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0192195780926221,44261,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0225397040250033,44530,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0264333720067339,44829,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0309996597502473,45091,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0363547603531737,45303,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0426349389311007,45515,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+before fine-tuning,0.0499999999999999,45685,Kmod_Malonyl,"Best-fit, before fine-tuning",0.52 / 0.52
+fine-tuned,0.001,42319,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0010916046733269,42609,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0012801761896398,42951,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0015013228841592,43189,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0017606720236957,43386,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0020648229689515,43694,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0024215151008992,43961,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0028398247559501,44202,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0033303961810985,44434,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0039057123858915,44626,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0045804127832847,44844,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0053716657020276,45035,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0062996052494743,45232,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0073878436411679,45370,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0086640720338628,45508,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.01,45616,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.010160765150695,45624,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0119160076282918,45711,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0139744631129277,45790,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0163885107652093,45849,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0192195780926221,45898,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0225397040250033,45943,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0264333720067339,45981,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0309996597502473,46019,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0363547603531737,46048,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0426349389311007,46079,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+fine-tuned,0.0499999999999999,46113,Kmod_Malonyl,"Best-fit, after fine-tuning",0.86 / 0.83
+new token only,0.001,38930,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0010916046733269,39206,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0012801761896398,39716,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0015013228841592,40000,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0017606720236957,40714,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0020648229689515,40997,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0024215151008992,41508,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0028398247559501,42066,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0033303961810985,42426,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0039057123858915,42872,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0045804127832847,43334,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0053716657020276,43672,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0062996052494743,44098,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0073878436411679,44349,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0086640720338628,44593,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.01,44763,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.010160765150695,44780,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0119160076282918,44979,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0139744631129277,45164,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0163885107652093,45369,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0192195780926221,45535,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0225397040250033,45670,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0264333720067339,45772,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0309996597502473,45855,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0363547603531737,45927,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0426349389311007,46005,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
+new token only,0.0499999999999999,46040,Kmod_Malonyl,New token only (best-fit),0.72 / 0.69
